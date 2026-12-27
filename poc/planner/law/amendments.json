@@ -1,0 +1,48 @@
+{
+ "id": "AMEND",
+ "note": "Articles that later regulations deleted or moved. tests/test_current_law.py rejects any rule or form that still cites them.",
+ "repealed": [
+  {
+   "law": "PM 33/2018",
+   "clause": "Pasal 23",
+   "by": "PM 23/2021 Pasal I angka 9",
+   "source": "REG03",
+   "page": 10,
+   "quote": "9. Pasal 23 dihapus."
+  },
+  {
+   "law": "PM 44/2020",
+   "clause": "Pasal 15 ayat (1)",
+   "by": "PM 86/2020 Pasal I angka 4",
+   "source": "REG18",
+   "page": 6,
+   "quote": "Ketentuan Pasal 15 ayat (1) dan ayat (3) dihapus"
+  },
+  {
+   "law": "PM 44/2020",
+   "clause": "Pasal 15 ayat (3)",
+   "by": "PM 86/2020 Pasal I angka 4",
+   "source": "REG18",
+   "page": 6,
+   "quote": "Ketentuan Pasal 15 ayat (1) dan ayat (3) dihapus"
+  },
+  {
+   "law": "PM 44/2020",
+   "clause": "Pasal 19",
+   "by": "PM 86/2020 Pasal I angka 5",
+   "source": "REG18",
+   "page": 6,
+   "quote": "5. Pasal 19 dihapus.",
+   "now": "Pasal 14A"
+  },
+  {
+   "law": "PM 44/2020",
+   "clause": "Lampiran II (Data Karakteristik Esensial dari Akumulator)",
+   "by": "PM 86/2020 Pasal I angka 3 (Pasal 14A ayat (3))",
+   "source": "REG18",
+   "page": 5,
+   "quote": "Data karakteristik esensial dari akumulator sebagaimana dimaksud pada ayat (2) huruf a tercantum dalam Lampiran I",
+   "now": "Lampiran I"
+  }
+ ]
+}

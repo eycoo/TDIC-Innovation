@@ -1,0 +1,79 @@
+{
+ "target": "R101",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 131.2,
+ "failed_attempts": [],
+ "score": {
+  "target": "R101",
+  "gold": 1,
+  "gold_found": 1,
+  "missed": [],
+  "extracted": 6,
+  "quotes_verbatim": 6,
+  "quotes_not_found": [],
+  "kind_checked": 1,
+  "kind_agree": 1,
+  "fields_checked": 1,
+  "fields_agree": 1
+ },
+ "criteria": [
+  {
+   "clause": "2.2",
+   "kind": "judgement",
+   "quote": "body",
+   "spec_fields": [
+    "body_material"
+   ]
+  },
+  {
+   "clause": "2.2",
+   "kind": "judgement",
+   "quote": "power train",
+   "spec_fields": [
+    "powertrain"
+   ]
+  },
+  {
+   "clause": "2.2",
+   "kind": "judgement",
+   "quote": "transmission",
+   "spec_fields": [
+    "transmission_label",
+    "transmission_operation",
+    "gear_count"
+   ]
+  },
+  {
+   "clause": "2.2",
+   "kind": "judgement",
+   "quote": "traction battery (if applicable)",
+   "spec_fields": [
+    "battery_capacity_kwh",
+    "battery_electrolyte",
+    "reess_location"
+   ]
+  },
+  {
+   "clause": "2.2",
+   "kind": "judgement",
+   "quote": "tyres",
+   "spec_fields": [
+    "tyre_size",
+    "tyre_load_index",
+    "tyre_diameter_mm",
+    "tread_front_mm",
+    "tread_rear_mm"
+   ]
+  },
+  {
+   "clause": "2.2",
+   "kind": "judgement",
+   "quote": "unladen mass",
+   "spec_fields": [
+    "curb_mass_kg"
+   ]
+  }
+ ]
+}

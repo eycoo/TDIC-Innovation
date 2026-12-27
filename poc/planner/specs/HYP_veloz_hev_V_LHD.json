@@ -1,0 +1,498 @@
+{
+ "id": "HYP_veloz_hev_V_LHD",
+ "title": "HYPOTHETICAL: Veloz Hybrid V, left-hand-drive export variant",
+ "hypothetical": true,
+ "source": {
+  "id": "TOY13",
+  "record": "derived for illustration"
+ },
+ "fields": {
+  "length_mm": {
+   "value": 4475.0,
+   "src": "TOY13",
+   "raw_label": "Overall Panjang / Length (mm)",
+   "raw_value": "4,475",
+   "label": "V",
+   "note": null
+  },
+  "width_mm": {
+   "value": 1750.0,
+   "src": "TOY13",
+   "raw_label": "Overall Lebar / Width (mm)",
+   "raw_value": "1,750",
+   "label": "V",
+   "note": null
+  },
+  "height_mm": {
+   "value": 1700.0,
+   "src": "TOY13",
+   "raw_label": "Overall Tinggi / Height (mm)",
+   "raw_value": "1,700",
+   "label": "V",
+   "note": null
+  },
+  "wheelbase_mm": {
+   "value": 2750.0,
+   "src": "TOY13",
+   "raw_label": "Jarak Poros Roda / Wheelbase (mm)",
+   "raw_value": "2,750",
+   "label": "V",
+   "note": null
+  },
+  "tread_front_mm": {
+   "value": 1515.0,
+   "src": "TOY13",
+   "raw_label": "Jarak Pijak Depan / Front Tread (mm)",
+   "raw_value": "1,515",
+   "label": "V",
+   "note": null
+  },
+  "tread_rear_mm": {
+   "value": 1510.0,
+   "src": "TOY13",
+   "raw_label": "Jarak Pijak Belakang / Rear Tread (mm)",
+   "raw_value": "1,510",
+   "label": "V",
+   "note": null
+  },
+  "ground_clearance_mm": {
+   "value": 205.0,
+   "src": "TOY13",
+   "raw_label": "Jarak Terendah / Ground Clearance (mm)",
+   "raw_value": "205",
+   "label": "V",
+   "note": null
+  },
+  "engine_model": {
+   "value": "2NR-VEX",
+   "src": "TOY13",
+   "raw_label": "Mesin / Engine",
+   "raw_value": "2NR-VEX",
+   "label": "V",
+   "note": null
+  },
+  "engine_construction": {
+   "value": {
+    "cylinders": 4,
+    "layout": "inline",
+    "valves": 16,
+    "camshaft": "DOHC",
+    "vvt": "dual VVT-i"
+   },
+   "src": "TOY13",
+   "raw_label": "Tipe Mesin / Engine Type",
+   "raw_value": "4 Cylinders, Inline 16-valves DOHC with Dual-VVT-i",
+   "label": "H",
+   "note": "parsed from the engine-type text"
+  },
+  "displacement_cc": {
+   "value": 1496.0,
+   "src": "TOY13",
+   "raw_label": "Isi Silinder / Displacement (cc)",
+   "raw_value": "1,496",
+   "label": "V",
+   "note": null
+  },
+  "engine_power_ps": {
+   "value": 91.0,
+   "src": "TOY13",
+   "raw_label": "Daya Maksimal Mesin / Maximum Power Engine (PS/rpm)",
+   "raw_value": "91 / 5,500",
+   "label": "V",
+   "note": null
+  },
+  "engine_power_rpm": {
+   "value": 5500.0,
+   "src": "TOY13",
+   "raw_label": "Daya Maksimal Mesin / Maximum Power Engine (PS/rpm)",
+   "raw_value": "91 / 5,500",
+   "label": "V",
+   "note": null
+  },
+  "engine_torque_nm": {
+   "value": 121.0,
+   "src": "TOY13",
+   "raw_label": "Torsi Maksimal  Mesin/ Maximum Torque Engine (Nm (kgm)/rpm)",
+   "raw_value": "121 (12.34) / 4,000 - 4,800",
+   "label": "V",
+   "note": null
+  },
+  "motor_power_ps": {
+   "value": 80.0,
+   "src": "TOY13",
+   "raw_label": "Daya Maksimal Electric Motor / Maximum Power Electric Motor (PS)",
+   "raw_value": "80",
+   "label": "V",
+   "note": null
+  },
+  "motor_torque_nm": {
+   "value": 141.0,
+   "src": "TOY13",
+   "raw_label": "Torsi Maksimal  Electric Motor/ Maximum Torque Electric Motor (Nm (kgm))",
+   "raw_value": "141 (14.4)",
+   "label": "V",
+   "note": null
+  },
+  "system_power_ps": {
+   "value": 111.0,
+   "src": "TOY13",
+   "raw_label": "Sistem Daya Maksimal / Maximum Power System (PS)",
+   "raw_value": "111",
+   "label": "V",
+   "note": null
+  },
+  "powertrain": {
+   "value": "HEV (gasoline engine + electric motor)",
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "I",
+   "note": "HEV: record lists electric-motor power. ICE: record lists no electric motor and the product is not sold as a hybrid. Fuel type for Avanza is not stated in the record."
+  },
+  "emission_cert": {
+   "value": "EURO 4",
+   "src": "TOY13",
+   "raw_label": "Emission Certification",
+   "raw_value": "EURO 4",
+   "label": "V",
+   "note": null
+  },
+  "transmission_label": {
+   "value": "CVT",
+   "src": "TOY13",
+   "raw_label": "Transmission",
+   "raw_value": "CVT",
+   "label": "V",
+   "note": null
+  },
+  "transmission_operation": {
+   "value": "otomatis",
+   "src": "TOY13",
+   "raw_label": "Transmission",
+   "raw_value": "CVT",
+   "label": "I",
+   "note": "CVT mapped to 'otomatis', M/T to 'manual' (PM 33/2018 Pasal 52(7)(c)(1) options)"
+  },
+  "gear_count": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": "Transmission",
+   "raw_value": "CVT",
+   "label": "V",
+   "note": "not stated for CVT"
+  },
+  "drive": {
+   "value": "FWD",
+   "src": "TOY13",
+   "raw_label": "Sistem Penggerak Roda / Drive System",
+   "raw_value": "Sistem Penggerak 2 Roda / Two-Wheel Drive FF (FWD)",
+   "label": "V",
+   "note": null
+  },
+  "suspension_front": {
+   "value": "MacPherson Strut",
+   "src": "TOY13",
+   "raw_label": "Suspensi Depan / Front Suspension",
+   "raw_value": "MacPherson Strut",
+   "label": "V",
+   "note": null
+  },
+  "suspension_rear": {
+   "value": "Torsion Beam",
+   "src": "TOY13",
+   "raw_label": "Suspensi Belakang / Rear Suspension",
+   "raw_value": "Torsion Beam",
+   "label": "V",
+   "note": null
+  },
+  "stabilizer": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "brake_type": {
+   "value": "cakram",
+   "src": "TOY13",
+   "raw_label": "Tipe Rem Depan / Front Brake Type | Tipe Rem Belakang / Rear Brake Type",
+   "raw_value": "16\" Disc | Disc w/ EPB",
+   "label": "I",
+   "note": "front/rear brake kinds mapped to PM 33/2018 Pasal 52(7)(e)(1) options"
+  },
+  "parking_brake_operation": {
+   "value": "tombol",
+   "src": "TOY13",
+   "raw_label": "Rem Parkir / Parking Brake",
+   "raw_value": "Tuas Elektrik / Electrical Switch with Auto Brake Hold",
+   "label": "I",
+   "note": "mapped to PM 33/2018 Pasal 52(7)(e)(3) options; 'Electrical Switch' and 'Electric Parking Brake (EPB)' read as 'tombol'"
+  },
+  "tyre_size": {
+   "value": "205/50 R17",
+   "src": "TOY13",
+   "raw_label": "Ukuran Ban / Tire Size",
+   "raw_value": "205/50 R17 Alloy (Machining)",
+   "label": "V",
+   "note": null
+  },
+  "tyre_diameter_mm": {
+   "value": 636.8,
+   "src": "TOY13",
+   "raw_label": "Ukuran Ban / Tire Size",
+   "raw_value": "205/50 R17 Alloy (Machining)",
+   "label": "H",
+   "note": "overall diameter = 2 x width x aspect/100 + rim x 25.4 mm"
+  },
+  "steering_system": {
+   "value": "Electric Power Steering (EPS)",
+   "src": "TOY13",
+   "raw_label": "Sistem Kemudi / Steering System",
+   "raw_value": "Electric Power Steering (EPS)",
+   "label": "V",
+   "note": null
+  },
+  "airbag_config": {
+   "value": "driver+passenger",
+   "src": "TOY13",
+   "raw_label": "SRS Airbag",
+   "raw_value": "2 Airbags (Driver + Passenger)",
+   "label": "H",
+   "note": "airbag positions read from the record text"
+  },
+  "frame_type": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "engine_position": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "power_transfer": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "brake_control": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "brake_axles": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "axle_config": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "steering_axles": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "axle_capacity_kg": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "curb_mass_kg": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "gvw_kg": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "battery_capacity_kwh": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "battery_electrolyte": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "reess_location": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "hv_installation": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "electrical_architecture": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "engine_compartment": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "body_material": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "silencer": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "final_drive_ratio": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "max_design_speed_kmh": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "headlamp_design": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "speedometer_type": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "wiper_layout": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "door_layout": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "seat_layout": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "horn": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "tyre_load_index": {
+   "value": null,
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "category": {
+   "value": "M1",
+   "src": "TOY13",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "I",
+   "note": "passenger car (mobil penumpang); M1 = max 8 seats incl. driver (PM 44/2020 Pasal 5). Seat count is not in the record."
+  },
+  "steering_side": {
+   "value": "LHD",
+   "src": "-",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "I",
+   "note": "HYPOTHETICAL export variant"
+  }
+ },
+ "raw": null
+}

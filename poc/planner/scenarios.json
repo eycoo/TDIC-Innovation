@@ -1,0 +1,82 @@
+[
+ {
+  "id": "S0",
+  "ref": "veloz_hev_V",
+  "cand": "veloz_hev_V",
+  "title": "Control: Veloz Hybrid V against itself",
+  "purpose": "The engine must find no difference. Anything other than SAME/UNKNOWN is a bug.",
+  "short": "Kontrol: Veloz HEV V = dirinya"
+ },
+ {
+  "id": "S1",
+  "ref": "avanza_15G_CVT",
+  "cand": "veloz_hev_V",
+  "title": "Real pair: Avanza 1.5 G CVT -> Veloz Hybrid V",
+  "purpose": "Sanity check on two real, separately approved vehicles: the planner should call them different types.",
+  "short": "Avanza 1.5G CVT → Veloz HEV V"
+ },
+ {
+  "id": "S2",
+  "ref": "avanza_15G_CVT",
+  "cand": "avanza_15G_MT",
+  "title": "Real pair: Avanza 1.5 G CVT -> Avanza 1.5 G M/T",
+  "purpose": "Transmission operation is a main spec in Pasal 52(7)(c)(1). How TMMIN actually files these two is not public: a question for experts.",
+  "short": "Avanza 1.5G CVT → 1.5G M/T"
+ },
+ {
+  "id": "S3",
+  "ref": "avanza_15G_CVT",
+  "cand": "avanza_13E_CVT",
+  "title": "Real pair: Avanza 1.5 G CVT -> Avanza 1.3 E CVT",
+  "purpose": "Different engine size and power.",
+  "short": "Avanza 1.5G CVT → 1.3E CVT"
+ },
+ {
+  "id": "S4",
+  "ref": "veloz_hev_V",
+  "cand": "veloz_hev_Q_modellista",
+  "title": "Real pair: Veloz Hybrid V -> Veloz Hybrid Q Modellista",
+  "purpose": "Same power train, different body kit dimensions: shows how M1 dimension changes are left to experts.",
+  "short": "Veloz HEV V → Q Modellista"
+ },
+ {
+  "id": "S5",
+  "ref": "avanza_15G_CVT",
+  "cand": "HYP_avanza_hybrid_concept",
+  "title": "HYPOTHETICAL: Avanza 1.5 G -> Avanza body with the Veloz Hybrid power train",
+  "purpose": "The planning question behind the stated bottleneck (Kontan, 15 Oct 2026): what would an Avanza Hybrid trigger? Hypothetical spec, not a Toyota product.",
+  "short": "Avanza → Avanza Hybrid (konsep)"
+ },
+ {
+  "id": "S6",
+  "ref": "veloz_hev_V",
+  "cand": "HYP_veloz_hev_V_LHD",
+  "title": "HYPOTHETICAL: Veloz Hybrid V -> left-hand-drive export variant",
+  "purpose": "Steering position is a stated export difference (Kontan, 15 Oct 2026). Shows a coverage gap: no loaded clause covers it.",
+  "short": "Veloz HEV V → versi LHD ekspor"
+ },
+ {
+  "id": "S7",
+  "ref": "innova_zenix_20G_CVT",
+  "cand": "innova_zenix_hev_20G",
+  "title": "Real pair: Kijang Innova Zenix 2.0 G CVT (gasoline) -> 2.0 G HV CVT (hybrid)",
+  "purpose": "A hybrid version that TMMIN already built from an existing model (production launched at Karawang Plant I on 21 Nov 2022, NEWS33; exported to 27 countries, NEWS34). It is the real-world analogue of an Avanza Hybrid.",
+  "short": "Innova Zenix G bensin → G Hybrid"
+ },
+ {
+  "id": "S8",
+  "ref": "yaris_cross_15G_CVT",
+  "cand": "yaris_cross_hev_15G",
+  "title": "Real pair: Yaris Cross 1.5 G CVT (gasoline) -> 1.5 G Hybrid EV CVT",
+  "purpose": "The second hybrid derivative built by TMMIN (first production and export on 13 Jun 2023, NEWS32). The public record also holds values in the wrong cells: the planner flags them and does not use them.",
+  "short": "Yaris Cross G bensin → G Hybrid"
+ },
+ {
+  "id": "S9",
+  "ref": "innova_zenix_hev_20G",
+  "cand": "innova_zenix_hev_20Q_modellista",
+  "title": "Real pair: Kijang Innova Zenix Hybrid 2.0 G HV CVT -> 2.0 Q HV CVT TSS Modellista",
+  "purpose": "A trim step inside one model: 18-inch instead of 17-inch tyres, 10 mm narrower tread, six airbags instead of two. Tests how the planner handles variant-level changes and items no loaded rule covers.",
+  "short": "Innova Zenix Hybrid G → Q Modellista"
+ }
+]

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the project and the applicable source regulations or datasets when using these results."
+title: "HomoloGuard: Tracing Vehicle Specification Changes to Type-Approval Requirements in Indonesia"
+type: software
+authors:
+  - family-names: Farras
+    given-names: Ahmad Naufal
+    affiliation: Institut Teknologi Sepuluh Nopember
+version: "v5"
+keywords:
+  - homologation
+  - vehicle type approval
+  - regulatory compliance
+  - Indonesia

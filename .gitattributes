@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.pptx binary
+*.docx binary
+submission/HomoloGuard_demo.html -text

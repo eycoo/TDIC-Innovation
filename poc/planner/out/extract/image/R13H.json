@@ -1,0 +1,87 @@
+{
+ "target": "R13H",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 186.8,
+ "failed_attempts": [],
+ "score": {
+  "target": "R13H",
+  "gold": 5,
+  "gold_found": 5,
+  "missed": [],
+  "extracted": 8,
+  "quotes_verbatim": 8,
+  "quotes_not_found": [],
+  "kind_checked": 5,
+  "kind_agree": 5,
+  "fields_checked": 5,
+  "fields_agree": 5
+ },
+ "criteria": [
+  {
+   "clause": "2.2.1",
+   "kind": "hard",
+   "quote": "The maximum mass, as defined in paragraph 2.11. below;",
+   "spec_fields": [
+    "gvw_kg"
+   ]
+  },
+  {
+   "clause": "2.2.2",
+   "kind": "hard",
+   "quote": "The distribution of mass among the axles;",
+   "spec_fields": [
+    "axle_capacity_kg"
+   ]
+  },
+  {
+   "clause": "2.2.3",
+   "kind": "hard",
+   "quote": "The maximum design speed;",
+   "spec_fields": [
+    "max_design_speed_kmh"
+   ]
+  },
+  {
+   "clause": "2.2.4",
+   "kind": "hard",
+   "quote": "A different type of braking equipment, with more particular reference to the presence or otherwise of equipment for braking a trailer or any presence of electric braking system;",
+   "spec_fields": [
+    "brake_type"
+   ]
+  },
+  {
+   "clause": "2.2.5",
+   "kind": "hard",
+   "quote": "The engine type;",
+   "spec_fields": [
+    "engine_construction"
+   ]
+  },
+  {
+   "clause": "2.2.6",
+   "kind": "hard",
+   "quote": "The number and ratios of gears;",
+   "spec_fields": [
+    "gear_count"
+   ]
+  },
+  {
+   "clause": "2.2.7",
+   "kind": "hard",
+   "quote": "The final drive ratios;",
+   "spec_fields": [
+    "final_drive_ratio"
+   ]
+  },
+  {
+   "clause": "2.2.8",
+   "kind": "hard",
+   "quote": "The tyre dimensions.",
+   "spec_fields": [
+    "tyre_size"
+   ]
+  }
+ ]
+}

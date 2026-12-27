@@ -1,0 +1,5 @@
+{
+  "pythonVersion": "3.10",
+  "include": ["experiments", "poc/planner", "poc/src"],
+  "extraPaths": ["poc/planner", "poc/src"]
+}

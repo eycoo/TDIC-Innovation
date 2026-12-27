@@ -1,0 +1,86 @@
+{
+ "target": "R51",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 159.3,
+ "failed_attempts": [],
+ "score": {
+  "target": "R51",
+  "gold": 4,
+  "gold_found": 4,
+  "missed": [],
+  "extracted": 7,
+  "quotes_verbatim": 7,
+  "quotes_not_found": [],
+  "kind_checked": 4,
+  "kind_agree": 3,
+  "fields_checked": 4,
+  "fields_agree": 4
+ },
+ "criteria": [
+  {
+   "clause": "2.2.1.1",
+   "kind": "hard",
+   "quote": "The shape or materials of the engine compartment and its soundproofing;",
+   "spec_fields": [
+    "engine_compartment"
+   ]
+  },
+  {
+   "clause": "2.2.1.2",
+   "kind": "hard",
+   "quote": "The type of engine (positive or compression ignition, two- or four-stroke, reciprocating or rotary piston), number and capacity of cylinders, number and type of carburettors or injection system, arrangement of valves, or the type of electric motor;",
+   "spec_fields": [
+    "engine_construction",
+    "displacement_cc",
+    "powertrain"
+   ]
+  },
+  {
+   "clause": "2.2.1.3",
+   "kind": "judgement",
+   "quote": "Rated maximum net power and corresponding rated engine speed(s); however if the rated maximum net power and the corresponding rated engine speed differs only due to different engine mappings, these vehicles may be regarded as from the same type;",
+   "spec_fields": [
+    "engine_power_ps",
+    "engine_power_rpm"
+   ]
+  },
+  {
+   "clause": "2.2.1.4",
+   "kind": "hard",
+   "quote": "The silencing system.",
+   "spec_fields": [
+    "silencer"
+   ]
+  },
+  {
+   "clause": "2.2.2.1",
+   "kind": "hard",
+   "quote": "The shape or materials of the engine compartment and its soundproofing;",
+   "spec_fields": [
+    "engine_compartment"
+   ]
+  },
+  {
+   "clause": "2.2.2.2",
+   "kind": "hard",
+   "quote": "The type of engine (positive or compression ignition, two- or four-stroke, reciprocating or rotary piston), number and capacity of cylinders, type of injection system, arrangement of valves, rated engine speed (S), or the type of electric motor;",
+   "spec_fields": [
+    "engine_construction",
+    "displacement_cc",
+    "engine_power_rpm",
+    "powertrain"
+   ]
+  },
+  {
+   "clause": "2.2.2.3",
+   "kind": "judgement",
+   "quote": "Vehicles having the same type of engine and/or different overall gear ratios may be regarded as vehicles of the same type;",
+   "spec_fields": [
+    "engine_construction",
+    "final_drive_ratio"
+   ]
+  }
+ ]
+}

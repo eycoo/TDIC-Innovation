@@ -1,0 +1,82 @@
+{
+ "target": "R94",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 106.9,
+ "failed_attempts": [],
+ "score": {
+  "target": "R94",
+  "gold": 7,
+  "gold_found": 7,
+  "missed": [],
+  "extracted": 7,
+  "quotes_verbatim": 6,
+  "quotes_not_found": [
+   "2.6.7"
+  ],
+  "kind_checked": 7,
+  "kind_agree": 7,
+  "fields_checked": 7,
+  "fields_agree": 5
+ },
+ "criteria": [
+  {
+   "clause": "2.6.1",
+   "kind": "judgement",
+   "quote": "The length and width of the vehicle, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+   "spec_fields": [
+    "length_mm",
+    "width_mm"
+   ]
+  },
+  {
+   "clause": "2.6.2",
+   "kind": "judgement",
+   "quote": "The structure, dimensions, lines and materials of the part of the vehicle forward of the transverse plane through the \"R\" point of the driver's seat, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+   "spec_fields": [
+    "body_material",
+    "engine_compartment"
+   ]
+  },
+  {
+   "clause": "2.6.3",
+   "kind": "judgement",
+   "quote": "The lines and inside dimensions of the passenger compartment and the type of protective system, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+   "spec_fields": [
+    "seat_layout",
+    "airbag_config"
+   ]
+  },
+  {
+   "clause": "2.6.4",
+   "kind": "judgement",
+   "quote": "The siting (front, rear or centre) and the orientation (transversal or longitudinal) of the engine, in so far as they have a negative effect on the result of the impact test procedure as prescribed in this Regulation;",
+   "spec_fields": [
+    "engine_position"
+   ]
+  },
+  {
+   "clause": "2.6.5",
+   "kind": "judgement",
+   "quote": "The unladen mass, in so far as there is a negative effect on the result of the impact test prescribed in this Regulation;",
+   "spec_fields": [
+    "curb_mass_kg"
+   ]
+  },
+  {
+   "clause": "2.6.6",
+   "kind": "judgement",
+   "quote": "The optional arrangements or fittings provided by the manufacturer, in so far as they have a negative effect on the result of the impact test prescribed in this Regulation;",
+   "spec_fields": []
+  },
+  {
+   "clause": "2.6.7",
+   "kind": "judgement",
+   "quote": "The locations of the REESS², in so far as they have a negative effect on the result of the impact test prescribed in this Regulation.",
+   "spec_fields": [
+    "reess_location"
+   ]
+  }
+ ]
+}

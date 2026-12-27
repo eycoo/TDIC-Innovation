@@ -1,0 +1,9 @@
+# Python 3.10. Live model demos are not required for a replay.
+markitdown[pdf]==0.1.8
+numpy==1.26.4
+openpyxl==3.1.5
+PyMuPDF==1.28.0
+pypdf==6.12.2
+pytest==8.4.2
+python-docx==1.2.0
+scipy==1.13.1

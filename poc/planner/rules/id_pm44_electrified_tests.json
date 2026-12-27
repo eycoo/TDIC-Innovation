@@ -1,0 +1,44 @@
+{
+ "id": "ID-PM44",
+ "regime": "Indonesia - Kemenhub uji tipe",
+ "title": "Uji tipe fisik tambahan kendaraan listrik/hybrid (PM 44/2020 jo. PM 86/2020)",
+ "kind": "id_electrified_tests",
+ "sources": ["REG15", "REG18"],
+ "scope": {
+  "applies_if_field_present": "motor_power_ps",
+  "quotes": [
+   {"clause": "PM 44/2020 Pasal 1 angka 3", "source": "REG15",
+    "quote": "Kendaraan Bermotor dengan Motor Penggerak Motor Listrik yang selanjutnya disebut Kendaraan Bermotor Listrik adalah kendaraan yang menggunakan motor listrik sebagai penggerak utama atau penggerak tambahan yang mendapat pasokan listrik dari baterai atau media penyimpanan energi listrik."},
+   {"clause": "PM 86/2020 Pasal I angka 1 (Pasal 1A ayat (1))", "source": "REG18",
+    "quote": "Pengujian Tipe Fisik yang diatur dalam Peraturan Menteri ini meliputi Pengujian Tipe Fisik: a. Kendaraan Bermotor Listrik berbasis sel bahan bakar; dan b. Kendaraan Bermotor Listrik kombinasi motor penggerak menggunakan motor bakar dan motor listrik."},
+   {"clause": "PM 44/2020 Pasal 2 ayat (3)", "source": "REG15",
+    "quote": "Selain melakukan pengujian tipe sebagaimana dimaksud pada ayat (2), Kendaraan Bermotor Listrik harus melakukan penambahan pengujian tipe fisik."}
+  ]
+ },
+ "tests": [
+  {"id": "2.4.a", "name": "Akumulator listrik (unjuk kerja)", "status": "REQUIRED",
+   "clause": "PM 44/2020 Pasal 2 ayat (4) huruf a; Pasal 8 ayat (1)", "source": "REG15",
+   "quote": "Pengujian terhadap unjuk kerja akumulator listrik sebagaimana dalam Pasal 2 ayat (4) huruf a dilakukan di luar Unit Pelaksana Uji Tipe oleh: a. lembaga pengujian atau laboratorium uji dalam negeri yang terakreditasi oleh Komite Akreditasi Nasional; b. laboratorium uji luar negeri yang diakui oleh Asia Pacific Accreditation Cooperation/International Laboratory Accreditation Cooperation; atau c. organisasi akreditasi laboratorium internasional lainnya.",
+   "evidence_note": "Evidence can come from an accredited lab outside Indonesia (Pasal 8 ayat (1) huruf b); PM 44 Pasal 8 ayat (3) also allows an SNI certificate."},
+  {"id": "2.4.b", "name": "Alat pengisian ulang energi listrik", "status": "CHECK",
+   "clause": "PM 44/2020 Pasal 9", "source": "REG15",
+   "quote": "Pengujian terhadap alat pengisian ulang energi listrik sebagaimana dimaksud dalam Pasal 2 ayat (4) huruf b dilakukan untuk memeriksa pemenuhan pemasangan indikator pengisian akumulator untuk Kendaraan Bermotor Listrik.",
+   "evidence_note": "How this applies to a hybrid that cannot be charged from outside is not settled by the clauses loaded: expert to confirm."},
+  {"id": "2.4.c", "name": "Perlindungan sentuh listrik", "status": "CONDITIONAL", "condition_field": "battery_voltage_class",
+   "clause": "PM 86/2020 Pasal 2 ayat (5); PM 44/2020 Pasal 10 ayat (1)", "source": "REG18",
+   "quote": "Penambahan pengujian tipe fisik sebagaimana pada ayat (4) huruf c dan huruf d dilakukan terhadap Kendaraan Bermotor Listrik dengan akumulator yang memenuhi ketentuan: a. tegangan lebih besar dari 60 (enam puluh) Volt dan lebih kecil atau sama dengan 1500 V DC (seribu lima ratus Volt direct current); atau b. tegangan lebih besar dari 30 (tiga puluh) Volt dan lebih kecil atau sama dengan 1000 V AC (seribu Volt alternate current).",
+   "evidence_note": "Applies if the traction battery voltage is in the stated band. The voltage is not in the public record."},
+  {"id": "2.4.d", "name": "Keselamatan fungsional", "status": "CONDITIONAL", "condition_field": "battery_voltage_class",
+   "clause": "PM 86/2020 Pasal 2 ayat (5); PM 44/2020 Pasal 11", "source": "REG15",
+   "quote": "Pemeriksaan keselamatan fungsional sebagaimana dimaksud dalam Pasal 2 ayat (4) huruf d dilakukan untuk memastikan bahwa Kendaraan Bermotor Listrik harus memenuhi ketentuan sebagai berikut: a. dilengkapi indikator sebagai alat informasi pengemudi saat kondisi kendaraan siap dikendarai;",
+   "evidence_note": "Same voltage condition as 2.4.c. PM 44 Pasal 11 ayat (3) exempts vehicles with a combustion engine from one of the sub-requirements."},
+  {"id": "2.4.e", "name": "Emisi hidrogen", "status": "CONDITIONAL", "condition_field": "battery_electrolyte",
+   "clause": "PM 44/2020 Pasal 12 ayat (1)", "source": "REG15",
+   "quote": "Pengujian terhadap emisi hidrogen sebagaimana dimaksud dalam Pasal 2 ayat (4) huruf e dilakukan pada Kendaraan Bermotor Listrik yang dilengkapi dengan akumulator yang menggunakan cairan pengisi.",
+   "evidence_note": "Applies only to batteries with liquid electrolyte. Battery chemistry is not in the public record."},
+  {"id": "32-33", "name": "Suara (bunyi peringatan)", "status": "CHECK",
+   "clause": "PM 44/2020 Pasal 32 ayat (1) dan Pasal 33", "source": "REG15",
+   "quote": "Kendaraan Bermotor Listrik kategori M, kategori N, dan kategori O dengan mesin pembakaran internal sebagai penggerak utama yang beroperasi secara menerus dikecualikan dari ketentuan sebagaimana dimaksud dalam Pasal 32.",
+   "evidence_note": "Whether the exemption covers this hybrid depends on whether its engine runs continuously: expert to confirm."}
+ ]
+}

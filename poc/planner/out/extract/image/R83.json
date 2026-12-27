@@ -1,0 +1,43 @@
+{
+ "target": "R83",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 152.0,
+ "failed_attempts": [],
+ "score": {
+  "target": "R83",
+  "gold": 2,
+  "gold_found": 2,
+  "missed": [],
+  "extracted": 2,
+  "quotes_verbatim": 2,
+  "quotes_not_found": [],
+  "kind_checked": 2,
+  "kind_agree": 2,
+  "fields_checked": 2,
+  "fields_agree": 1
+ },
+ "criteria": [
+  {
+   "clause": "2.1.1",
+   "kind": "hard",
+   "quote": "The equivalent inertia determined in relation to the reference mass as prescribed in Table A4a/3 of Annex 4a to this Regulation; and",
+   "spec_fields": []
+  },
+  {
+   "clause": "2.1.2",
+   "kind": "hard",
+   "quote": "The engine and vehicle characteristics as defined in Annex 1 to this Regulation.",
+   "spec_fields": [
+    "engine_model",
+    "engine_construction",
+    "engine_power_ps",
+    "engine_power_rpm",
+    "engine_torque_nm",
+    "displacement_cc",
+    "engine_position"
+   ]
+  }
+ ]
+}

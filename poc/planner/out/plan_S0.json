@@ -1,0 +1,1619 @@
+{
+ "ref": {
+  "id": "veloz_hev_V",
+  "title": "New Veloz Hybrid EV - V",
+  "hypothetical": false,
+  "data_quality": []
+ },
+ "cand": {
+  "id": "veloz_hev_V",
+  "title": "New Veloz Hybrid EV - V",
+  "hypothetical": false,
+  "data_quality": []
+ },
+ "differences": [],
+ "coverage_gaps": [],
+ "data_requests": [
+  "axle_capacity_kg",
+  "axle_config",
+  "battery_capacity_kwh",
+  "battery_electrolyte",
+  "battery_voltage_class",
+  "body_material",
+  "brake_auxiliary",
+  "brake_axles",
+  "brake_control",
+  "curb_mass_kg",
+  "door_layout",
+  "electrical_architecture",
+  "engine_compartment",
+  "engine_position",
+  "final_drive_ratio",
+  "frame_type",
+  "gear_count",
+  "gvw_kg",
+  "headlamp_design",
+  "horn",
+  "hv_installation",
+  "mass_distribution",
+  "max_design_speed_kmh",
+  "optional_fittings",
+  "power_transfer",
+  "rear_wheel_steering",
+  "reess_location",
+  "seat_layout",
+  "silencer",
+  "speedometer_type",
+  "stabilizer",
+  "steering_axles",
+  "wiper_layout"
+ ],
+ "unmapped": [],
+ "results": [
+  {
+   "id": "ID-PM33",
+   "title": "Tipe vs Varian (PM 33/2018 jo. PM 30/2020 jo. PM 23/2021)",
+   "regime": "Indonesia - Kemenhub uji tipe",
+   "status": "UNKNOWN",
+   "summary": "No main-spec difference found, but 14 main-spec criteria lack data, so 'same type' cannot be confirmed.",
+   "items": [
+    {
+     "id": "52.7.a",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf a",
+     "quote": "rangka landasan terdiri atas: 1. terpisah dari badan; 2. menyatu dengan badan (monocoque); dan 3. sebagian menyatu sebagian terpisah (semi monocoque)",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "frame_type",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.b.1",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 1",
+     "quote": "tipe/model motor",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_model",
+       "ref": "2NR-VEX",
+       "cand": "2NR-VEX",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.2",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 2",
+     "quote": "konstruksi dasar",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_construction",
+       "ref": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "cand": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.3",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 3",
+     "quote": "jenis bahan bakar atau sumber daya penggerak dan peralatan suplai yang digunakan",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.4",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 4",
+     "quote": "volume silinder atau satuan yang setara untuk kapasitas motor penggerak Kendaraan Bermotor dengan motor penggerak listrik",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "displacement_cc",
+       "ref": 1496.0,
+       "cand": 1496.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.4-EV",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 4 with ayat (8)",
+     "quote": "Satuan untuk kapasitas motor penggerak untuk Kendaraan Bermotor dengan motor penggerak listrik sebagaimana dimaksud pada ayat (7) huruf b angka 4 untuk masing-masing tipe diberikan toleransi batas bawah dan batas atas sebesar 5 % (lima persen).",
+     "rule_note": "Electric-motor capacity is compared on rated power in PS, the unit the public record gives.",
+     "fields": [
+      {
+       "field": "motor_power_ps",
+       "ref": 80.0,
+       "cand": 80.0,
+       "deviation_pct": 0.0,
+       "tolerance": "-5% / +5%",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.5",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 5",
+     "quote": "jumlah dan susunan silinder untuk Kendaraan Bermotor dengan motor penggerak selain listrik atau kombinasi antara motor bakar dan motor listrik",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_construction",
+       "ref": {
+        "cylinders": 4,
+        "layout": "inline"
+       },
+       "cand": {
+        "cylinders": 4,
+        "layout": "inline"
+       },
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.6",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 6 with ayat (9)",
+     "quote": "daya motor maksimum dengan metode uji unjuk kinerja mesin menggunakan metode pengujian Net",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_power_ps",
+       "ref": 91.0,
+       "cand": 91.0,
+       "deviation_pct": 0.0,
+       "tolerance": "-5% / +10%",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.7",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 7 with ayat (9)",
+     "quote": "momen puntir motor",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_torque_nm",
+       "ref": 121.0,
+       "cand": 121.0,
+       "deviation_pct": 0.0,
+       "tolerance": "-5% / +10%",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.b.8",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 8",
+     "quote": "letak",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_position",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.b.9",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf b angka 9 with ayat (10)",
+     "quote": "kapasitas baterai Kendaraan Bermotor dengan motor penggerak listrik",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "battery_capacity_kwh",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.c.1",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf c angka 1",
+     "quote": "jenis pengoperasian meliputi: a) otomatis; b) manual; dan c) kombinasi otomatis dan manual",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "transmission_operation",
+       "ref": "otomatis",
+       "cand": "otomatis",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.c.2",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf c angka 2",
+     "quote": "jenis penerus daya meliputi: a) rantai; b) beit; dan c) propeller shaft",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "power_transfer",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.d",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf d",
+     "quote": "sistem suspensi meliputi: 1. pegas ulir (coil spring); 2. pegas daun (leaf spring); 3. batang torsi (torsion bar); 4. suspensi udara (air spring); 5. telescopic; 6. hidrolis; 7. pneumatis; dan 8. hidro-pneumatis",
+     "rule_note": "The public record names suspension layouts (MacPherson strut, torsion beam), not spring types; layouts are compared as given.",
+     "fields": [
+      {
+       "field": "suspension_front",
+       "ref": "MacPherson Strut",
+       "cand": "MacPherson Strut",
+       "status": "SAME"
+      },
+      {
+       "field": "suspension_rear",
+       "ref": "Torsion Beam",
+       "cand": "Torsion Beam",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.e.1",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf e angka 1",
+     "quote": "jenis rem meliputi: a) cakram (disc); b) teromol (drum); dan c) kombinasi cakram dan teromol",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "brake_type",
+       "ref": "cakram",
+       "cand": "cakram",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.e.2",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf e angka 2",
+     "quote": "sistem pengendalian rem meliputi: a) hidrolis; b) pneumatis; c) hidro-pneumatis; dan d) mekanis",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "brake_control",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.e.3",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf e angka 3",
+     "quote": "sistem pengoperasian rem parkir meliputi: a) tuas; b) stick; c) pedal; dan d) tombol",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "parking_brake_operation",
+       "ref": "tombol",
+       "cand": "tombol",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.e.4",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf e angka 4",
+     "quote": "peralatan bantu rem meliputi: a) tanpa peralatan bantu; b) dengan peralatan bantu meliputi: 1) exhaust brake; dan 2) retarder",
+     "rule_note": "The listed auxiliary devices are exhaust brake and retarder; ABS, EBD and brake assist are not in this list. Not in public spec records.",
+     "fields": [
+      {
+       "field": "brake_auxiliary",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.e.5",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf e angka 5",
+     "quote": "cara kerja sistem rem: a) pada masing-masing sumbu sebagian sumbu; dan b) pada seluruh sumbu",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "brake_axles",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.f",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf f",
+     "quote": "jarak sumbu",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "wheelbase_mm",
+       "ref": 2750.0,
+       "cand": 2750.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.g",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf g; Pasal 55 ayat (3) huruf i",
+     "quote": "lebar jejak (wheelthread) kecuali Sepeda Motor",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "tread_front_mm",
+       "ref": 1515.0,
+       "cand": 1515.0,
+       "status": "SAME"
+      },
+      {
+       "field": "tread_rear_mm",
+       "ref": 1510.0,
+       "cand": 1510.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.h",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf h with ayat (12)",
+     "quote": "berat Kendaraan Bermotor",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "curb_mass_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.i.1",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf i angka 1",
+     "quote": "konfigurasi sumbu",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "axle_config",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.i.2-3",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf i angka 2 dan 3",
+     "quote": "konfigurasi roda penggerak; 3. letak roda penggerak",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "drive",
+       "ref": "FWD",
+       "cand": "FWD",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "52.7.i.4",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf i angka 4",
+     "quote": "jumlah sumbu kemudi (steering axle)",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "steering_axles",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.i.5",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf i angka 5 with ayat (13)",
+     "quote": "ukuran ban memiliki diameter keseluruhan sama",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "tyre_diameter_mm",
+       "ref": 636.8,
+       "cand": 636.8,
+       "deviation_pct": 0.0,
+       "tolerance": "-10% / +10%",
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "within tolerance, but the condition on tyre_load_index cannot be checked",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.i.6",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf i angka 6 with ayat (14)",
+     "quote": "kapasitas atau kekuatan sumbu menurut rancangan",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "axle_capacity_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.i.7",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf i angka 7",
+     "quote": "roda tetap dan roda tidak tetap (passive rear wheel steering)",
+     "rule_note": "Not in public spec records.",
+     "fields": [
+      {
+       "field": "rear_wheel_steering",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "52.7.j",
+     "class": "main",
+     "clause": "Pasal 52 ayat (7) huruf j with ayat (14)",
+     "quote": "JBB dan JBKB",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "gvw_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.a",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf a",
+     "quote": "penambahan jumlah kecepatan (transmisi)",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "gear_count",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.b",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf b",
+     "quote": "sistem keseimbangan (stabilizer)",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "stabilizer",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.d",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf d",
+     "quote": "desain luar lampu utama",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "headlamp_design",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.e",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf e",
+     "quote": "tipe penunjuk kecepatan (speedometer)",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "speedometer_type",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.f-h",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf f, g, h",
+     "quote": "jumlah dan letak penghapus kaca; g. model, jumlah, dan letak pintu; h. model, jumlah, dan letak tempat duduk",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "wiper_layout",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "door_layout",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "seat_layout",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.j",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf j",
+     "quote": "tipe dan jumlah klakson",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "horn",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "55.3.k",
+     "class": "support",
+     "clause": "Pasal 55 ayat (3) huruf k",
+     "quote": "perbandingan gigi akhir (final gear ratio)",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "final_drive_ratio",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    }
+   ],
+   "unclassified": [],
+   "unclassified_note": "For M1, overall dimensions are not listed in Pasal 52 ayat (7) and Pasal 55 ayat (3) huruf c covers dimensions only for vehicles 'selain kategori M1'. A difference is therefore reported for an expert to classify.",
+   "unclassified_quote": "dimensi Kendaraan Bermotor selain kategori M1 berupa panjang total, lebar total, tinggi total, julur depan, julur belakang, jarak bebas (ground clearance), sudut pergi, atau dimensi bak muatan/tangki, sepanjang tidak mengubah spesifikasi utama",
+   "unclassified_clause": "PM 23/2021, Pasal 55 ayat (3) huruf c",
+   "support_diffs": [],
+   "support_unknown": [
+    "55.3.a",
+    "55.3.b",
+    "55.3.d",
+    "55.3.e",
+    "55.3.f-h",
+    "55.3.j",
+    "55.3.k"
+   ],
+   "consequence": null,
+   "sources": [
+    "REG02",
+    "REG19",
+    "REG03"
+   ]
+  },
+  {
+   "id": "ID-PM44",
+   "title": "Uji tipe fisik tambahan kendaraan listrik/hybrid (PM 44/2020 jo. PM 86/2020)",
+   "regime": "Indonesia - Kemenhub uji tipe",
+   "scope_quotes": [
+    {
+     "clause": "PM 44/2020 Pasal 1 angka 3",
+     "source": "REG15",
+     "quote": "Kendaraan Bermotor dengan Motor Penggerak Motor Listrik yang selanjutnya disebut Kendaraan Bermotor Listrik adalah kendaraan yang menggunakan motor listrik sebagai penggerak utama atau penggerak tambahan yang mendapat pasokan listrik dari baterai atau media penyimpanan energi listrik."
+    },
+    {
+     "clause": "PM 86/2020 Pasal I angka 1 (Pasal 1A ayat (1))",
+     "source": "REG18",
+     "quote": "Pengujian Tipe Fisik yang diatur dalam Peraturan Menteri ini meliputi Pengujian Tipe Fisik: a. Kendaraan Bermotor Listrik berbasis sel bahan bakar; dan b. Kendaraan Bermotor Listrik kombinasi motor penggerak menggunakan motor bakar dan motor listrik."
+    },
+    {
+     "clause": "PM 44/2020 Pasal 2 ayat (3)",
+     "source": "REG15",
+     "quote": "Selain melakukan pengujian tipe sebagaimana dimaksud pada ayat (2), Kendaraan Bermotor Listrik harus melakukan penambahan pengujian tipe fisik."
+    }
+   ],
+   "sources": [
+    "REG15",
+    "REG18"
+   ],
+   "status": "EXPERT_REVIEW",
+   "summary": "No difference in the electric-drive data available (missing: battery_capacity_kwh, battery_electrolyte). The loaded clauses do not say whether earlier results can be reused: confirm with Ditjen Hubdat.",
+   "tests": [
+    {
+     "id": "2.4.a",
+     "name": "Akumulator listrik (unjuk kerja)",
+     "status": "REQUIRED",
+     "clause": "PM 44/2020 Pasal 2 ayat (4) huruf a; Pasal 8 ayat (1)",
+     "source": "REG15",
+     "quote": "Pengujian terhadap unjuk kerja akumulator listrik sebagaimana dalam Pasal 2 ayat (4) huruf a dilakukan di luar Unit Pelaksana Uji Tipe oleh: a. lembaga pengujian atau laboratorium uji dalam negeri yang terakreditasi oleh Komite Akreditasi Nasional; b. laboratorium uji luar negeri yang diakui oleh Asia Pacific Accreditation Cooperation/International Laboratory Accreditation Cooperation; atau c. organisasi akreditasi laboratorium internasional lainnya.",
+     "evidence_note": "Evidence can come from an accredited lab outside Indonesia (Pasal 8 ayat (1) huruf b); PM 44 Pasal 8 ayat (3) also allows an SNI certificate.",
+     "result": "REQUIRED"
+    },
+    {
+     "id": "2.4.b",
+     "name": "Alat pengisian ulang energi listrik",
+     "status": "CHECK",
+     "clause": "PM 44/2020 Pasal 9",
+     "source": "REG15",
+     "quote": "Pengujian terhadap alat pengisian ulang energi listrik sebagaimana dimaksud dalam Pasal 2 ayat (4) huruf b dilakukan untuk memeriksa pemenuhan pemasangan indikator pengisian akumulator untuk Kendaraan Bermotor Listrik.",
+     "evidence_note": "How this applies to a hybrid that cannot be charged from outside is not settled by the clauses loaded: expert to confirm.",
+     "result": "EXPERT_REVIEW"
+    },
+    {
+     "id": "2.4.c",
+     "name": "Perlindungan sentuh listrik",
+     "status": "CONDITIONAL",
+     "condition_field": "battery_voltage_class",
+     "clause": "PM 86/2020 Pasal 2 ayat (5); PM 44/2020 Pasal 10 ayat (1)",
+     "source": "REG18",
+     "quote": "Penambahan pengujian tipe fisik sebagaimana pada ayat (4) huruf c dan huruf d dilakukan terhadap Kendaraan Bermotor Listrik dengan akumulator yang memenuhi ketentuan: a. tegangan lebih besar dari 60 (enam puluh) Volt dan lebih kecil atau sama dengan 1500 V DC (seribu lima ratus Volt direct current); atau b. tegangan lebih besar dari 30 (tiga puluh) Volt dan lebih kecil atau sama dengan 1000 V AC (seribu Volt alternate current).",
+     "evidence_note": "Applies if the traction battery voltage is in the stated band. The voltage is not in the public record.",
+     "result": "DATA_NEEDED",
+     "data_needed": "battery_voltage_class"
+    },
+    {
+     "id": "2.4.d",
+     "name": "Keselamatan fungsional",
+     "status": "CONDITIONAL",
+     "condition_field": "battery_voltage_class",
+     "clause": "PM 86/2020 Pasal 2 ayat (5); PM 44/2020 Pasal 11",
+     "source": "REG15",
+     "quote": "Pemeriksaan keselamatan fungsional sebagaimana dimaksud dalam Pasal 2 ayat (4) huruf d dilakukan untuk memastikan bahwa Kendaraan Bermotor Listrik harus memenuhi ketentuan sebagai berikut: a. dilengkapi indikator sebagai alat informasi pengemudi saat kondisi kendaraan siap dikendarai;",
+     "evidence_note": "Same voltage condition as 2.4.c. PM 44 Pasal 11 ayat (3) exempts vehicles with a combustion engine from one of the sub-requirements.",
+     "result": "DATA_NEEDED",
+     "data_needed": "battery_voltage_class"
+    },
+    {
+     "id": "2.4.e",
+     "name": "Emisi hidrogen",
+     "status": "CONDITIONAL",
+     "condition_field": "battery_electrolyte",
+     "clause": "PM 44/2020 Pasal 12 ayat (1)",
+     "source": "REG15",
+     "quote": "Pengujian terhadap emisi hidrogen sebagaimana dimaksud dalam Pasal 2 ayat (4) huruf e dilakukan pada Kendaraan Bermotor Listrik yang dilengkapi dengan akumulator yang menggunakan cairan pengisi.",
+     "evidence_note": "Applies only to batteries with liquid electrolyte. Battery chemistry is not in the public record.",
+     "result": "DATA_NEEDED",
+     "data_needed": "battery_electrolyte"
+    },
+    {
+     "id": "32-33",
+     "name": "Suara (bunyi peringatan)",
+     "status": "CHECK",
+     "clause": "PM 44/2020 Pasal 32 ayat (1) dan Pasal 33",
+     "source": "REG15",
+     "quote": "Kendaraan Bermotor Listrik kategori M, kategori N, dan kategori O dengan mesin pembakaran internal sebagai penggerak utama yang beroperasi secara menerus dikecualikan dari ketentuan sebagaimana dimaksud dalam Pasal 32.",
+     "evidence_note": "Whether the exemption covers this hybrid depends on whether its engine runs continuously: expert to confirm.",
+     "result": "EXPERT_REVIEW"
+    }
+   ]
+  },
+  {
+   "id": "R100",
+   "title": "UN R100 - electric power train safety",
+   "doc": "E/ECE/TRANS/505/Rev.2/Add.99/Rev.3 (23 March 2022; up to 03 series)",
+   "source": "UNR100",
+   "definition_clause": "para. 2.51",
+   "extension": null,
+   "note": null,
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 1 criteria lack data.",
+   "items": [
+    {
+     "id": "2.51(a)",
+     "class": "hard",
+     "clause": null,
+     "quote": "\"Vehicle type\" means vehicles which do not differ in such essential aspects as: (a) Installation of the electric power train and the galvanically connected high voltage bus;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "hv_installation",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.51(b)",
+     "class": "hard",
+     "clause": null,
+     "quote": "(b) Nature and type of electric power train and the galvanically connected high voltage components.",
+     "rule_note": "Motor power is used as a proxy for 'type of electric power train'; an engineer must confirm against the real component list.",
+     "fields": [
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)",
+       "status": "SAME"
+      },
+      {
+       "field": "motor_power_ps",
+       "ref": 80.0,
+       "cand": 80.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    }
+   ]
+  },
+  {
+   "id": "R94",
+   "title": "UN R94 - frontal collision occupant protection",
+   "doc": "E/ECE/TRANS/505/Rev.1/Add.93/Rev.4 (29 December 2022)",
+   "source": "UNR094",
+   "definition_clause": "para. 2.6",
+   "extension": {
+    "clause": "para. 7.1",
+    "quote": "Every modification of the vehicle type with regard to this UN Regulation shall be notified to the Type Approval Authority which approved that vehicle type. The Type Approval Authority may then either: (a) Decide, in consultation with the manufacturer, to grant a new type approval; or (b) Apply the procedure contained in paragraph 7.1.1. (Revision) and, if applicable, the procedure contained in paragraph 7.1.2. (Extension)."
+   },
+   "note": null,
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 6 criteria lack data.",
+   "items": [
+    {
+     "id": "2.6.1",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The length and width of the vehicle, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "length_mm",
+       "ref": 4475.0,
+       "cand": 4475.0,
+       "status": "SAME"
+      },
+      {
+       "field": "width_mm",
+       "ref": 1750.0,
+       "cand": 1750.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.6.2",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The structure, dimensions, lines and materials of the part of the vehicle forward of the transverse plane through the \"R\" point of the driver's seat, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "frame_type",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.6.3",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The lines and inside dimensions of the passenger compartment and the type of protective system, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+     "rule_note": "airbag_config added on 18 Dec 2026: airbags are part of 'the type of protective system' [I]. Whether a change has a negative effect on the frontal impact result is for the engineer to judge; side and curtain airbags are mainly a side-impact (UN R95) matter, which is not loaded.",
+     "fields": [
+      {
+       "field": "seat_layout",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "airbag_config",
+       "ref": "driver+passenger",
+       "cand": "driver+passenger",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.6.4",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The siting (front, rear or centre) and the orientation (transversal or longitudinal) of the engine, in so far as they have a negative effect on the result of the impact test procedure as prescribed in this Regulation;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_position",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.6.5",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The unladen mass, in so far as there is a negative effect on the result of the impact test prescribed in this Regulation;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "curb_mass_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.6.6",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The optional arrangements or fittings provided by the manufacturer, in so far as they have a negative effect on the result of the impact test prescribed in this Regulation",
+     "rule_note": "No public spec record lists optional fittings (a dealer or factory body kit such as Modellista would be one). Always needs data from engineering.",
+     "fields": [
+      {
+       "field": "optional_fittings",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.6.7",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The locations of the REESS, in so far as they have a negative effect on the result of the impact test prescribed in this Regulation.",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)"
+      },
+      {
+       "field": "reess_location",
+       "ref": null,
+       "cand": null
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    }
+   ]
+  },
+  {
+   "id": "R51",
+   "title": "UN R51 - sound emissions (M and N)",
+   "doc": "E/ECE/TRANS/505/Rev.1/Add.50/Rev.3 (5 February 2016)",
+   "source": "UNR051",
+   "definition_clause": "para. 2.2",
+   "extension": {
+    "clause": "para. 7.1",
+    "quote": "Every modification of the vehicle type shall be notified to the Type Approval Authority which approved the vehicle type. The Type Approval Authority may then either: 7.1.1. Consider that the modifications made are unlikely to have an appreciable adverse effect and that in any case the vehicle still complies with the requirements, or 7.1.2. Require a further test report from the Technical Service responsible for conducting the tests."
+   },
+   "note": "Loaded: paragraph 2.2.1, for vehicles tested according to Annex 3 paragraph 3.1.2.1 (the method that uses the power-to-mass ratio). Paragraph 2.2.2, for vehicles tested according to Annex 3 paragraph 3.1.2.2, is not loaded. Which method applies to which vehicle category was not checked here.",
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 2 criteria lack data.",
+   "items": [
+    {
+     "id": "2.2.1.1",
+     "class": "hard",
+     "clause": null,
+     "quote": "The shape or materials of the engine compartment and its soundproofing;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_compartment",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.2.1.2",
+     "class": "hard",
+     "clause": null,
+     "quote": "The type of engine (positive or compression ignition, two- or four-stroke, reciprocating or rotary piston), number and capacity of cylinders, number and type of carburettors or injection system, arrangement of valves, or the type of electric motor;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_construction",
+       "ref": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "cand": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "status": "SAME"
+      },
+      {
+       "field": "displacement_cc",
+       "ref": 1496.0,
+       "cand": 1496.0,
+       "status": "SAME"
+      },
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)",
+       "status": "SAME"
+      },
+      {
+       "field": "motor_power_ps",
+       "ref": 80.0,
+       "cand": 80.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.2.1.3",
+     "class": "hard",
+     "clause": null,
+     "quote": "Rated maximum net power and corresponding rated engine speed(s); however if the rated maximum net power and the corresponding rated engine speed differs only due to different engine mappings, these vehicles may be regarded as from the same type;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_power_ps",
+       "ref": 91.0,
+       "cand": 91.0,
+       "status": "SAME"
+      },
+      {
+       "field": "engine_power_rpm",
+       "ref": 5500.0,
+       "cand": 5500.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.2.1.4",
+     "class": "hard",
+     "clause": null,
+     "quote": "The silencing system.",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "silencer",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    }
+   ]
+  },
+  {
+   "id": "R83",
+   "title": "UN R83 - pollutant emissions (light duty)",
+   "doc": "E/ECE/TRANS/505/Rev.1/Add.82/Rev.5 (4 February 2015)",
+   "source": "UNR083",
+   "definition_clause": "para. 2.1",
+   "extension": null,
+   "note": null,
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 1 criteria lack data.",
+   "items": [
+    {
+     "id": "2.1.1",
+     "class": "hard",
+     "clause": null,
+     "quote": "The equivalent inertia determined in relation to the reference mass as prescribed in Table A4a/3 of Annex 4a to this Regulation; and",
+     "rule_note": "Compared on unladen mass as a stand-in for the inertia class.",
+     "fields": [
+      {
+       "field": "curb_mass_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.1.2",
+     "class": "hard",
+     "clause": null,
+     "quote": "The engine and vehicle characteristics as defined in Annex 1 to this Regulation.",
+     "rule_note": "Annex 1 lists many more characteristics; only those in the public record are compared.",
+     "fields": [
+      {
+       "field": "engine_model",
+       "ref": "2NR-VEX",
+       "cand": "2NR-VEX",
+       "status": "SAME"
+      },
+      {
+       "field": "engine_construction",
+       "ref": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "cand": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "status": "SAME"
+      },
+      {
+       "field": "displacement_cc",
+       "ref": 1496.0,
+       "cand": 1496.0,
+       "status": "SAME"
+      },
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)",
+       "status": "SAME"
+      },
+      {
+       "field": "transmission_operation",
+       "ref": "otomatis",
+       "cand": "otomatis",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    }
+   ]
+  },
+  {
+   "id": "R101",
+   "title": "UN R101 - CO2, fuel and energy consumption",
+   "doc": "E/ECE/TRANS/505/Rev.2/Add.100/Rev.3 (12 April 2013)",
+   "source": "UNR101",
+   "definition_clause": "para. 2.2",
+   "extension": {
+    "clause": "para. 6.1",
+    "quote": "Every modification of the approved type shall be notified to the Type Approval Authority which approved the type. The Authority may then either: 6.1.1. Consider that the modifications made are unlikely to have an appreciable adverse effect on the values of CO and fuel consumption or electric energy 2 consumption and that, in this case, the original approval will be valid for the modified vehicle type; or 6.1.2. Require a further test report from the Technical Service responsible for conducting the tests according to conditions in paragraph 7. below."
+   },
+   "note": null,
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 1 criteria lack data.",
+   "items": [
+    {
+     "id": "2.2-body",
+     "class": "judgement",
+     "clause": null,
+     "quote": "\"Vehicle type\" means a category of power driven vehicles which do not differ in such essential respects as body, power train, transmission, traction battery (if applicable), tyres and unladen mass;",
+     "rule_note": "'Body' is not defined further here; overall dimensions are only a stand-in, so a difference goes to the engineer.",
+     "fields": [
+      {
+       "field": "length_mm",
+       "ref": 4475.0,
+       "cand": 4475.0,
+       "status": "SAME"
+      },
+      {
+       "field": "width_mm",
+       "ref": 1750.0,
+       "cand": 1750.0,
+       "status": "SAME"
+      },
+      {
+       "field": "height_mm",
+       "ref": 1700.0,
+       "cand": 1700.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.2",
+     "class": "hard",
+     "clause": null,
+     "quote": "\"Vehicle type\" means a category of power driven vehicles which do not differ in such essential respects as body, power train, transmission, traction battery (if applicable), tyres and unladen mass;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)",
+       "status": "SAME"
+      },
+      {
+       "field": "engine_model",
+       "ref": "2NR-VEX",
+       "cand": "2NR-VEX",
+       "status": "SAME"
+      },
+      {
+       "field": "displacement_cc",
+       "ref": 1496.0,
+       "cand": 1496.0,
+       "status": "SAME"
+      },
+      {
+       "field": "engine_power_ps",
+       "ref": 91.0,
+       "cand": 91.0,
+       "status": "SAME"
+      },
+      {
+       "field": "motor_power_ps",
+       "ref": 80.0,
+       "cand": 80.0,
+       "status": "SAME"
+      },
+      {
+       "field": "system_power_ps",
+       "ref": 111.0,
+       "cand": 111.0,
+       "status": "SAME"
+      },
+      {
+       "field": "transmission_operation",
+       "ref": "otomatis",
+       "cand": "otomatis",
+       "status": "SAME"
+      },
+      {
+       "field": "gear_count",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "battery_capacity_kwh",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "tyre_size",
+       "ref": "205/50 R17",
+       "cand": "205/50 R17",
+       "status": "SAME"
+      },
+      {
+       "field": "curb_mass_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "title": "UN R10 - electromagnetic compatibility",
+   "doc": "E/ECE/TRANS/505/Add.9/Rev.6 (20 November 2019)",
+   "source": "UNR010",
+   "definition_clause": "para. 2.9",
+   "extension": null,
+   "note": null,
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 3 criteria lack data.",
+   "items": [
+    {
+     "id": "2.9.1",
+     "class": "judgement",
+     "clause": null,
+     "quote": "\"Vehicle type\" in relation to electromagnetic compatibility includes all vehicles, which do not differ essentially in such respects as: 2.9.1. The overall size and shape of the engine compartment;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_compartment",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.9.2",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The general arrangement of the electrical and/or electronic components and the general wiring arrangement;",
+     "rule_note": "A change from an engine-only to a hybrid power train adds high-voltage electrical components by definition; whether this is an essential difference is for the engineer and authority.",
+     "fields": [
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)"
+      },
+      {
+       "field": "electrical_architecture",
+       "ref": null,
+       "cand": null
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.9.3",
+     "class": "judgement",
+     "clause": null,
+     "quote": "The primary material of which the body or shell of the vehicle is constructed (for example, a steel, aluminium or fiberglass body shell).",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "body_material",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    }
+   ]
+  },
+  {
+   "id": "R13H",
+   "title": "UN R13-H - braking of passenger cars",
+   "doc": "E/ECE/TRANS/505/Rev.2/Add.12H/Rev.4 (5 June 2018)",
+   "source": "UNR013H",
+   "definition_clause": "para. 2.2",
+   "extension": null,
+   "note": null,
+   "status": "UNKNOWN",
+   "summary": "No difference found, but 2 criteria lack data.",
+   "items": [
+    {
+     "id": "2.2.1-2.2.3",
+     "class": "hard",
+     "clause": null,
+     "quote": "The maximum mass, as defined in paragraph 2.11. below; 2.2.2. The distribution of mass among the axles; 2.2.3. The maximum design speed;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "gvw_kg",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "mass_distribution",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "max_design_speed_kmh",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.2.4",
+     "class": "hard",
+     "clause": null,
+     "quote": "A different type of braking equipment, with more particular reference to the presence or otherwise of equipment for braking a trailer or any presence of electric braking system;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "brake_type",
+       "ref": "cakram",
+       "cand": "cakram",
+       "status": "SAME"
+      },
+      {
+       "field": "parking_brake_operation",
+       "ref": "tombol",
+       "cand": "tombol",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.2.4-EBS",
+     "class": "judgement",
+     "clause": null,
+     "quote": "any presence of electric braking system",
+     "rule_note": "Whether the hybrid's regenerative braking counts as an 'electric braking system' here is for the engineer to confirm.",
+     "fields": [
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)"
+      },
+      {
+       "field": "powertrain",
+       "ref": "HEV (gasoline engine + electric motor)",
+       "cand": "HEV (gasoline engine + electric motor)"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.2.5",
+     "class": "hard",
+     "clause": null,
+     "quote": "The engine type;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "engine_model",
+       "ref": "2NR-VEX",
+       "cand": "2NR-VEX",
+       "status": "SAME"
+      },
+      {
+       "field": "engine_construction",
+       "ref": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "cand": {
+        "cylinders": 4,
+        "layout": "inline",
+        "valves": 16,
+        "camshaft": "DOHC",
+        "vvt": "dual VVT-i"
+       },
+       "status": "SAME"
+      },
+      {
+       "field": "displacement_cc",
+       "ref": 1496.0,
+       "cand": 1496.0,
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    },
+    {
+     "id": "2.2.6-2.2.7",
+     "class": "hard",
+     "clause": null,
+     "quote": "The number and ratios of gears; 2.2.7. The final drive ratios;",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "transmission_operation",
+       "ref": "otomatis",
+       "cand": "otomatis",
+       "status": "SAME"
+      },
+      {
+       "field": "gear_count",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      },
+      {
+       "field": "final_drive_ratio",
+       "ref": null,
+       "cand": null,
+       "status": "UNKNOWN"
+      }
+     ],
+     "note": "",
+     "status": "UNKNOWN"
+    },
+    {
+     "id": "2.2.8",
+     "class": "hard",
+     "clause": null,
+     "quote": "The tyre dimensions.",
+     "rule_note": null,
+     "fields": [
+      {
+       "field": "tyre_size",
+       "ref": "205/50 R17",
+       "cand": "205/50 R17",
+       "status": "SAME"
+      }
+     ],
+     "note": "",
+     "status": "SAME"
+    }
+   ]
+  }
+ ],
+ "scenario": {
+  "id": "S0",
+  "ref": "veloz_hev_V",
+  "cand": "veloz_hev_V",
+  "title": "Control: Veloz Hybrid V against itself",
+  "purpose": "The engine must find no difference. Anything other than SAME/UNKNOWN is a bug.",
+  "short": "Kontrol: Veloz HEV V = dirinya"
+ }
+}

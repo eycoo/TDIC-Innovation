@@ -1,0 +1,47 @@
+{
+ "target": "R10",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 158.9,
+ "failed_attempts": [],
+ "score": {
+  "target": "R10",
+  "gold": 3,
+  "gold_found": 3,
+  "missed": [],
+  "extracted": 3,
+  "quotes_verbatim": 3,
+  "quotes_not_found": [],
+  "kind_checked": 3,
+  "kind_agree": 3,
+  "fields_checked": 3,
+  "fields_agree": 3
+ },
+ "criteria": [
+  {
+   "clause": "2.9.1",
+   "kind": "judgement",
+   "quote": "The overall size and shape of the engine compartment;",
+   "spec_fields": [
+    "engine_compartment"
+   ]
+  },
+  {
+   "clause": "2.9.2",
+   "kind": "judgement",
+   "quote": "The general arrangement of the electrical and/or electronic components and the general wiring arrangement;",
+   "spec_fields": [
+    "electrical_architecture"
+   ]
+  },
+  {
+   "clause": "2.9.3",
+   "kind": "judgement",
+   "quote": "The primary material of which the body or shell of the vehicle is constructed (for example, a steel, aluminium or fiberglass body shell). The presence of panels of different material does not change the vehicle type provided the primary material of the body is unchanged. However, such variations shall be notified.",
+   "spec_fields": [
+    "body_material"
+   ]
+  }
+ ]
+}

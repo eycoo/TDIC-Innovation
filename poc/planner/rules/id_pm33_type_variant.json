@@ -1,0 +1,439 @@
+{
+ "id": "ID-PM33",
+ "regime": "Indonesia - Kemenhub uji tipe",
+ "title": "Tipe vs Varian (PM 33/2018 jo. PM 30/2020 jo. PM 23/2021)",
+ "kind": "id_type_variant",
+ "sources": [
+  "REG02",
+  "REG19",
+  "REG03"
+ ],
+ "version_note": "Pasal 52 and 55 as amended by PM 23/2021 (BN 646/2021). No later amendment found in a search on 2026-12-18; not confirmed with JDIH Kemenhub.",
+ "consequence": {
+  "NEW_TYPE": {
+   "clause": "PM 33/2018 Pasal 54 ayat (2)",
+   "source": "REG02",
+   "quote": "Dalam hal salah satu atau lebih dari spesifikasi teknis utama sebagaimana dimaksud dalam Pasal 52 ayat (7) dan Pasal 53 ayat (2) terdapat perbedaan maka Seri Produksi Kendaraan Bermotor ditetapkan sebagai tipe yang berbeda, dan wajib dilakukan Uji TipeKendaraan Bermotor baru."
+  },
+  "VARIANT": {
+   "clause": "PM 23/2021, Pasal 55 ayat (4)-(5)",
+   "source": "REG03",
+   "quote": "Varian Kendaraan Bermotor, Kereta Gandengan, dan Kereta Tempelan sebagaimana dimaksud pada ayat (1) wajib dilakukan pemeriksaan Varian. (5) Pelaksanaan pemeriksaan Varian Kendaraan Bermotor sebagaimana dimaksud pada ayat (4) dilakukan dengan cara membandingkan fisik Kendaraan Bermotor yang telah memiliki SUT."
+  }
+ },
+ "unclassified_watch": {
+  "fields": [
+   "length_mm",
+   "width_mm",
+   "height_mm",
+   "ground_clearance_mm"
+  ],
+  "when_category": "M1",
+  "note": "For M1, overall dimensions are not listed in Pasal 52 ayat (7) and Pasal 55 ayat (3) huruf c covers dimensions only for vehicles 'selain kategori M1'. A difference is therefore reported for an expert to classify.",
+  "quote": "dimensi Kendaraan Bermotor selain kategori M1 berupa panjang total, lebar total, tinggi total, julur depan, julur belakang, jarak bebas (ground clearance), sudut pergi, atau dimensi bak muatan/tangki, sepanjang tidak mengubah spesifikasi utama",
+  "clause": "PM 23/2021, Pasal 55 ayat (3) huruf c",
+  "source": "REG03"
+ },
+ "criteria": [
+  {
+   "id": "52.7.a",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "frame_type"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf a",
+   "quote": "rangka landasan terdiri atas: 1. terpisah dari badan; 2. menyatu dengan badan (monocoque); dan 3. sebagian menyatu sebagian terpisah (semi monocoque)"
+  },
+  {
+   "id": "52.7.b.1",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "engine_model"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf b angka 1",
+   "quote": "tipe/model motor"
+  },
+  {
+   "id": "52.7.b.2",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "engine_construction"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf b angka 2",
+   "quote": "konstruksi dasar"
+  },
+  {
+   "id": "52.7.b.3",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "powertrain"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf b angka 3",
+   "quote": "jenis bahan bakar atau sumber daya penggerak dan peralatan suplai yang digunakan"
+  },
+  {
+   "id": "52.7.b.4",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "displacement_cc"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf b angka 4",
+   "quote": "volume silinder atau satuan yang setara untuk kapasitas motor penggerak Kendaraan Bermotor dengan motor penggerak listrik"
+  },
+  {
+   "id": "52.7.b.4-EV",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "motor_power_ps"
+   ],
+   "lower_pct": 5,
+   "upper_pct": 5,
+   "only_if_present": "motor_power_ps",
+   "clause": "Pasal 52 ayat (7) huruf b angka 4 with ayat (8)",
+   "quote": "Satuan untuk kapasitas motor penggerak untuk Kendaraan Bermotor dengan motor penggerak listrik sebagaimana dimaksud pada ayat (7) huruf b angka 4 untuk masing-masing tipe diberikan toleransi batas bawah dan batas atas sebesar 5 % (lima persen).",
+   "note": "Electric-motor capacity is compared on rated power in PS, the unit the public record gives."
+  },
+  {
+   "id": "52.7.b.5",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "engine_construction"
+   ],
+   "subkeys": [
+    "cylinders",
+    "layout"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf b angka 5",
+   "quote": "jumlah dan susunan silinder untuk Kendaraan Bermotor dengan motor penggerak selain listrik atau kombinasi antara motor bakar dan motor listrik"
+  },
+  {
+   "id": "52.7.b.6",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "engine_power_ps"
+   ],
+   "lower_pct": 5,
+   "upper_pct": 10,
+   "clause": "Pasal 52 ayat (7) huruf b angka 6 with ayat (9)",
+   "quote": "daya motor maksimum dengan metode uji unjuk kinerja mesin menggunakan metode pengujian Net",
+   "tolerance_quote": "Besarnya daya motor maksimum dan momen puntir motor maksimum pada kecepatan putaran (rotation per minute/rpm) tertentu sebagaimana dimaksud pada ayat (7) huruf b angka 6 dan angka 7 untuk masing-masing tipe diberikan toleransi batas bawah 5 % (lima persen) dan batas atas sebesar 10 % (sepuluh persen)."
+  },
+  {
+   "id": "52.7.b.7",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "engine_torque_nm"
+   ],
+   "lower_pct": 5,
+   "upper_pct": 10,
+   "clause": "Pasal 52 ayat (7) huruf b angka 7 with ayat (9)",
+   "quote": "momen puntir motor"
+  },
+  {
+   "id": "52.7.b.8",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "engine_position"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf b angka 8",
+   "quote": "letak"
+  },
+  {
+   "id": "52.7.b.9",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "battery_capacity_kwh"
+   ],
+   "lower_pct": 10,
+   "upper_pct": 10,
+   "only_if_present": "motor_power_ps",
+   "clause": "Pasal 52 ayat (7) huruf b angka 9 with ayat (10)",
+   "quote": "kapasitas baterai Kendaraan Bermotor dengan motor penggerak listrik",
+   "tolerance_quote": "Satuan untuk kapasitas baterai Kendaraan Bermotor dengan motor penggerak listrik sebagaimana dimaksud pada ayat (7) huruf b angka 9 untuk masing-masing tipe diberikan toleransi batas bawah dan batas atas sebesar 10 % (sepuluh persen)."
+  },
+  {
+   "id": "52.7.c.1",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "transmission_operation"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf c angka 1",
+   "quote": "jenis pengoperasian meliputi: a) otomatis; b) manual; dan c) kombinasi otomatis dan manual"
+  },
+  {
+   "id": "52.7.c.2",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "power_transfer"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf c angka 2",
+   "quote": "jenis penerus daya meliputi: a) rantai; b) beit; dan c) propeller shaft"
+  },
+  {
+   "id": "52.7.d",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "suspension_front",
+    "suspension_rear"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf d",
+   "quote": "sistem suspensi meliputi: 1. pegas ulir (coil spring); 2. pegas daun (leaf spring); 3. batang torsi (torsion bar); 4. suspensi udara (air spring); 5. telescopic; 6. hidrolis; 7. pneumatis; dan 8. hidro-pneumatis",
+   "note": "The public record names suspension layouts (MacPherson strut, torsion beam), not spring types; layouts are compared as given."
+  },
+  {
+   "id": "52.7.e.1",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "brake_type"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf e angka 1",
+   "quote": "jenis rem meliputi: a) cakram (disc); b) teromol (drum); dan c) kombinasi cakram dan teromol"
+  },
+  {
+   "id": "52.7.e.2",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "brake_control"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf e angka 2",
+   "quote": "sistem pengendalian rem meliputi: a) hidrolis; b) pneumatis; c) hidro-pneumatis; dan d) mekanis"
+  },
+  {
+   "id": "52.7.e.3",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "parking_brake_operation"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf e angka 3",
+   "quote": "sistem pengoperasian rem parkir meliputi: a) tuas; b) stick; c) pedal; dan d) tombol"
+  },
+  {
+   "id": "52.7.e.4",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "brake_auxiliary"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf e angka 4",
+   "quote": "peralatan bantu rem meliputi: a) tanpa peralatan bantu; b) dengan peralatan bantu meliputi: 1) exhaust brake; dan 2) retarder",
+   "note": "The listed auxiliary devices are exhaust brake and retarder; ABS, EBD and brake assist are not in this list. Not in public spec records."
+  },
+  {
+   "id": "52.7.e.5",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "brake_axles"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf e angka 5",
+   "quote": "cara kerja sistem rem: a) pada masing-masing sumbu sebagian sumbu; dan b) pada seluruh sumbu"
+  },
+  {
+   "id": "52.7.f",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "wheelbase_mm"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf f",
+   "quote": "jarak sumbu"
+  },
+  {
+   "id": "52.7.g",
+   "class": "main",
+   "compare": "tread_m1",
+   "fields": [
+    "tread_front_mm",
+    "tread_rear_mm"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf g; Pasal 55 ayat (3) huruf i",
+   "quote": "lebar jejak (wheelthread) kecuali Sepeda Motor",
+   "support_quote": "lebar jejak khusus untuk Kendaraan Bermotor kategori M1 yang diakibatkan perubahan ukuran ban dan/atau velg"
+  },
+  {
+   "id": "52.7.h",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "curb_mass_kg"
+   ],
+   "lower_pct": 10,
+   "upper_pct": 5,
+   "clause": "Pasal 52 ayat (7) huruf h with ayat (12)",
+   "quote": "berat Kendaraan Bermotor",
+   "tolerance_quote": "Berat Kendaraan Bermotor sebagaimana dimaksud pada ayat (7) huruf h untuk masing-masing tipe diberikan toleransi batas bawah sebesar 10 % (sepuluh persen) dan batas atas sebesar 5 % (lima persen)."
+  },
+  {
+   "id": "52.7.i.1",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "axle_config"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf i angka 1",
+   "quote": "konfigurasi sumbu"
+  },
+  {
+   "id": "52.7.i.2-3",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "drive"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf i angka 2 dan 3",
+   "quote": "konfigurasi roda penggerak; 3. letak roda penggerak"
+  },
+  {
+   "id": "52.7.i.4",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "steering_axles"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf i angka 4",
+   "quote": "jumlah sumbu kemudi (steering axle)"
+  },
+  {
+   "id": "52.7.i.5",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "tyre_diameter_mm"
+   ],
+   "lower_pct": 10,
+   "upper_pct": 10,
+   "requires": [
+    "tyre_load_index"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf i angka 5 with ayat (13)",
+   "quote": "ukuran ban memiliki diameter keseluruhan sama",
+   "tolerance_quote": "Ukuran diameter keseluruhan ban sebagaimana dimaksud pada ayat (7) huruf i angka 5 untuk masing-masing diberikan toleransi batas bawah dan atas sebesar 10 % (sepuluh persen) dengan perbedaan kemampuan beban dari ban maksimum sama."
+  },
+  {
+   "id": "52.7.i.6",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "axle_capacity_kg"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf i angka 6 with ayat (14)",
+   "quote": "kapasitas atau kekuatan sumbu menurut rancangan",
+   "lower_pct": 10,
+   "upper_pct": 5,
+   "tolerance_quote": "Kapasitas atau kekuatan sumbu menurut rancangan serta JBB dan JBKB sebagaimana dimaksud pada ayat (7) huruf i angka 6 dan huruf j untuk masing-masing tipe diberikan toleransi batas bawah sebesar 10 % (sepuluh persen) dan batas atas sebesar 5 % (lima persen)."
+  },
+  {
+   "id": "52.7.i.7",
+   "class": "main",
+   "compare": "equal",
+   "fields": [
+    "rear_wheel_steering"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf i angka 7",
+   "quote": "roda tetap dan roda tidak tetap (passive rear wheel steering)",
+   "note": "Not in public spec records."
+  },
+  {
+   "id": "52.7.j",
+   "class": "main",
+   "compare": "tolerance",
+   "fields": [
+    "gvw_kg"
+   ],
+   "clause": "Pasal 52 ayat (7) huruf j with ayat (14)",
+   "quote": "JBB dan JBKB",
+   "lower_pct": 10,
+   "upper_pct": 5,
+   "tolerance_quote": "Kapasitas atau kekuatan sumbu menurut rancangan serta JBB dan JBKB sebagaimana dimaksud pada ayat (7) huruf i angka 6 dan huruf j untuk masing-masing tipe diberikan toleransi batas bawah sebesar 10 % (sepuluh persen) dan batas atas sebesar 5 % (lima persen)."
+  },
+  {
+   "id": "55.3.a",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "gear_count"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf a",
+   "quote": "penambahan jumlah kecepatan (transmisi)"
+  },
+  {
+   "id": "55.3.b",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "stabilizer"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf b",
+   "quote": "sistem keseimbangan (stabilizer)"
+  },
+  {
+   "id": "55.3.d",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "headlamp_design"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf d",
+   "quote": "desain luar lampu utama"
+  },
+  {
+   "id": "55.3.e",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "speedometer_type"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf e",
+   "quote": "tipe penunjuk kecepatan (speedometer)"
+  },
+  {
+   "id": "55.3.f-h",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "wiper_layout",
+    "door_layout",
+    "seat_layout"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf f, g, h",
+   "quote": "jumlah dan letak penghapus kaca; g. model, jumlah, dan letak pintu; h. model, jumlah, dan letak tempat duduk"
+  },
+  {
+   "id": "55.3.j",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "horn"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf j",
+   "quote": "tipe dan jumlah klakson"
+  },
+  {
+   "id": "55.3.k",
+   "class": "support",
+   "compare": "equal",
+   "fields": [
+    "final_drive_ratio"
+   ],
+   "clause": "Pasal 55 ayat (3) huruf k",
+   "quote": "perbandingan gigi akhir (final gear ratio)"
+  }
+ ]
+}

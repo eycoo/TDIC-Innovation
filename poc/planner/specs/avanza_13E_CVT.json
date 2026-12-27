@@ -1,0 +1,690 @@
+{
+ "id": "avanza_13E_CVT",
+ "title": "All New Avanza 1.3 E CVT",
+ "hypothetical": false,
+ "source": {
+  "id": "TOY12",
+  "record": "E Type / 1.3 E CVT",
+  "api_record_id": 13347
+ },
+ "fields": {
+  "length_mm": {
+   "value": 4395.0,
+   "src": "TOY12",
+   "raw_label": "Panjang / Length (mm)",
+   "raw_value": "4,395",
+   "label": "V",
+   "note": null
+  },
+  "width_mm": {
+   "value": 1730.0,
+   "src": "TOY12",
+   "raw_label": "Lebar / Width (mm)",
+   "raw_value": "1,730",
+   "label": "V",
+   "note": null
+  },
+  "height_mm": {
+   "value": 1665.0,
+   "src": "TOY12",
+   "raw_label": "Tinggi / Height (mm)",
+   "raw_value": "1,665",
+   "label": "V",
+   "note": null
+  },
+  "wheelbase_mm": {
+   "value": 2750.0,
+   "src": "TOY12",
+   "raw_label": "Jarak Sumbu / Wheelbase (mm)",
+   "raw_value": "2,750",
+   "label": "V",
+   "note": null
+  },
+  "tread_front_mm": {
+   "value": 1515.0,
+   "src": "TOY12",
+   "raw_label": "Jarak Pijak Depan / Front Wheel Tread (mm)",
+   "raw_value": "1,515",
+   "label": "V",
+   "note": null
+  },
+  "tread_rear_mm": {
+   "value": 1510.0,
+   "src": "TOY12",
+   "raw_label": "Jarak Pijak Belakang / Rear Wheel Tread (mm)",
+   "raw_value": "1,510",
+   "label": "V",
+   "note": null
+  },
+  "ground_clearance_mm": {
+   "value": 195.0,
+   "src": "TOY12",
+   "raw_label": "Jarak Terendah / High Ground Clearance (mm)",
+   "raw_value": "195",
+   "label": "V",
+   "note": null
+  },
+  "engine_model": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "engine_construction": {
+   "value": {
+    "cylinders": 4,
+    "layout": "inline",
+    "valves": 16,
+    "camshaft": "DOHC",
+    "vvt": "dual VVT-i"
+   },
+   "src": "TOY12",
+   "raw_label": "Tipe Mesin / Engine Type",
+   "raw_value": "4 Cylinders in-line, 16 Valve DOHC with Dual VVT-i",
+   "label": "H",
+   "note": "parsed from the engine-type text"
+  },
+  "displacement_cc": {
+   "value": 1329.0,
+   "src": "TOY12",
+   "raw_label": "Isi Silinder / Engine Displacement (cc)",
+   "raw_value": "1,329",
+   "label": "V",
+   "note": null
+  },
+  "engine_power_ps": {
+   "value": 98.0,
+   "src": "TOY12",
+   "raw_label": "Daya Maksimum / Maximum Power (ps/rpm)",
+   "raw_value": "98/6,000",
+   "label": "V",
+   "note": null
+  },
+  "engine_power_rpm": {
+   "value": 6000.0,
+   "src": "TOY12",
+   "raw_label": "Daya Maksimum / Maximum Power (ps/rpm)",
+   "raw_value": "98/6,000",
+   "label": "V",
+   "note": null
+  },
+  "engine_torque_nm": {
+   "value": 121.6,
+   "src": "TOY12",
+   "raw_label": "Torsi Maksimum / Maximum Torque (kgm/rpm)",
+   "raw_value": "12.4/4,200",
+   "label": "H",
+   "note": "converted from kgm (1 kgm = 9.80665 Nm)"
+  },
+  "motor_power_ps": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "motor_torque_nm": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "system_power_ps": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "powertrain": {
+   "value": "ICE (gasoline)",
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "I",
+   "note": "HEV: record lists electric-motor power. ICE: record lists no electric motor and the product is not sold as a hybrid. Fuel type for Avanza is not stated in the record."
+  },
+  "emission_cert": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "transmission_label": {
+   "value": "CVT",
+   "src": "TOY12",
+   "raw_label": "Transmisi / Transmission",
+   "raw_value": "CVT",
+   "label": "V",
+   "note": null
+  },
+  "transmission_operation": {
+   "value": "otomatis",
+   "src": "TOY12",
+   "raw_label": "Transmisi / Transmission",
+   "raw_value": "CVT",
+   "label": "I",
+   "note": "CVT mapped to 'otomatis', M/T to 'manual' (PM 33/2018 Pasal 52(7)(c)(1) options)"
+  },
+  "gear_count": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": "Transmisi / Transmission",
+   "raw_value": "CVT",
+   "label": "V",
+   "note": "not stated for CVT"
+  },
+  "drive": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "suspension_front": {
+   "value": "MacPherson Strut",
+   "src": "TOY12",
+   "raw_label": "Suspensi Depan / Front Suspension",
+   "raw_value": "MacPherson Strut",
+   "label": "V",
+   "note": null
+  },
+  "suspension_rear": {
+   "value": "Torsion-Beam",
+   "src": "TOY12",
+   "raw_label": "Suspensi Belakang / Rear Suspension",
+   "raw_value": "Torsion-Beam",
+   "label": "V",
+   "note": null
+  },
+  "stabilizer": {
+   "value": "Fr + Rr",
+   "src": "TOY12",
+   "raw_label": "Stabilizer",
+   "raw_value": "Fr + Rr",
+   "label": "V",
+   "note": null
+  },
+  "brake_type": {
+   "value": "kombinasi cakram dan teromol",
+   "src": "TOY12",
+   "raw_label": "Rem Depan / Front Brake | Rem Belakang / Rear Brake",
+   "raw_value": "15'Disc | Drum",
+   "label": "I",
+   "note": "front/rear brake kinds mapped to PM 33/2018 Pasal 52(7)(e)(1) options"
+  },
+  "parking_brake_operation": {
+   "value": "tuas",
+   "src": "TOY12",
+   "raw_label": "Rem Parkir / Parking Brake",
+   "raw_value": "Center Lever (Manual)",
+   "label": "I",
+   "note": "mapped to PM 33/2018 Pasal 52(7)(e)(3) options; 'Electrical Switch' and 'Electric Parking Brake (EPB)' read as 'tombol'"
+  },
+  "tyre_size": {
+   "value": "185/65 R15",
+   "src": "TOY12",
+   "raw_label": "Ukuran Ban / Tires Size",
+   "raw_value": "185/65 R15 Alloy",
+   "label": "V",
+   "note": null
+  },
+  "tyre_diameter_mm": {
+   "value": 621.5,
+   "src": "TOY12",
+   "raw_label": "Ukuran Ban / Tires Size",
+   "raw_value": "185/65 R15 Alloy",
+   "label": "H",
+   "note": "overall diameter = 2 x width x aspect/100 + rim x 25.4 mm"
+  },
+  "steering_system": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "airbag_config": {
+   "value": "driver+passenger",
+   "src": "TOY12",
+   "raw_label": "Airbag",
+   "raw_value": "D+P",
+   "label": "H",
+   "note": "airbag positions read from the record text"
+  },
+  "frame_type": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "engine_position": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "power_transfer": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "brake_control": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "brake_axles": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "axle_config": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "steering_axles": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "axle_capacity_kg": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "curb_mass_kg": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "gvw_kg": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "battery_capacity_kwh": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "battery_electrolyte": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "reess_location": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "hv_installation": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "electrical_architecture": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "engine_compartment": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "body_material": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "silencer": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "final_drive_ratio": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "max_design_speed_kmh": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "headlamp_design": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "speedometer_type": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "wiper_layout": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "door_layout": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "seat_layout": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "horn": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "tyre_load_index": {
+   "value": null,
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "V",
+   "note": null
+  },
+  "category": {
+   "value": "M1",
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "I",
+   "note": "passenger car (mobil penumpang); M1 = max 8 seats incl. driver (PM 44/2020 Pasal 5). Seat count is not in the record."
+  },
+  "steering_side": {
+   "value": "RHD",
+   "src": "TOY12",
+   "raw_label": null,
+   "raw_value": null,
+   "label": "I",
+   "note": "Indonesian-market vehicle; not in the record"
+  }
+ },
+ "raw": [
+  {
+   "group": "dimensions",
+   "title": "Panjang / Length (mm)",
+   "value": "4,395"
+  },
+  {
+   "group": "dimensions",
+   "title": "Lebar / Width (mm)",
+   "value": "1,730"
+  },
+  {
+   "group": "dimensions",
+   "title": "Tinggi / Height (mm)",
+   "value": "1,665"
+  },
+  {
+   "group": "dimensions",
+   "title": "Jarak Sumbu / Wheelbase (mm)",
+   "value": "2,750"
+  },
+  {
+   "group": "dimensions",
+   "title": "Jarak Pijak Depan / Front Wheel Tread (mm)",
+   "value": "1,515"
+  },
+  {
+   "group": "dimensions",
+   "title": "Jarak Pijak Belakang / Rear Wheel Tread (mm)",
+   "value": "1,510"
+  },
+  {
+   "group": "dimensions",
+   "title": "Jarak Terendah / High Ground Clearance (mm)",
+   "value": "195"
+  },
+  {
+   "group": "engines",
+   "title": "Tipe Mesin / Engine Type",
+   "value": "4 Cylinders in-line, 16 Valve DOHC with Dual VVT-i"
+  },
+  {
+   "group": "engines",
+   "title": "Diameter x Langkah / Bore x Stroke (mm)",
+   "value": "72.5 x 80.5"
+  },
+  {
+   "group": "engines",
+   "title": "Isi Silinder / Engine Displacement (cc)",
+   "value": "1,329"
+  },
+  {
+   "group": "engines",
+   "title": "Daya Maksimum / Maximum Power (ps/rpm)",
+   "value": "98/6,000"
+  },
+  {
+   "group": "engines",
+   "title": "Torsi Maksimum / Maximum Torque (kgm/rpm)",
+   "value": "12.4/4,200"
+  },
+  {
+   "group": "engines",
+   "title": "Bahan Bakar / Fuel",
+   "value": "Sistem Injeksi Bahan Bakar Elektronik/Electronic Fuel Injection"
+  },
+  {
+   "group": "engines",
+   "title": "Kapasitas Tangki / Fuel Capacity (Liter)",
+   "value": "43"
+  },
+  {
+   "group": "chassis",
+   "title": "Transmisi / Transmission",
+   "value": "CVT"
+  },
+  {
+   "group": "chassis",
+   "title": "Sequential Manual Mode",
+   "value": "With"
+  },
+  {
+   "group": "chassis",
+   "title": "Suspensi Depan / Front Suspension",
+   "value": "MacPherson Strut"
+  },
+  {
+   "group": "chassis",
+   "title": "Suspensi Belakang / Rear Suspension",
+   "value": "Torsion-Beam"
+  },
+  {
+   "group": "chassis",
+   "title": "Stabilizer",
+   "value": "Fr + Rr"
+  },
+  {
+   "group": "chassis",
+   "title": "Rem Depan / Front Brake",
+   "value": "15'Disc"
+  },
+  {
+   "group": "chassis",
+   "title": "Rem Belakang / Rear Brake",
+   "value": "Drum"
+  },
+  {
+   "group": "chassis",
+   "title": "Rem Parkir / Parking Brake",
+   "value": "Center Lever (Manual)"
+  },
+  {
+   "group": "chassis",
+   "title": "Sistem Rem / Braking System",
+   "value": "ABS+EBD+BA"
+  },
+  {
+   "group": "chassis",
+   "title": "Ukuran Ban / Tires Size",
+   "value": "185/65 R15 Alloy"
+  },
+  {
+   "group": "safeties",
+   "title": "Vehicle Stability Control",
+   "value": "With"
+  },
+  {
+   "group": "safeties",
+   "title": "Hill Start Assist",
+   "value": "With"
+  },
+  {
+   "group": "safeties",
+   "title": "Seatbelt Warning",
+   "value": "D+P+Rr No.1*3 + Rr.No 2*2"
+  },
+  {
+   "group": "safeties",
+   "title": "Alarm + Immobilizer",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Rear Parking Sensor",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Airbag",
+   "value": "D+P"
+  },
+  {
+   "group": "safeties",
+   "title": "Pre-Collision Warning & Pre-Collision Braking",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Front Departure Alert",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Lane Departure Warning & Lane Departure Prevention",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Pedal Misoperation Control",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Rear Crossing Traffic Alert",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Blind Spot Monitoring",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "T Intouch",
+   "value": "Without"
+  },
+  {
+   "group": "safeties",
+   "title": "Isofix",
+   "value": "With"
+  }
+ ]
+}

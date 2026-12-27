@@ -1,0 +1,128 @@
+{
+ "target": "PM33-55",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 353.5,
+ "failed_attempts": [],
+ "score": {
+  "target": "PM33-55",
+  "gold": 7,
+  "gold_found": 7,
+  "missed": [],
+  "extracted": 13,
+  "quotes_verbatim": 13,
+  "quotes_not_found": [],
+  "kind_checked": 0,
+  "kind_agree": 0,
+  "fields_checked": 7,
+  "fields_agree": 7
+ },
+ "criteria": [
+  {
+   "clause": "55.1",
+   "kind": "hard",
+   "quote": "Varian Kendaraan Bermotor, Kereta Gandengan, dan Kereta Tempelan yang diimpor, dibuat, dan/atau dirakit, serta dimodifikasi dikelompokkan menjadi 1 (satu) varian dalam hal memiliki ciri-ciri spesifikasi pendukung yang sama.",
+   "spec_fields": []
+  },
+  {
+   "clause": "55.2",
+   "kind": "judgement",
+   "quote": "Ciri-ciri spesifikasi pendukung sebagaimana dimaksud pada ayat (1) merupakan spesifikasi yang tidak mengubah dan mempengaruhi kerja laik jalan Kendaraan Bermotor.",
+   "spec_fields": []
+  },
+  {
+   "clause": "55.3.a",
+   "kind": "hard",
+   "quote": "penambahan jumlah kecepatan (transmisi);",
+   "spec_fields": [
+    "gear_count"
+   ]
+  },
+  {
+   "clause": "55.3.b",
+   "kind": "hard",
+   "quote": "sistem keseimbangan (stabilizer);",
+   "spec_fields": [
+    "stabilizer"
+   ]
+  },
+  {
+   "clause": "55.3.c",
+   "kind": "judgement",
+   "quote": "dimensi Kendaraan Bermotor selain kategori M1 berupa panjang total, lebar total, tinggi total, julur depan, julur belakang, jarak bebas (ground clearance), sudut pergi, atau dimensi bak muatan/tangki, sepanjang tidak mengubah spesifikasi utama;",
+   "spec_fields": [
+    "length_mm",
+    "width_mm",
+    "height_mm",
+    "ground_clearance_mm"
+   ]
+  },
+  {
+   "clause": "55.3.d",
+   "kind": "hard",
+   "quote": "desain luar lampu utama;",
+   "spec_fields": [
+    "headlamp_design"
+   ]
+  },
+  {
+   "clause": "55.3.e",
+   "kind": "hard",
+   "quote": "tipe penunjuk kecepatan (speedometer);",
+   "spec_fields": [
+    "speedometer_type"
+   ]
+  },
+  {
+   "clause": "55.3.f",
+   "kind": "hard",
+   "quote": "jumlah dan letak penghapus kaca;",
+   "spec_fields": [
+    "wiper_layout"
+   ]
+  },
+  {
+   "clause": "55.3.g",
+   "kind": "hard",
+   "quote": "model, jumlah, dan letak pintu;",
+   "spec_fields": [
+    "door_layout"
+   ]
+  },
+  {
+   "clause": "55.3.h",
+   "kind": "hard",
+   "quote": "model, jumlah, dan letak tempat duduk;",
+   "spec_fields": [
+    "seat_layout"
+   ]
+  },
+  {
+   "clause": "55.3.i",
+   "kind": "hard",
+   "quote": "lebar jejak khusus untuk Kendaraan Bermotor kategori M1 yang diakibatkan perubahan ukuran ban dan/atau velg;",
+   "spec_fields": [
+    "tread_front_mm",
+    "tread_rear_mm",
+    "tyre_size"
+   ]
+  },
+  {
+   "clause": "55.3.j",
+   "kind": "hard",
+   "quote": "tipe dan jumlah klakson;",
+   "spec_fields": [
+    "horn"
+   ]
+  },
+  {
+   "clause": "55.3.k",
+   "kind": "hard",
+   "quote": "perbandingan gigi akhir (final gear ratio).",
+   "spec_fields": [
+    "final_drive_ratio"
+   ]
+  }
+ ]
+}

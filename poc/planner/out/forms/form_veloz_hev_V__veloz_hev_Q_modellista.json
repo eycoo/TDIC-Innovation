@@ -1,0 +1,2202 @@
+{
+ "vehicles": [
+  "New Veloz Hybrid EV - V",
+  "New Veloz Hybrid EV - Q Modellista"
+ ],
+ "hypothetical": false,
+ "forms": {
+  "PM33-L1-C3": {
+   "cells": 139,
+   "not_applicable": 29,
+   "needed": 110,
+   "filled": 37,
+   "missing": 73,
+   "conflict": 0
+  },
+  "PM44-L1": {
+   "cells": 17,
+   "not_applicable": 0,
+   "needed": 17,
+   "filled": 1,
+   "missing": 16,
+   "conflict": 0
+  }
+ },
+ "variant_rows": 4,
+ "rows": {
+  "PM33-L1-C3": [
+   {
+    "section": "IDENTITAS",
+    "id": "id.1",
+    "no": "1",
+    "label": "Merek",
+    "cells": [
+     {
+      "text": "Toyota",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "merek dari situs resmi Toyota Indonesia"
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "IDENTITAS",
+    "id": "id.2",
+    "no": "2",
+    "label": "Tipe",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "IDENTITAS",
+    "id": "id.3",
+    "no": "3",
+    "label": "Jenis Kendaraan",
+    "cells": [
+     {
+      "text": "Mobil penumpang (kategori M1)",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "passenger car (mobil penumpang); M1 = max 8 seats incl. driver (PM 44/2020 Pasal 5). Seat count is not in the record."
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "IDENTITAS",
+    "id": "id.4",
+    "no": "4",
+    "label": "Nama Niaga (Nama yang diberikan oleh pemohon)",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "New Veloz Hybrid EV - V",
+      "src": "TOY13",
+      "raw": "V Hybrid EV Type / 1.5 V Hybrid CVT (Non Premium Color)",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "New Veloz Hybrid EV - Q Modellista",
+      "src": "TOY13",
+      "raw": "Q Hybrid EV Modellista Type / 1.5 Q Hybrid CVT Modellista One Tone (Non Premium Color)",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "IDENTITAS",
+    "id": "id.5a",
+    "no": "5",
+    "label": "Chassis Number: Tempat Nomor dan Cara Penomoran",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "IDENTITAS",
+    "id": "id.5b",
+    "no": "",
+    "label": "Engine Number: Tempat Nomor dan Cara Penomoran",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "KERANGKA LANDASAN",
+    "id": "frame",
+    "no": "",
+    "label": "Chassis / Monocoque / Semi Monococque",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.1",
+    "no": "1",
+    "label": "Nama pembuat/ pemegang merek",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.2",
+    "no": "2",
+    "label": "Merek",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.3",
+    "no": "3",
+    "label": "Model (SOHC / DOHC / OHV)",
+    "cells": [
+     {
+      "text": "DOHC",
+      "src": "TOY13",
+      "raw": "4 Cylinders, Inline 16-valves DOHC with Dual-VVT-i",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.4",
+    "no": "4",
+    "label": "Letak Motor Penggerak (FF / FR / RR / Lain²)",
+    "cells": [
+     {
+      "text": "FF",
+      "src": "TOY13",
+      "raw": "Sistem Penggerak Roda / Drive System: Sistem Penggerak 2 Roda / Two-Wheel Drive FF (FWD)",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.5",
+    "no": "5",
+    "label": "Sistem Pembakaran",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.6",
+    "no": "6",
+    "label": "Jumlah dan Konfigurasi Silinder",
+    "cells": [
+     {
+      "text": "4, segaris",
+      "src": "TOY13",
+      "raw": "4 Cylinders, Inline 16-valves DOHC with Dual-VVT-i",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.7",
+    "no": "7",
+    "label": "Diameter x Langkah Torak [mm x mm]",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.8",
+    "no": "8",
+    "label": "Daya Maksimum [kW/rpm ; HP/rpm]",
+    "cells": [
+     {
+      "text": "66,9 kW (91 PS) / 5.500 rpm",
+      "src": "TOY13",
+      "raw": "91 / 5,500",
+      "label": "H",
+      "note": "kW = PS x 0,7355"
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.9",
+    "no": "9",
+    "label": "Torsi Maksimum [Nm/rpm]",
+    "cells": [
+     {
+      "text": "121 Nm / 4.000 - 4.800 rpm",
+      "src": "TOY13",
+      "raw": "121 (12.34) / 4,000 - 4,800",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.10",
+    "no": "10",
+    "label": "Idle Speed [rpm]",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "MOTOR PENGGERAK",
+    "id": "eng.11",
+    "no": "11",
+    "label": "Volume Silinder [cc]",
+    "cells": [
+     {
+      "text": "1.496",
+      "src": "TOY13",
+      "raw": "1,496",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM BAHAN BAKAR",
+    "id": "fuel.1",
+    "no": "1",
+    "label": "Jenis Bahan Bakar",
+    "cells": [
+     {
+      "text": "Bensin",
+      "src": "TOY13",
+      "raw": "Jenis Bahan Bakar / Fuel Type: Gasoline",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM BAHAN BAKAR",
+    "id": "fuel.2",
+    "no": "2",
+    "label": "Sistem Pemberian Bahan Bakar (Karburator / Injeksi)",
+    "cells": [
+     {
+      "text": "Injeksi (EFI)",
+      "src": "TOY13",
+      "raw": "Sistem Bahan Bakar / Fuel System: Sistem Injeksi Bahan Bakar Elektronik / Electronic Fuel Injection (EFI)",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM BAHAN BAKAR",
+    "id": "fuel.3",
+    "no": "3",
+    "label": "Kapasitas Tanki Bahan Bakar [liter]",
+    "cells": [
+     {
+      "text": "43",
+      "src": "TOY13",
+      "raw": "Kapasitas Tangki / Fuel Tank Capacity (ltr): 43",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.1",
+    "no": "1",
+    "label": "Panjang Total [mm]",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "4.475",
+      "src": "TOY13",
+      "raw": "4,475",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "4.512",
+      "src": "TOY13",
+      "raw": "4,512",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.2",
+    "no": "2",
+    "label": "Lebar Total [mm]",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "1.750",
+      "src": "TOY13",
+      "raw": "1,750",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "1.780",
+      "src": "TOY13",
+      "raw": "1,780",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.3",
+    "no": "3",
+    "label": "Tinggi Total [mm]",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "1.700",
+      "src": "TOY13",
+      "raw": "1,700",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "1.700",
+      "src": "TOY13",
+      "raw": "1,700",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.4",
+    "no": "4",
+    "label": "Jarak sumbu [mm]",
+    "cells": [
+     {
+      "text": "2.750",
+      "src": "TOY13",
+      "raw": "2,750",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.5a",
+    "no": "5",
+    "label": "Lebar Jejak: Roda Depan (Front thread) [mm]",
+    "cells": [
+     {
+      "text": "1.515",
+      "src": "TOY13",
+      "raw": "1,515",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.5b",
+    "no": "",
+    "label": "Lebar Jejak: Roda Belakang (Rear thread) [mm]",
+    "cells": [
+     {
+      "text": "1.510",
+      "src": "TOY13",
+      "raw": "1,510",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.6",
+    "no": "6",
+    "label": "Julur Depan (Front Overhang) [mm]",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.7",
+    "no": "7",
+    "label": "Julur Belakang (Rear Overhang) [mm]",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.8",
+    "no": "8",
+    "label": "Jarak Bebas (Ground Clearance) [mm]",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "205",
+      "src": "TOY13",
+      "raw": "205",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "205",
+      "src": "TOY13",
+      "raw": "205",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "DIMENSI KENDARAAN",
+    "id": "dim.9",
+    "no": "9",
+    "label": "Dimensi Bak Muatan / Dimensi Tangki (PxLxT) [mm] / liter",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang tanpa bak muatan atau tangki angkut"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang tanpa bak muatan atau tangki angkut"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "KONFIGURASI SUMBU",
+    "id": "axle.cfg",
+    "no": "",
+    "label": "1.1 / 1.2 / 1.22 / 11.22",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SUSUNAN RODA: Ukuran Ban dan Lingkar Roda",
+    "id": "tyre.1",
+    "no": "1",
+    "label": "Sumbu I",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "205/50 R17",
+      "src": "TOY13",
+      "raw": "205/50 R17 Alloy (Machining)",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "205/50 R17",
+      "src": "TOY13",
+      "raw": "205/50 R17 Alloy (Black)",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SUSUNAN RODA: Ukuran Ban dan Lingkar Roda",
+    "id": "tyre.2",
+    "no": "2",
+    "label": "Sumbu II",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "205/50 R17",
+      "src": "TOY13",
+      "raw": "205/50 R17 Alloy (Machining)",
+      "label": "V",
+      "note": null
+     },
+     {
+      "text": "205/50 R17",
+      "src": "TOY13",
+      "raw": "205/50 R17 Alloy (Black)",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled",
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SUSUNAN RODA: Ukuran Ban dan Lingkar Roda",
+    "id": "tyre.3",
+    "no": "3",
+    "label": "Sumbu III",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SUSUNAN RODA: Ukuran Ban dan Lingkar Roda",
+    "id": "tyre.4",
+    "no": "4",
+    "label": "Sumbu IV",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.1a",
+    "no": "1",
+    "label": "Berat Kendaraan Kosong [kg]: Sumbu I",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.1b",
+    "no": "",
+    "label": "Berat Kendaraan Kosong [kg]: Sumbu II",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.1c",
+    "no": "",
+    "label": "Berat Kendaraan Kosong [kg]: Sumbu III",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.1d",
+    "no": "",
+    "label": "Berat Kendaraan Kosong [kg]: Sumbu IV",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.1t",
+    "no": "",
+    "label": "Berat Kendaraan Kosong [kg]: Total",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.2a",
+    "no": "2",
+    "label": "Kekuatan Rancang Sumbu [kg]: Sumbu I",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.2b",
+    "no": "",
+    "label": "Kekuatan Rancang Sumbu [kg]: Sumbu II",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.2c",
+    "no": "",
+    "label": "Kekuatan Rancang Sumbu [kg]: Sumbu III",
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     }
+    ],
+    "status": [
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.2d",
+    "no": "",
+    "label": "Kekuatan Rancang Sumbu [kg]: Sumbu IV",
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "mobil penumpang dengan dua sumbu (data hanya punya jejak depan dan belakang)"
+     }
+    ],
+    "status": [
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.3",
+    "no": "3",
+    "label": "JBB / GVW",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "BERAT KENDARAAN",
+    "id": "mass.4",
+    "no": "4",
+    "label": "JBKB/GCW (Khusus untuk Kendaraan Bermotor penarik) [kg]",
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "bukan kendaraan penarik"
+     }
+    ],
+    "status": [
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "trans.1",
+    "no": "1",
+    "label": "Tipe Transmisi",
+    "cells": [
+     {
+      "text": "CVT",
+      "src": "TOY13",
+      "raw": "CVT",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "trans.2",
+    "no": "2",
+    "label": "Sistem Pengoperasian Transmisi (Otomatis / Manual / Kombinasi Otomatis Manual)",
+    "cells": [
+     {
+      "text": "Otomatis",
+      "src": "TOY13",
+      "raw": "CVT",
+      "label": "I",
+      "note": "CVT mapped to 'otomatis', M/T to 'manual' (PM 33/2018 Pasal 52(7)(c)(1) options)"
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "trans.3",
+    "no": "3",
+    "label": "Jenis Penerus Daya (Rantai / Belt / Propeller Shaft / ...)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.1",
+    "no": "3",
+    "label": "Perbandingan Gigi: Gigi 1",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.2",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi 2",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.3",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi 3",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.4",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi 4",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.5",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi 5",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.6",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi 6",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.7",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi 7",
+    "cols": 3,
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     },
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "CVT tidak memakai gigi bertingkat"
+     }
+    ],
+    "status": [
+     "na",
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.r",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi Mundur",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "gear.f",
+    "no": "",
+    "label": "Perbandingan Gigi: Gigi Akhir",
+    "cols": 3,
+    "cells": [
+     null,
+     null
+    ],
+    "status": [
+     "missing",
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "PENERUS DAYA (TRANSMISI / KOPLING)",
+    "id": "trans.4",
+    "no": "4",
+    "label": "Tipe Kopeling",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM PENGEREMAN",
+    "id": "brake.1a",
+    "no": "1",
+    "label": "Rem Utama: Pengendalian (Fluida / Angin / Mekanis)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM PENGEREMAN",
+    "id": "brake.1b",
+    "no": "",
+    "label": "Rem Utama: Tipe Rem Depan",
+    "cells": [
+     {
+      "text": "16\" Disc",
+      "src": "TOY13",
+      "raw": "Tipe Rem Depan / Front Brake Type: 16\" Disc",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM PENGEREMAN",
+    "id": "brake.1c",
+    "no": "",
+    "label": "Rem Utama: Tipe Rem Belakang",
+    "cells": [
+     {
+      "text": "Disc w/ EPB",
+      "src": "TOY13",
+      "raw": "Tipe Rem Belakang / Rear Brake Type: Disc w/ EPB",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM PENGEREMAN",
+    "id": "brake.2",
+    "no": "2",
+    "label": "Alat Bantu Rem Utama",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM PENGEREMAN",
+    "id": "brake.3a",
+    "no": "3",
+    "label": "Pengoperasian Rem Parkir: Tipe",
+    "cells": [
+     {
+      "text": "Tuas Elektrik / Electrical Switch with Auto Brake Hold",
+      "src": "TOY13",
+      "raw": "Rem Parkir / Parking Brake: Tuas Elektrik / Electrical Switch with Auto Brake Hold",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM PENGEREMAN",
+    "id": "brake.3b",
+    "no": "",
+    "label": "Pengoperasian Rem Parkir: Bekerja pada",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.f1",
+    "no": "1",
+    "label": "Depan: Tipe Suspensi",
+    "cells": [
+     {
+      "text": "MacPherson Strut",
+      "src": "TOY13",
+      "raw": "MacPherson Strut",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.f2",
+    "no": "",
+    "label": "Depan: Tipe Pegas",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.f3",
+    "no": "",
+    "label": "Depan: Jumlah Daun",
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "suspensi tanpa pegas daun"
+     }
+    ],
+    "status": [
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.f4",
+    "no": "",
+    "label": "Depan: Jenis Peredam Kejut",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.f5",
+    "no": "",
+    "label": "Depan: Sistem Stabilizer",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.r1",
+    "no": "2",
+    "label": "Belakang: Tipe Suspensi",
+    "cells": [
+     {
+      "text": "Torsion Beam",
+      "src": "TOY13",
+      "raw": "Torsion Beam",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.r2",
+    "no": "",
+    "label": "Belakang: Tipe Pegas",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.r3",
+    "no": "",
+    "label": "Belakang: Jumlah Daun",
+    "cells": [
+     {
+      "text": "tidak berlaku",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "suspensi tanpa pegas daun"
+     }
+    ],
+    "status": [
+     "na"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.r4",
+    "no": "",
+    "label": "Belakang: Jenis Peredam Kejut",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM SUSPENSI",
+    "id": "susp.r5",
+    "no": "",
+    "label": "Belakang: Sistem Stabilizer",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM KEMUDI",
+    "id": "steer.1",
+    "no": "1",
+    "label": "Tipe",
+    "cells": [
+     {
+      "text": "Electric Power Steering (EPS)",
+      "src": "TOY13",
+      "raw": "Electric Power Steering (EPS)",
+      "label": "V",
+      "note": null
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM KEMUDI",
+    "id": "steer.2",
+    "no": "2",
+    "label": "Penempatan",
+    "cells": [
+     {
+      "text": "Kanan",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "Indonesian-market vehicle; not in the record"
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM KEMUDI",
+    "id": "steer.3",
+    "no": "3",
+    "label": "Lingkar Kemudi [mm]",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM KEMUDI",
+    "id": "steer.4",
+    "no": "4",
+    "label": "Jumlah Perputaran",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "SISTEM KEMUDI",
+    "id": "steer.5",
+    "no": "5",
+    "label": "Stelan Roda",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "misc.1",
+    "no": "1",
+    "label": "Konstruksi Dasar Turbo dari Motor (Ada / Tidak Ada)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "glass.a",
+    "no": "2",
+    "label": "Jenis Kaca: a. Depan",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "glass.b",
+    "no": "",
+    "label": "Jenis Kaca: b. Belakang",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "glass.c",
+    "no": "",
+    "label": "Jenis Kaca: c. Samping kiri/kanan",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.a1",
+    "no": "3",
+    "label": "a. Lampu Utama: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.a2",
+    "no": "",
+    "label": "a. Lampu Utama: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.b1",
+    "no": "",
+    "label": "b. Lampu Tambahan: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.b2",
+    "no": "",
+    "label": "b. Lampu Tambahan: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.c1",
+    "no": "",
+    "label": "c. LampuSamping: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.c2",
+    "no": "",
+    "label": "c. LampuSamping: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.d1",
+    "no": "",
+    "label": "d. Lampu Plat Nomor: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.d2",
+    "no": "",
+    "label": "d. Lampu Plat Nomor: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.e1",
+    "no": "",
+    "label": "e. Lampu Stop/Berhenti: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.e2",
+    "no": "",
+    "label": "e. Lampu Stop/Berhenti: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.f1",
+    "no": "",
+    "label": "f. Lampu Mundur: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.f2",
+    "no": "",
+    "label": "f. Lampu Mundur: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.g1",
+    "no": "",
+    "label": "g. Lampu Sein Depan: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.g2",
+    "no": "",
+    "label": "g. Lampu Sein Depan: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.h1",
+    "no": "",
+    "label": "h. Lampu Sein Belakang: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.h2",
+    "no": "",
+    "label": "h. Lampu Sein Belakang: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.i1",
+    "no": "",
+    "label": "i. Lampu Sein Samping: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.i2",
+    "no": "",
+    "label": "i. Lampu Sein Samping: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.j1",
+    "no": "",
+    "label": "j. Lampu Tambahan: 1) Jumlah dan warna",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.j2",
+    "no": "",
+    "label": "j. Lampu Tambahan: 2) Daya",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "wiper.1",
+    "no": "",
+    "label": "k. Penghapus Kaca: 1) Tipe (Depan / Belakang)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "wiper.2",
+    "no": "",
+    "label": "k. Penghapus Kaca: 2) Jumlah (Depan / Belakang)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "speedo.1",
+    "no": "",
+    "label": "l. Speedo Meter: 1) Tipe Penggerak",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "speedo.2",
+    "no": "",
+    "label": "l. Speedo Meter: 2) Unjuk Kerja",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "horn.1",
+    "no": "",
+    "label": "m. Klakson: 1) Tipe",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "horn.2",
+    "no": "",
+    "label": "m. Klakson: 2) Jumlah",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "light.n",
+    "no": "",
+    "label": "n. Lampu Tambahan",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "LAIN-LAIN",
+    "id": "vmax",
+    "no": "4",
+    "label": "Kecepatan Maksimum [km/jam]",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   }
+  ],
+  "PM44-L1": [
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.1",
+    "no": "1.1",
+    "label": "Nama Dagang dan Merek Akumulator",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.2.1",
+    "no": "1.2.1",
+    "label": "Kimia Sel",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.2.2",
+    "no": "1.2.2",
+    "label": "Dimensi Fisik",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.2.3",
+    "no": "1.2.3",
+    "label": "Kapasitas Sel (Ah)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.3.1",
+    "no": "1.3.1",
+    "label": "Struktur",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.3.2",
+    "no": "1.3.2",
+    "label": "Konfigurasi (jumlah sel, mode koneksi, dll.)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.3.3",
+    "no": "1.3.3",
+    "label": "Dimensi",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.3.4",
+    "no": "1.3.4",
+    "label": "Casing (konstruksi, bahan dan dimensi fisik)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.4.1",
+    "no": "1.4.1",
+    "label": "Tegangan (V)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.4.2",
+    "no": "1.4.2",
+    "label": "Tegangan Kerja (V)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.4.3",
+    "no": "1.4.3",
+    "label": "Kapasitas (Ah)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.4.4",
+    "no": "1.4.4",
+    "label": "Arus Paling tinggi (A)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.5",
+    "no": "1.5",
+    "label": "Tingkat Kombinasi Gas (%)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.6.1",
+    "no": "1.6.1",
+    "label": "Dukungan Fisik (instalasi akumulator pada kendaraan)",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.7",
+    "no": "1.7",
+    "label": "Jenis Manajemen Termal",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.8",
+    "no": "1.8",
+    "label": "Kontrol Elektronik",
+    "cells": [
+     null
+    ],
+    "status": [
+     "missing"
+    ],
+    "differs": []
+   },
+   {
+    "section": "AKUMULATOR (BATERAI TRAKSI)",
+    "id": "bat.1.9",
+    "no": "1.9",
+    "label": "Kategori Kendaraan yang dapat memasang akumulator",
+    "cells": [
+     {
+      "text": "M1",
+      "src": "TOY13",
+      "raw": null,
+      "label": "I",
+      "note": "passenger car (mobil penumpang); M1 = max 8 seats incl. driver (PM 44/2020 Pasal 5). Seat count is not in the record."
+     }
+    ],
+    "status": [
+     "filled"
+    ],
+    "differs": []
+   }
+  ]
+ }
+}

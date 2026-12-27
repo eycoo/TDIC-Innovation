@@ -1,0 +1,41 @@
+{
+ "target": "R100",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "seconds": 52.3,
+ "failed_attempts": [],
+ "score": {
+  "target": "R100",
+  "gold": 2,
+  "gold_found": 2,
+  "missed": [],
+  "extracted": 2,
+  "quotes_verbatim": 2,
+  "quotes_not_found": [],
+  "kind_checked": 2,
+  "kind_agree": 2,
+  "fields_checked": 2,
+  "fields_agree": 2
+ },
+ "criteria": [
+  {
+   "clause": "2.51(a)",
+   "kind": "hard",
+   "quote": "Installation of the electric power train and the galvanically connected high voltage bus;",
+   "spec_fields": [
+    "hv_installation",
+    "powertrain"
+   ]
+  },
+  {
+   "clause": "2.51(b)",
+   "kind": "hard",
+   "quote": "Nature and type of electric power train and the galvanically connected high voltage components.",
+   "spec_fields": [
+    "powertrain",
+    "hv_installation"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+# Private submission, committee files and research workspace
+/ref/
+/reports/
+/research_notes/
+/anti-slop/
+/CLAUDE.md
+/build/
+/dist/
+*.zip
+~$*
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep citations, hashes and photo credits, not downloads or third-party demos.
+/sources/*
+!/sources/INDEX.md
+!/sources/manifest.tsv
+!/sources/inputs.sha256
+!/sources/PHOTO01_commons_toyota_views/
+/sources/PHOTO01_commons_toyota_views/*
+!/sources/PHOTO01_commons_toyota_views/labels.csv
+
+# Tracked snapshots stop at S6. Generated ten-pair reports disclose blind outcomes.
+/poc/planner/out/*
+!/poc/planner/out/plan_S[0-6].json
+!/poc/planner/out/forms/
+!/poc/planner/out/impact/
+!/poc/planner/out/photos/
+!/poc/planner/out/extract/
+/poc/planner/out/forms/*
+!/poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.*
+/poc/planner/out/extract/*
+!/poc/planner/out/extract/image/
+/poc/planner/out/extract/image/sent/*.png
+/poc/planner/out/extract/image/*_bad_answer.txt
+/poc/planner/protocol_a/*.xlsx
+/poc/planner/protocol_a/hasil*.md
+
+# Blank participant inputs only, never a completed pilot or personal submission.
+/submission/*
+!/submission/HomoloGuard_v5.pptx
+!/submission/HomoloGuard_v5.pdf
+!/submission/HomoloGuard_bukti_v5.xlsx
+!/submission/HomoloGuard_demo.html
+!/submission/SHA256SUMS

@@ -1,0 +1,380 @@
+{
+ "target": "PM33-52",
+ "model": "stepfun-ai/Step-3.7-Flash",
+ "input": "image",
+ "date": "2026-12-19",
+ "requests": 2,
+ "seconds": 970.4,
+ "failed_attempts": [],
+ "score": {
+  "target": "PM33-52",
+  "gold": 28,
+  "gold_found": 24,
+  "missed": [
+   "52.7.i.1",
+   "52.7.i.2",
+   "52.7.i.4",
+   "52.7.i.7"
+  ],
+  "extracted": 42,
+  "quotes_verbatim": 39,
+  "quotes_not_found": [
+   "52.7.b.5",
+   "52.7.b.6",
+   "52.7.e.4"
+  ],
+  "kind_checked": 0,
+  "kind_agree": 0,
+  "fields_checked": 24,
+  "fields_agree": 22
+ },
+ "criteria": [
+  {
+   "clause": "52.7.a.1",
+   "kind": "hard",
+   "quote": "terpisah dari badan;",
+   "spec_fields": [
+    "frame_type"
+   ]
+  },
+  {
+   "clause": "52.7.a.2",
+   "kind": "hard",
+   "quote": "menyatu dengan badan (monocoque); dan",
+   "spec_fields": [
+    "frame_type"
+   ]
+  },
+  {
+   "clause": "52.7.a.3",
+   "kind": "hard",
+   "quote": "sebagian menyatu sebagian terpisah (semi monocoque);",
+   "spec_fields": [
+    "frame_type"
+   ]
+  },
+  {
+   "clause": "52.7.b.1",
+   "kind": "hard",
+   "quote": "tipe/model motor;",
+   "spec_fields": [
+    "engine_model"
+   ]
+  },
+  {
+   "clause": "52.7.b.2",
+   "kind": "hard",
+   "quote": "konstruksi dasar;",
+   "spec_fields": [
+    "engine_construction"
+   ]
+  },
+  {
+   "clause": "52.7.b.3",
+   "kind": "hard",
+   "quote": "jenis bahan bakar atau sumber daya penggerak dan peralatan suplai yang digunakan;",
+   "spec_fields": [
+    "powertrain"
+   ]
+  },
+  {
+   "clause": "52.7.b.4",
+   "kind": "hard",
+   "quote": "volume silinder atau satuan yang setara untuk kapasitas motor penggerak Kendaraan Bermotor dengan motor penggerak listrik;",
+   "spec_fields": [
+    "displacement_cc",
+    "battery_capacity_kwh"
+   ]
+  },
+  {
+   "clause": "52.7.b.5",
+   "kind": "hard",
+   "quote": "jumlah dan susunan silinder untuk Kendaraan Bermotor dengan motor penggerak listrik;",
+   "spec_fields": []
+  },
+  {
+   "clause": "52.7.b.6",
+   "kind": "hard",
+   "quote": "daya motor maksimum dengan metode uji untuk kinerja mesin menggunakan metode pengujian Net;",
+   "spec_fields": [
+    "engine_power_ps",
+    "motor_power_ps"
+   ]
+  },
+  {
+   "clause": "52.7.b.7",
+   "kind": "hard",
+   "quote": "momen puntir motor;",
+   "spec_fields": [
+    "engine_torque_nm",
+    "motor_torque_nm"
+   ]
+  },
+  {
+   "clause": "52.7.b.8",
+   "kind": "hard",
+   "quote": "letak; dan",
+   "spec_fields": [
+    "engine_position"
+   ]
+  },
+  {
+   "clause": "52.7.b.9",
+   "kind": "hard",
+   "quote": "kapasitas baterai Kendaraan Bermotor dengan motor penggerak listrik;",
+   "spec_fields": [
+    "battery_capacity_kwh"
+   ]
+  },
+  {
+   "clause": "52.7.c.1",
+   "kind": "hard",
+   "quote": "jenis pengoperasian meliputi: a) otomatis; b) manual; dan c) kombinasi otomatis dan manual;",
+   "spec_fields": [
+    "transmission_operation"
+   ]
+  },
+  {
+   "clause": "52.7.c.2",
+   "kind": "hard",
+   "quote": "jenis penerus daya meliputi: a) rantai; b) beit; dan c) propeller shaft;",
+   "spec_fields": [
+    "power_transfer"
+   ]
+  },
+  {
+   "clause": "52.7.d.1",
+   "kind": "hard",
+   "quote": "pegas ulir (coil spring);",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.2",
+   "kind": "hard",
+   "quote": "pegas daun (leaf spring);",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.3",
+   "kind": "hard",
+   "quote": "batang torsi (torsion bar);",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.4",
+   "kind": "hard",
+   "quote": "suspensi udara (air spring);",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.5",
+   "kind": "hard",
+   "quote": "telescopic;",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.6",
+   "kind": "hard",
+   "quote": "hidrolis;",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.7",
+   "kind": "hard",
+   "quote": "pneumatis; dan",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.d.8",
+   "kind": "hard",
+   "quote": "hidro-pneumatis;",
+   "spec_fields": [
+    "suspension_front",
+    "suspension_rear"
+   ]
+  },
+  {
+   "clause": "52.7.e.1",
+   "kind": "hard",
+   "quote": "jenis rem meliputi: a) cakram (disc); b) teromol (drum); dan c) kombinasi cakram dan teromol;",
+   "spec_fields": [
+    "brake_type"
+   ]
+  },
+  {
+   "clause": "52.7.e.2",
+   "kind": "hard",
+   "quote": "sistem pengendalian rem meliputi: a) hidrolis; b) pneumatis; c) hidro-pneumatis; dan d) mekanis;",
+   "spec_fields": [
+    "brake_control"
+   ]
+  },
+  {
+   "clause": "52.7.e.3",
+   "kind": "hard",
+   "quote": "sistem pengoperasian rem parkir meliputi: a) tuas; b) stick; c) pedal; dan d) tombol;",
+   "spec_fields": [
+    "parking_brake_operation"
+   ]
+  },
+  {
+   "clause": "52.7.e.4",
+   "kind": "hard",
+   "quote": "peralatan bantu rem meliputi: a) tanpa peralatan bantu; b) dengan peralatan bantu meliputi: 1) exhaust brake; dan 2) retarder,",
+   "spec_fields": []
+  },
+  {
+   "clause": "52.7.e.5",
+   "kind": "hard",
+   "quote": "cara kerja sistem rem: a) pada masing-masing sumbu sebagian sumbu; dan b) pada seluruh sumbu;",
+   "spec_fields": [
+    "brake_axles"
+   ]
+  },
+  {
+   "clause": "52.7.f",
+   "kind": "hard",
+   "quote": "jarak sumbu;",
+   "spec_fields": [
+    "wheelbase_mm"
+   ]
+  },
+  {
+   "clause": "52.7.g",
+   "kind": "hard",
+   "quote": "lebar jejak (wheelthread) kecuali Sepeda Motor;",
+   "spec_fields": [
+    "tread_front_mm",
+    "tread_rear_mm"
+   ]
+  },
+  {
+   "clause": "52.7.h",
+   "kind": "hard",
+   "quote": "berat Kendaraan Bermotor;",
+   "spec_fields": [
+    "curb_mass_kg"
+   ]
+  },
+  {
+   "clause": "52.7.i",
+   "kind": "hard",
+   "quote": "sumbu dan roda meliputi: 1. konfigurasi sumbu; 2. konfigurasi roda penggerak; 3. letak roda penggerak; 4. jumlah sumbu kemudi (steering axle); 5. ukuran ban memiliki diameter keseluruhan sama; 6. kapasitas atau kekuatan sumbu menurut rancangan; dan 7. roda tetap dan roda tidak tetap (passive rear wheel steering);",
+   "spec_fields": [
+    "axle_config",
+    "drive",
+    "steering_axles",
+    "tyre_diameter_mm",
+    "axle_capacity_kg",
+    "steering_system"
+   ]
+  },
+  {
+   "clause": "52.7.j",
+   "kind": "hard",
+   "quote": "JBB dan JBKB.",
+   "spec_fields": [
+    "gvw_kg"
+   ]
+  },
+  {
+   "clause": "52.7.b.6",
+   "kind": "hard",
+   "quote": "per minute/rpm) tertentu sebagaimana dimaksud pada ayat (7) huruf b angka 6 dan angka 7 untuk masing-masing tipe diberikan toleransi batas bawah 5 % (lima persen) dan batas atas sebesar 10 % (sepuluh persen).",
+   "spec_fields": [
+    "engine_power_rpm"
+   ]
+  },
+  {
+   "clause": "52.7.b.7",
+   "kind": "hard",
+   "quote": "per minute/rpm) tertentu sebagaimana dimaksud pada ayat (7) huruf b angka 6 dan angka 7 untuk masing-masing tipe diberikan toleransi batas bawah 5 % (lima persen) dan batas atas sebesar 10 % (sepuluh persen).",
+   "spec_fields": [
+    "engine_power_rpm"
+   ]
+  },
+  {
+   "clause": "52.7.b.9",
+   "kind": "hard",
+   "quote": "Satuan untuk kapasitas baterai Kendaraan Bermotor dengan motor penggerak listrik sebagaimana dimaksud pada ayat (7) huruf b angka 9 untuk masing-masing tipe diberikan toleransi batas bawah dan batas atas sebesar 10 % (sepuluh persen).",
+   "spec_fields": [
+    "battery_capacity_kwh"
+   ]
+  },
+  {
+   "clause": "52.7.f",
+   "kind": "hard",
+   "quote": "Jarak sumbu sebagaimana dimaksud ayat (7) huruf f, dikecualikan untuk Sepeda Motor roda 2 (dua) yang jarak sumbunya bisa diubah.",
+   "spec_fields": [
+    "wheelbase_mm"
+   ]
+  },
+  {
+   "clause": "52.7.h",
+   "kind": "hard",
+   "quote": "Berat Kendaraan Bermotor sebagaimana dimaksud pada ayat (7) huruf h untuk masing-masing tipe diberikan toleransi batas bawah sebesar 10 % (sepuluh persen) dan batas atas sebesar 5 % (lima persen).",
+   "spec_fields": [
+    "curb_mass_kg"
+   ]
+  },
+  {
+   "clause": "52.7.i.5",
+   "kind": "hard",
+   "quote": "Ukuran diameter keseluruhan ban sebagaimana dimaksud pada ayat (7) huruf i angka 5 untuk masing-masing diberikan toleransi batas bawah dan atas sebesar 10 % (sepuluh persen) dengan perbedaan kemampuan beban dari ban maksimum sama.",
+   "spec_fields": [
+    "tyre_diameter_mm"
+   ]
+  },
+  {
+   "clause": "52.7.i.6",
+   "kind": "hard",
+   "quote": "Kapasitas atau kekuatan sumbu menurut rancangan serta JBB dan JBKB sebagaimana dimaksud pada ayat (7) huruf i angka 6 dan huruf j untuk masing-masing tipe diberikan toleransi batas bawah sebesar 10 % (sepuluh persen) dan batas atas sebesar 5 % (lima persen).",
+   "spec_fields": [
+    "axle_capacity_kg"
+   ]
+  },
+  {
+   "clause": "52.7.j",
+   "kind": "hard",
+   "quote": "Kapasitas atau kekuatan sumbu menurut rancangan serta JBB dan JBKB sebagaimana dimaksud pada ayat (7) huruf i angka 6 dan huruf j untuk masing-masing tipe diberikan toleransi batas bawah sebesar 10 % (sepuluh persen) dan batas atas sebesar 5 % (lima persen).",
+   "spec_fields": [
+    "axle_capacity_kg"
+   ]
+  },
+  {
+   "clause": "52.7.a",
+   "kind": "hard",
+   "quote": "Pasal 52 ayat (7) huruf a harus dilengkapi dengan alat pengait di bagian depan dan belakang Kendaraan Bermotor, kecuali Sepeda Motor.",
+   "spec_fields": []
+  },
+  {
+   "clause": "52.7.a.2",
+   "kind": "hard",
+   "quote": "Alat pengait sebagaimana dimaksud pada ayat (1) dapat berbentuk mata kail atau bentuk lainya yang berfungsi sebagai pengait ke perangkat lainya serta mampu menahan beban yang minimal setara JBB.",
+   "spec_fields": [
+    "gvw_kg"
+   ]
+  }
+ ]
+}

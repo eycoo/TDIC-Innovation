@@ -1,0 +1,104 @@
+{
+ "id": "PM44-L1",
+ "title": "Data Karakteristik Esensial dari Akumulator",
+ "official_name": "Data Karakteristik Esensial dari Akumulator",
+ "clause": "PM 44/2020 Pasal 14A ayat (3), Lampiran I (diubah PM 86/2020)",
+ "source": "REG18",
+ "pdf_pages": [
+  9,
+  10
+ ],
+ "note": "Labels transcribed from the official scan of PM 86/2020. The original PM 44/2020 had the same 17 rows in Lampiran II under Pasal 19, which PM 86/2020 deleted.",
+ "sections": [
+  {
+   "title": "AKUMULATOR (BATERAI TRAKSI)",
+   "rows": [
+    {
+     "id": "bat.1.1",
+     "no": "1.1",
+     "label": "Nama Dagang dan Merek Akumulator"
+    },
+    {
+     "id": "bat.1.2.1",
+     "no": "1.2.1",
+     "label": "Kimia Sel"
+    },
+    {
+     "id": "bat.1.2.2",
+     "no": "1.2.2",
+     "label": "Dimensi Fisik"
+    },
+    {
+     "id": "bat.1.2.3",
+     "no": "1.2.3",
+     "label": "Kapasitas Sel (Ah)"
+    },
+    {
+     "id": "bat.1.3.1",
+     "no": "1.3.1",
+     "label": "Struktur"
+    },
+    {
+     "id": "bat.1.3.2",
+     "no": "1.3.2",
+     "label": "Konfigurasi (jumlah sel, mode koneksi, dll.)"
+    },
+    {
+     "id": "bat.1.3.3",
+     "no": "1.3.3",
+     "label": "Dimensi"
+    },
+    {
+     "id": "bat.1.3.4",
+     "no": "1.3.4",
+     "label": "Casing (konstruksi, bahan dan dimensi fisik)"
+    },
+    {
+     "id": "bat.1.4.1",
+     "no": "1.4.1",
+     "label": "Tegangan (V)"
+    },
+    {
+     "id": "bat.1.4.2",
+     "no": "1.4.2",
+     "label": "Tegangan Kerja (V)"
+    },
+    {
+     "id": "bat.1.4.3",
+     "no": "1.4.3",
+     "label": "Kapasitas (Ah)"
+    },
+    {
+     "id": "bat.1.4.4",
+     "no": "1.4.4",
+     "label": "Arus Paling tinggi (A)"
+    },
+    {
+     "id": "bat.1.5",
+     "no": "1.5",
+     "label": "Tingkat Kombinasi Gas (%)"
+    },
+    {
+     "id": "bat.1.6.1",
+     "no": "1.6.1",
+     "label": "Dukungan Fisik (instalasi akumulator pada kendaraan)"
+    },
+    {
+     "id": "bat.1.7",
+     "no": "1.7",
+     "label": "Jenis Manajemen Termal"
+    },
+    {
+     "id": "bat.1.8",
+     "no": "1.8",
+     "label": "Kontrol Elektronik"
+    },
+    {
+     "id": "bat.1.9",
+     "no": "1.9",
+     "label": "Kategori Kendaraan yang dapat memasang akumulator"
+    }
+   ]
+  }
+ ]
+}

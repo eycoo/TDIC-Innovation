@@ -1,0 +1,362 @@
+{
+ "id": "UNR",
+ "regime": "UN Regulations (1958 Agreement) - export markets that apply them",
+ "kind": "unr_vehicle_type",
+ "note": "Indonesia is not a Contracting Party to the 1958 Agreement (REG11; REG09 slide 'Currently, Indonesia has not signed 1958 Agreement yet', Aug 2023). These rules matter for export markets that apply UN Regulations. Texts are the consolidated revisions held in the UN Official Document System; later series of amendments may exist and must be checked before use.",
+ "regulations": [
+  {
+   "id": "R100",
+   "title": "UN R100 - electric power train safety",
+   "source": "UNR100",
+   "doc": "E/ECE/TRANS/505/Rev.2/Add.99/Rev.3 (23 March 2022; up to 03 series)",
+   "scope": {
+    "requires_field": "motor_power_ps",
+    "when_reference_lacks": "NEW_APPROVAL"
+   },
+   "definition_clause": "para. 2.51",
+   "criteria": [
+    {
+     "id": "2.51(a)",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "hv_installation"
+     ],
+     "quote": "\"Vehicle type\" means vehicles which do not differ in such essential aspects as: (a) Installation of the electric power train and the galvanically connected high voltage bus;"
+    },
+    {
+     "id": "2.51(b)",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "powertrain",
+      "motor_power_ps"
+     ],
+     "quote": "(b) Nature and type of electric power train and the galvanically connected high voltage components.",
+     "note": "Motor power is used as a proxy for 'type of electric power train'; an engineer must confirm against the real component list."
+    }
+   ]
+  },
+  {
+   "id": "R94",
+   "title": "UN R94 - frontal collision occupant protection",
+   "source": "UNR094",
+   "doc": "E/ECE/TRANS/505/Rev.1/Add.93/Rev.4 (29 December 2022)",
+   "definition_clause": "para. 2.6",
+   "extension": {
+    "clause": "para. 7.1",
+    "quote": "Every modification of the vehicle type with regard to this UN Regulation shall be notified to the Type Approval Authority which approved that vehicle type. The Type Approval Authority may then either: (a) Decide, in consultation with the manufacturer, to grant a new type approval; or (b) Apply the procedure contained in paragraph 7.1.1. (Revision) and, if applicable, the procedure contained in paragraph 7.1.2. (Extension)."
+   },
+   "criteria": [
+    {
+     "id": "2.6.1",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "length_mm",
+      "width_mm"
+     ],
+     "quote": "The length and width of the vehicle, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;"
+    },
+    {
+     "id": "2.6.2",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "frame_type"
+     ],
+     "quote": "The structure, dimensions, lines and materials of the part of the vehicle forward of the transverse plane through the \"R\" point of the driver's seat, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;"
+    },
+    {
+     "id": "2.6.3",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "seat_layout",
+      "airbag_config"
+     ],
+     "quote": "The lines and inside dimensions of the passenger compartment and the type of protective system, in so far as they have a negative effect on the results of the impact test prescribed in this Regulation;",
+     "note": "airbag_config added on 18 Dec 2026: airbags are part of 'the type of protective system' [I]. Whether a change has a negative effect on the frontal impact result is for the engineer to judge; side and curtain airbags are mainly a side-impact (UN R95) matter, which is not loaded."
+    },
+    {
+     "id": "2.6.4",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "engine_position"
+     ],
+     "quote": "The siting (front, rear or centre) and the orientation (transversal or longitudinal) of the engine, in so far as they have a negative effect on the result of the impact test procedure as prescribed in this Regulation;"
+    },
+    {
+     "id": "2.6.5",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "curb_mass_kg"
+     ],
+     "quote": "The unladen mass, in so far as there is a negative effect on the result of the impact test prescribed in this Regulation;"
+    },
+    {
+     "id": "2.6.6",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "optional_fittings"
+     ],
+     "quote": "The optional arrangements or fittings provided by the manufacturer, in so far as they have a negative effect on the result of the impact test prescribed in this Regulation",
+     "note": "No public spec record lists optional fittings (a dealer or factory body kit such as Modellista would be one). Always needs data from engineering."
+    },
+    {
+     "id": "2.6.7",
+     "class": "judgement",
+     "compare": "reess_presence",
+     "fields": [
+      "powertrain",
+      "reess_location"
+     ],
+     "quote": "The locations of the REESS, in so far as they have a negative effect on the result of the impact test prescribed in this Regulation."
+    }
+   ]
+  },
+  {
+   "id": "R51",
+   "title": "UN R51 - sound emissions (M and N)",
+   "source": "UNR051",
+   "doc": "E/ECE/TRANS/505/Rev.1/Add.50/Rev.3 (5 February 2016)",
+   "definition_clause": "para. 2.2",
+   "extension": {
+    "clause": "para. 7.1",
+    "quote": "Every modification of the vehicle type shall be notified to the Type Approval Authority which approved the vehicle type. The Type Approval Authority may then either: 7.1.1. Consider that the modifications made are unlikely to have an appreciable adverse effect and that in any case the vehicle still complies with the requirements, or 7.1.2. Require a further test report from the Technical Service responsible for conducting the tests."
+   },
+   "criteria": [
+    {
+     "id": "2.2.1.1",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "engine_compartment"
+     ],
+     "quote": "The shape or materials of the engine compartment and its soundproofing;"
+    },
+    {
+     "id": "2.2.1.2",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "engine_construction",
+      "displacement_cc",
+      "powertrain",
+      "motor_power_ps"
+     ],
+     "quote": "The type of engine (positive or compression ignition, two- or four-stroke, reciprocating or rotary piston), number and capacity of cylinders, number and type of carburettors or injection system, arrangement of valves, or the type of electric motor;"
+    },
+    {
+     "id": "2.2.1.3",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "engine_power_ps",
+      "engine_power_rpm"
+     ],
+     "quote": "Rated maximum net power and corresponding rated engine speed(s); however if the rated maximum net power and the corresponding rated engine speed differs only due to different engine mappings, these vehicles may be regarded as from the same type;"
+    },
+    {
+     "id": "2.2.1.4",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "silencer"
+     ],
+     "quote": "The silencing system."
+    }
+   ],
+   "note": "Loaded: paragraph 2.2.1, for vehicles tested according to Annex 3 paragraph 3.1.2.1 (the method that uses the power-to-mass ratio). Paragraph 2.2.2, for vehicles tested according to Annex 3 paragraph 3.1.2.2, is not loaded. Which method applies to which vehicle category was not checked here."
+  },
+  {
+   "id": "R83",
+   "title": "UN R83 - pollutant emissions (light duty)",
+   "source": "UNR083",
+   "doc": "E/ECE/TRANS/505/Rev.1/Add.82/Rev.5 (4 February 2015)",
+   "definition_clause": "para. 2.1",
+   "criteria": [
+    {
+     "id": "2.1.1",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "curb_mass_kg"
+     ],
+     "quote": "The equivalent inertia determined in relation to the reference mass as prescribed in Table A4a/3 of Annex 4a to this Regulation; and",
+     "note": "Compared on unladen mass as a stand-in for the inertia class."
+    },
+    {
+     "id": "2.1.2",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "engine_model",
+      "engine_construction",
+      "displacement_cc",
+      "powertrain",
+      "transmission_operation"
+     ],
+     "quote": "The engine and vehicle characteristics as defined in Annex 1 to this Regulation.",
+     "note": "Annex 1 lists many more characteristics; only those in the public record are compared."
+    }
+   ]
+  },
+  {
+   "id": "R101",
+   "title": "UN R101 - CO2, fuel and energy consumption",
+   "source": "UNR101",
+   "doc": "E/ECE/TRANS/505/Rev.2/Add.100/Rev.3 (12 April 2013)",
+   "definition_clause": "para. 2.2",
+   "extension": {
+    "clause": "para. 6.1",
+    "quote": "Every modification of the approved type shall be notified to the Type Approval Authority which approved the type. The Authority may then either: 6.1.1. Consider that the modifications made are unlikely to have an appreciable adverse effect on the values of CO and fuel consumption or electric energy 2 consumption and that, in this case, the original approval will be valid for the modified vehicle type; or 6.1.2. Require a further test report from the Technical Service responsible for conducting the tests according to conditions in paragraph 7. below."
+   },
+   "criteria": [
+    {
+     "id": "2.2-body",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "length_mm",
+      "width_mm",
+      "height_mm"
+     ],
+     "quote": "\"Vehicle type\" means a category of power driven vehicles which do not differ in such essential respects as body, power train, transmission, traction battery (if applicable), tyres and unladen mass;",
+     "note": "'Body' is not defined further here; overall dimensions are only a stand-in, so a difference goes to the engineer."
+    },
+    {
+     "id": "2.2",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "powertrain",
+      "engine_model",
+      "displacement_cc",
+      "engine_power_ps",
+      "motor_power_ps",
+      "system_power_ps",
+      "transmission_operation",
+      "gear_count",
+      "battery_capacity_kwh",
+      "tyre_size",
+      "curb_mass_kg"
+     ],
+     "quote": "\"Vehicle type\" means a category of power driven vehicles which do not differ in such essential respects as body, power train, transmission, traction battery (if applicable), tyres and unladen mass;"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "title": "UN R10 - electromagnetic compatibility",
+   "source": "UNR010",
+   "doc": "E/ECE/TRANS/505/Add.9/Rev.6 (20 November 2019)",
+   "definition_clause": "para. 2.9",
+   "criteria": [
+    {
+     "id": "2.9.1",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "engine_compartment"
+     ],
+     "quote": "\"Vehicle type\" in relation to electromagnetic compatibility includes all vehicles, which do not differ essentially in such respects as: 2.9.1. The overall size and shape of the engine compartment;"
+    },
+    {
+     "id": "2.9.2",
+     "class": "judgement",
+     "compare": "hv_added",
+     "fields": [
+      "powertrain",
+      "electrical_architecture"
+     ],
+     "quote": "The general arrangement of the electrical and/or electronic components and the general wiring arrangement;",
+     "note": "A change from an engine-only to a hybrid power train adds high-voltage electrical components by definition; whether this is an essential difference is for the engineer and authority."
+    },
+    {
+     "id": "2.9.3",
+     "class": "judgement",
+     "compare": "equal",
+     "fields": [
+      "body_material"
+     ],
+     "quote": "The primary material of which the body or shell of the vehicle is constructed (for example, a steel, aluminium or fiberglass body shell)."
+    }
+   ]
+  },
+  {
+   "id": "R13H",
+   "title": "UN R13-H - braking of passenger cars",
+   "source": "UNR013H",
+   "doc": "E/ECE/TRANS/505/Rev.2/Add.12H/Rev.4 (5 June 2018)",
+   "definition_clause": "para. 2.2",
+   "criteria": [
+    {
+     "id": "2.2.1-2.2.3",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "gvw_kg",
+      "mass_distribution",
+      "max_design_speed_kmh"
+     ],
+     "quote": "The maximum mass, as defined in paragraph 2.11. below; 2.2.2. The distribution of mass among the axles; 2.2.3. The maximum design speed;"
+    },
+    {
+     "id": "2.2.4",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "brake_type",
+      "parking_brake_operation"
+     ],
+     "quote": "A different type of braking equipment, with more particular reference to the presence or otherwise of equipment for braking a trailer or any presence of electric braking system;"
+    },
+    {
+     "id": "2.2.4-EBS",
+     "class": "judgement",
+     "compare": "hv_added",
+     "fields": [
+      "powertrain"
+     ],
+     "quote": "any presence of electric braking system",
+     "note": "Whether the hybrid's regenerative braking counts as an 'electric braking system' here is for the engineer to confirm."
+    },
+    {
+     "id": "2.2.5",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "engine_model",
+      "engine_construction",
+      "displacement_cc"
+     ],
+     "quote": "The engine type;"
+    },
+    {
+     "id": "2.2.6-2.2.7",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "transmission_operation",
+      "gear_count",
+      "final_drive_ratio"
+     ],
+     "quote": "The number and ratios of gears; 2.2.7. The final drive ratios;"
+    },
+    {
+     "id": "2.2.8",
+     "class": "hard",
+     "compare": "equal",
+     "fields": [
+      "tyre_size"
+     ],
+     "quote": "The tyre dimensions."
+    }
+   ]
+  }
+ ]
+}
