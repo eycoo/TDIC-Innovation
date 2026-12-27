@@ -26,6 +26,7 @@
 | Innovation Idea v5 | [Read the 13-slide deck](submission/HomoloGuard_v5.pdf) · [Editable PowerPoint](submission/HomoloGuard_v5.pptx). Public edition, student number removed. |
 | Evidence workbook | [HomoloGuard_bukti_v5.xlsx](submission/HomoloGuard_bukti_v5.xlsx) · Ten sheets covering the source data, calculations, test results and blank pilot inputs. |
 | Interactive review | [Open HomoloGuard](https://eycoo.github.io/TDIC-Innovation/) · [Web source](web/). Compare variants, inspect clauses and review the Veloz draft on desktop or mobile. |
+| Demo video | [Watch the 1-minute walkthrough](https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4) · [MP4 file](web/assets/HomoloGuard-demo.mp4). Recorded on the live site with Indonesian captions. |
 | Offline demonstration | [HomoloGuard_demo.html](submission/HomoloGuard_demo.html) · Seven vehicle comparisons, nine rule groups and 63 review outcomes. Download and open in a browser. |
 | Draft application | [S4 Word document](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.docx) · [Source, value and status of each cell](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.json). Not for filing. |
 | Final method | [Planner](poc/planner/hp/engine.py) · [Form preparation](poc/planner/prepare.py) · [Rule definitions](poc/planner/rules/) · [Regression tests](poc/planner/tests/) |
@@ -34,9 +35,9 @@
 
 ## Demo
 
-<p align="center"><a href="submission/HomoloGuard_demo.html"><img src="image/demo.png" width="1080" alt="Offline planner matrix with seven rows and nine regulatory groups. S2 flags a changed transmission while S4 lacks enough data to establish the type."></a></p>
+<p align="center"><a href="https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4"><img src="image/homologuard.png" width="1080" alt="Play the HomoloGuard walkthrough. The Avanza comparison highlights the transmission and lists 15 principal specifications with insufficient data."></a></p>
 
-[Download the HTML report](submission/HomoloGuard_demo.html) · [How to inspect a case](#10-offline-review-application) · [Read the deck instead](submission/HomoloGuard_v5.pdf)
+[Play the video (1080p)](https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4) · [Open the web app](https://eycoo.github.io/TDIC-Innovation/) · [Download the offline report](submission/HomoloGuard_demo.html) · [Offline preview](image/demo.png)
 
 **Taking part in the blind timing exercise?** Start with the [Protocol A instructions](poc/planner/protocol_a/PETUNJUK_PROTOKOL_A.md). Complete the manual pass before inspecting source code, fixtures, scenario descriptions or a full ten-case report. The published demo stops at S6.
 

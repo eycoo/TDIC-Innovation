@@ -8,7 +8,8 @@ OUT = WEB.parent / 'poc' / 'planner' / 'out'
 SITE = WEB.parent / 'build' / 'site'
 DRAFT = OUT / 'forms' / 'form_veloz_hev_V__veloz_hev_Q_modellista.json'
 ASSETS = ['index.html', 'style.css', 'app.js', 'review.js', 'assets/inter.woff2',
-          'assets/Inter-LICENSE.txt', 'assets/transmisi.webp', 'assets/baterai.webp']
+          'assets/Inter-LICENSE.txt', 'assets/transmisi.webp', 'assets/baterai.webp',
+          'assets/HomoloGuard-demo.mp4']
 
 
 def read(path):
