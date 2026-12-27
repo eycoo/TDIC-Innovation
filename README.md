@@ -25,6 +25,7 @@
 |---|---|
 | Innovation Idea v5 | [Read the 13-slide deck](submission/HomoloGuard_v5.pdf) · [Editable PowerPoint](submission/HomoloGuard_v5.pptx). Public edition, student number removed. |
 | Evidence workbook | [HomoloGuard_bukti_v5.xlsx](submission/HomoloGuard_bukti_v5.xlsx) · Ten sheets covering the source data, calculations, test results and blank pilot inputs. |
+| Interactive review | [Open HomoloGuard](https://eycoo.github.io/TDIC-Innovation/) · [Web source](web/). Compare variants, inspect clauses and review the Veloz draft on desktop or mobile. |
 | Offline demonstration | [HomoloGuard_demo.html](submission/HomoloGuard_demo.html) · Seven vehicle comparisons, nine rule groups and 63 review outcomes. Download and open in a browser. |
 | Draft application | [S4 Word document](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.docx) · [Source, value and status of each cell](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.json). Not for filing. |
 | Final method | [Planner](poc/planner/hp/engine.py) · [Form preparation](poc/planner/prepare.py) · [Rule definitions](poc/planner/rules/) · [Regression tests](poc/planner/tests/) |
@@ -302,6 +303,7 @@ The first command rebuilds the specifications, rescores the model quotations aga
 
 ```text
 submission/                   Public v5 deck, PDF, evidence workbook, offline demo and SHA256SUMS
+web/                          Interactive review, FigCraft illustrations and static site builder
 image/                        Browser capture and figures exported from the public slides
 experiments/
   REGISTRY.md                 Study IDs, decisions and links to original evidence
@@ -323,6 +325,10 @@ build/                        Local generated output, ignored by Git
 ```
 
 ## 10. Offline review application
+
+The [web review](https://eycoo.github.io/TDIC-Innovation/) reads the same seven public comparisons as the offline demonstration. Start with [Avanza transmissions](https://eycoo.github.io/TDIC-Innovation/#avanza-transmisi). Choose **Lihat dasar aturan** to trace a difference to a clause. Open the [Veloz draft](https://eycoo.github.io/TDIC-Innovation/#veloz-hybrid/data) to filter missing fields, inspect the two tests that need one battery voltage value, or download the draft. Simulations are labelled separately. The vehicle cutaways are illustrations, not Toyota drawings.
+
+Run `python -I web/build.py` and `python -m http.server 8000 --bind 127.0.0.1 --directory build/site`, then open `http://127.0.0.1:8000/`. [GitHub Pages](.github/workflows/pages.yml) publishes only the staged directory. No third-party services are needed to view the data. Inter is bundled under the [SIL Open Font License](web/assets/Inter-LICENSE.txt).
 
 The [Indonesian HTML report](submission/HomoloGuard_demo.html) is self-contained. GitHub may show its source code. Download the file and open it locally in a desktop browser. No server is needed.
 
