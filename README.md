@@ -8,6 +8,14 @@
   <a href="experiments/REGISTRY.md"><img src="https://img.shields.io/badge/Study-Desktop%20prototype-89531b.svg" alt="Desktop study, not a production deployment"></a>
 </p>
 
+<p align="center"><a href="https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4"><img src="image/demo.gif" width="960" alt="HomoloGuard walkthrough. Compare Avanza transmissions, open the applicable clause, check battery tests and download the Veloz draft."></a></p>
+
+<p align="center">
+  <a href="https://eycoo.github.io/TDIC-Innovation/">Open HomoloGuard</a> ·
+  <a href="https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4">Watch in Full HD (30 s)</a> ·
+  <a href="submission/HomoloGuard_v5.pdf">Read the slides</a>
+</p>
+
 <p align="center">
   <b>Toyota Indonesia Digital Innovation Challenge 2026</b> · Innovation Idea · Enterprise DX (Office)<br>
   Organised by PT Toyota Motor Manufacturing Indonesia (TMMIN).<br>
@@ -26,18 +34,12 @@
 | Innovation Idea v5 | [Read the 13-slide deck](submission/HomoloGuard_v5.pdf) · [Editable PowerPoint](submission/HomoloGuard_v5.pptx). Public edition, student number removed. |
 | Evidence workbook | [HomoloGuard_bukti_v5.xlsx](submission/HomoloGuard_bukti_v5.xlsx) · Ten sheets covering the source data, calculations, test results and blank pilot inputs. |
 | Interactive review | [Open HomoloGuard](https://eycoo.github.io/TDIC-Innovation/) · [Web source](web/). Compare variants, inspect clauses and review the Veloz draft on desktop or mobile. |
-| Demo video | [Watch the 1-minute walkthrough](https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4) · [MP4 file](web/assets/HomoloGuard-demo.mp4). Recorded on the live site with Indonesian captions. |
+| Demo video | [Full HD MP4](web/assets/HomoloGuard-demo.mp4) · [Looping GIF](image/demo.gif) · [Dashboard screenshot](image/homologuard.png). Three chapters recorded on the live site. |
 | Offline demonstration | [HomoloGuard_demo.html](submission/HomoloGuard_demo.html) · Seven vehicle comparisons, nine rule groups and 63 review outcomes. Download and open in a browser. |
 | Draft application | [S4 Word document](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.docx) · [Source, value and status of each cell](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.json). Not for filing. |
 | Final method | [Planner](poc/planner/hp/engine.py) · [Form preparation](poc/planner/prepare.py) · [Rule definitions](poc/planner/rules/) · [Regression tests](poc/planner/tests/) |
 | Research record | [Experiment registry](experiments/REGISTRY.md) · [Results checker](experiments/check_results.py) · [Source catalogue](sources/INDEX.md) · [Input hashes](sources/inputs.sha256) |
-| Release integrity | [SHA-256 of all four v5 deliverables](submission/SHA256SUMS). PowerPoint SHA-256 `14ecf05ed3c89c1394ba3e49a4d89b334b186ffe845785c4d4744055c9e45869`. |
-
-## Demo
-
-<p align="center"><a href="https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4"><img src="image/homologuard.png" width="1080" alt="Play the HomoloGuard walkthrough. The Avanza comparison highlights the transmission and lists 15 principal specifications with insufficient data."></a></p>
-
-[Play the video (1080p)](https://eycoo.github.io/TDIC-Innovation/assets/HomoloGuard-demo.mp4) · [Open the web app](https://eycoo.github.io/TDIC-Innovation/) · [Download the offline report](submission/HomoloGuard_demo.html) · [Offline preview](image/demo.png)
+| Release integrity | [SHA-256 of all four v5 deliverables](submission/SHA256SUMS). Run `cd submission && sha256sum -c SHA256SUMS` to verify them. |
 
 **Taking part in the blind timing exercise?** Start with the [Protocol A instructions](poc/planner/protocol_a/PETUNJUK_PROTOKOL_A.md). Complete the manual pass before inspecting source code, fixtures, scenario descriptions or a full ten-case report. The published demo stops at S6.
 
@@ -331,7 +333,7 @@ The [web review](https://eycoo.github.io/TDIC-Innovation/) reads the same seven 
 
 Run `python -I web/build.py` and `python -m http.server 8000 --bind 127.0.0.1 --directory build/site`, then open `http://127.0.0.1:8000/`. [GitHub Pages](.github/workflows/pages.yml) publishes only the staged directory. No third-party services are needed to view the data. Inter is bundled under the [SIL Open Font License](web/assets/Inter-LICENSE.txt).
 
-The [Indonesian HTML report](submission/HomoloGuard_demo.html) is self-contained. GitHub may show its source code. Download the file and open it locally in a desktop browser. No server is needed.
+The [Indonesian HTML report](submission/HomoloGuard_demo.html) is self-contained. GitHub may show its source code. Download the file and open it locally in a desktop browser. No server is needed. [Offline preview](image/demo.png).
 
 1. Start with **S2** in the matrix. Open its Indonesian type criteria, locate `52.7.c.1` and compare the transmission descriptions with their mapped categories.
 2. Switch to **S4**. Inspect the missing principal criteria and find the battery voltage class in the additional test requirements. Compare the requested evidence with the [draft form](poc/planner/out/forms/form_veloz_hev_V__veloz_hev_Q_modellista.docx).
