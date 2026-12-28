@@ -94,10 +94,10 @@ $$
 p = \min(L_k,\max(0,\mu_{mk}+10Z)), \qquad Z \sim N(0,1), \qquad f = w+p.
 $$
 
-The task needs a handoff only if the finish $f$ exceeds the applicable limit $b$. Equality fits. With a handoff, the operator starts the next vehicle at zero. Otherwise the operator recovers up to one cycle.
+The handoff indicator $y$ is one when the finish $f$ exceeds the applicable limit $b$ and zero otherwise. Equality fits. With a handoff, the operator starts the next vehicle at zero. Otherwise the operator recovers up to one cycle.
 
 $$
-y = 1\{f>b\}, \qquad w' = (1-y)\max(0,f-c).
+y = \mathbf{1}[f>b], \qquad w' = (1-y)\max(0,f-c).
 $$
 
 For ordinary jobs, $b=L_k$. On the last vehicle, **return** sets $b=\min(c,L_k)$ so an unassisted operator can get back to the entrance. **Open** keeps $b=L_k$ and clears the position after the schedule. Neither rule passes work into another shift.
