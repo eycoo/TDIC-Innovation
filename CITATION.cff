@@ -1,14 +1,15 @@
 cff-version: 1.2.0
-message: "Please cite the project and the applicable source regulations or datasets when using these results."
-title: "HomoloGuard: Tracing Vehicle Specification Changes to Type-Approval Requirements in Indonesia"
+message: "Please cite HEIJUNKA+ and the underlying sequencing study and dataset separately."
+title: "HEIJUNKA+: Pre-Shift Sequencing for Mixed-Model Assembly Lines"
 type: software
 authors:
   - family-names: Farras
     given-names: Ahmad Naufal
     affiliation: Institut Teknologi Sepuluh Nopember
-version: "v5"
+repository-code: "https://github.com/eycoo/TDIC-Innovation"
+url: "https://eycoo.github.io/TDIC-Innovation/"
 keywords:
-  - homologation
-  - vehicle type approval
-  - regulatory compliance
-  - Indonesia
+  - mixed-model sequencing
+  - assembly line
+  - production planning
+  - WebAssembly

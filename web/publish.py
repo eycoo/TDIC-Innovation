@@ -20,7 +20,7 @@ def publish():
     run([executable, '-I', str(WEB / 'build.py')], check=True)
     # The legacy builder checks its output allowlist before any files are staged.
     copytree(BUILD / 'site', SITE / 'homologuard', dirs_exist_ok=True)
-    for name in ('inter.woff2', 'Inter-LICENSE.txt', 'HomoloGuard-demo.mp4'):
+    for name in ('inter.woff2', 'Inter-LICENSE.txt', 'HEIJUNKA-demo.mp4', 'HomoloGuard-demo.mp4'):
         dest = SITE / 'assets' / name
         dest.parent.mkdir(exist_ok=True)
         copyfile(WEB / 'assets' / name, dest)

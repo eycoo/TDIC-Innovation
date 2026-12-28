@@ -1,6 +1,6 @@
 # HomoloGuard experiment registry
 
-The IDs below index the archived work by research question. They are not run dates or a claim of preregistration. Links point to the actual programs and records rather than copies of the same experiment. [Return to the project](../README.md) · [Public deck](../submission/HomoloGuard_v5.pdf) · [Workbook](../submission/HomoloGuard_bukti_v5.xlsx)
+The IDs below index the archived work by research question. They are not run dates or a claim of preregistration. Links point to the actual programs and records rather than copies of the same experiment. [Return to HomoloGuard](../HOMOLOGUARD.md) · [Public deck](../submission/HomoloGuard_v5.pdf) · [Workbook](../submission/HomoloGuard_bukti_v5.xlsx)
 
 **Two namespaces.** In the crash experiments, `S6_slower_than_reported` is an injected signal change. In the planner, `S6` is a hypothetical steering change. They share no observations. A photo, a clause, a form cell and a crash record are also different units. Do not average their scores.
 
