@@ -1,0 +1,1181 @@
+{
+  "tail": "ef61e4b8fb88b256e48c10c440e3855e5b70bb7dd2274a0bcb4b5b601b3ac134",
+  "actions": 10800000000,
+  "invalid": 1549498189,
+  "by_length": {
+    "15": {
+      "lines": 36,
+      "invalid_pct": 0.7816762777777777,
+      "events": {
+        "---": 6.695333333333335,
+        "RLsto": 6.679222222222222,
+        "hybrid_long": 6.784777777777777,
+        "HEIJUNKA+": 4.765555555555555
+      }
+    },
+    "20": {
+      "lines": 36,
+      "invalid_pct": 0.8981645555555554,
+      "events": {
+        "---": 9.382111111111108,
+        "RLsto": 8.95911111111111,
+        "hybrid_long": 8.924055555555555,
+        "HEIJUNKA+": 6.654888888888888
+      }
+    },
+    "25": {
+      "lines": 36,
+      "invalid_pct": 1.8427155555555554,
+      "events": {
+        "---": 10.894222222222226,
+        "RLsto": 9.828,
+        "hybrid_long": 9.809222222222225,
+        "HEIJUNKA+": 7.578861111111113
+      }
+    },
+    "100": {
+      "lines": 36,
+      "invalid_pct": 17.902146277777774,
+      "events": {
+        "---": 77.66061111111112,
+        "RLsto": 80.16288888888887,
+        "hybrid_long": 58.905111111111104,
+        "HEIJUNKA+": 53.38505555555557
+      }
+    },
+    "200": {
+      "lines": 36,
+      "invalid_pct": 30.866601944444444,
+      "events": {
+        "---": 137.81658333333337,
+        "RLsto": 147.63047222222224,
+        "hybrid_long": 90.93836111111109,
+        "HEIJUNKA+": 85.06774999999999
+      }
+    },
+    "300": {
+      "lines": 36,
+      "invalid_pct": 33.79192811111111,
+      "events": {
+        "---": 205.63300000000004,
+        "RLsto": 230.12805555555556,
+        "hybrid_long": 136.17083333333335,
+        "HEIJUNKA+": 129.77755555555552
+      }
+    }
+  },
+  "all": {
+    "lines": 216,
+    "invalid_pct": 14.347205453703705,
+    "events": {
+      "---": 74.68031018518519,
+      "RLsto": 80.564625,
+      "hybrid_long": 51.92206018518519,
+      "HEIJUNKA+": 47.87161111111113
+    }
+  },
+  "majority_invalid": {
+    "lines": 28,
+    "invalid_pct": 66.93179171428571,
+    "events": {
+      "---": 153.3115,
+      "RLsto": 198.4821785714286,
+      "hybrid_long": 101.74832142857144,
+      "HEIJUNKA+": 95.85260714285714
+    }
+  },
+  "remaining": {
+    "lines": 188,
+    "invalid_pct": 6.515458563829787,
+    "events": {
+      "---": 62.96928191489362,
+      "RLsto": 63.002436170212746,
+      "hybrid_long": 44.501127659574465,
+      "HEIJUNKA+": 40.72550531914896
+    }
+  },
+  "published_stochastic": 57.84,
+  "paper": "https://doi.org/10.1007/s00291-021-00652-x",
+  "by_layout": {
+    "1": {
+      "length": 15,
+      "episodes": 3330982,
+      "invalid": 35234
+    },
+    "6": {
+      "length": 15,
+      "episodes": 3331240,
+      "invalid": 31377
+    },
+    "11": {
+      "length": 15,
+      "episodes": 3331525,
+      "invalid": 27097
+    },
+    "16": {
+      "length": 15,
+      "episodes": 3058326,
+      "invalid": 4125074
+    },
+    "21": {
+      "length": 20,
+      "episodes": 2498468,
+      "invalid": 30603
+    },
+    "26": {
+      "length": 20,
+      "episodes": 2498795,
+      "invalid": 24034
+    },
+    "31": {
+      "length": 20,
+      "episodes": 2498341,
+      "invalid": 33135
+    },
+    "36": {
+      "length": 20,
+      "episodes": 2498841,
+      "invalid": 23120
+    },
+    "41": {
+      "length": 25,
+      "episodes": 1999068,
+      "invalid": 23232
+    },
+    "46": {
+      "length": 25,
+      "episodes": 1998974,
+      "invalid": 25593
+    },
+    "51": {
+      "length": 25,
+      "episodes": 1998657,
+      "invalid": 33517
+    },
+    "56": {
+      "length": 25,
+      "episodes": 1999126,
+      "invalid": 21767
+    },
+    "61": {
+      "length": 15,
+      "episodes": 3330685,
+      "invalid": 39698
+    },
+    "66": {
+      "length": 15,
+      "episodes": 3331316,
+      "invalid": 30211
+    },
+    "71": {
+      "length": 15,
+      "episodes": 3330689,
+      "invalid": 39628
+    },
+    "76": {
+      "length": 15,
+      "episodes": 3331347,
+      "invalid": 29742
+    },
+    "81": {
+      "length": 20,
+      "episodes": 2498431,
+      "invalid": 31337
+    },
+    "86": {
+      "length": 20,
+      "episodes": 2498604,
+      "invalid": 27880
+    },
+    "91": {
+      "length": 20,
+      "episodes": 2498696,
+      "invalid": 26062
+    },
+    "96": {
+      "length": 20,
+      "episodes": 2498496,
+      "invalid": 30045
+    },
+    "101": {
+      "length": 25,
+      "episodes": 1998740,
+      "invalid": 31456
+    },
+    "106": {
+      "length": 25,
+      "episodes": 1998774,
+      "invalid": 30581
+    },
+    "111": {
+      "length": 25,
+      "episodes": 1998870,
+      "invalid": 28200
+    },
+    "116": {
+      "length": 25,
+      "episodes": 1998941,
+      "invalid": 26387
+    },
+    "121": {
+      "length": 15,
+      "episodes": 3330915,
+      "invalid": 36250
+    },
+    "126": {
+      "length": 15,
+      "episodes": 3331014,
+      "invalid": 34749
+    },
+    "131": {
+      "length": 15,
+      "episodes": 3331233,
+      "invalid": 31474
+    },
+    "136": {
+      "length": 15,
+      "episodes": 3331072,
+      "invalid": 33890
+    },
+    "141": {
+      "length": 20,
+      "episodes": 2497716,
+      "invalid": 45627
+    },
+    "146": {
+      "length": 20,
+      "episodes": 2498450,
+      "invalid": 30962
+    },
+    "151": {
+      "length": 20,
+      "episodes": 2498150,
+      "invalid": 36949
+    },
+    "156": {
+      "length": 20,
+      "episodes": 2497807,
+      "invalid": 43814
+    },
+    "161": {
+      "length": 25,
+      "episodes": 1998667,
+      "invalid": 33270
+    },
+    "166": {
+      "length": 25,
+      "episodes": 1998477,
+      "invalid": 38027
+    },
+    "171": {
+      "length": 25,
+      "episodes": 1998610,
+      "invalid": 34690
+    },
+    "176": {
+      "length": 25,
+      "episodes": 1998365,
+      "invalid": 40789
+    },
+    "181": {
+      "length": 15,
+      "episodes": 3323127,
+      "invalid": 153057
+    },
+    "186": {
+      "length": 15,
+      "episodes": 3325978,
+      "invalid": 110304
+    },
+    "191": {
+      "length": 15,
+      "episodes": 3144030,
+      "invalid": 2839500
+    },
+    "196": {
+      "length": 15,
+      "episodes": 3323786,
+      "invalid": 143164
+    },
+    "201": {
+      "length": 20,
+      "episodes": 2493534,
+      "invalid": 129259
+    },
+    "206": {
+      "length": 20,
+      "episodes": 2492789,
+      "invalid": 144176
+    },
+    "211": {
+      "length": 20,
+      "episodes": 2494795,
+      "invalid": 104030
+    },
+    "216": {
+      "length": 20,
+      "episodes": 2491633,
+      "invalid": 167285
+    },
+    "221": {
+      "length": 25,
+      "episodes": 1994149,
+      "invalid": 146192
+    },
+    "226": {
+      "length": 25,
+      "episodes": 1672589,
+      "invalid": 8185198
+    },
+    "231": {
+      "length": 25,
+      "episodes": 1994356,
+      "invalid": 141025
+    },
+    "236": {
+      "length": 25,
+      "episodes": 1994685,
+      "invalid": 132824
+    },
+    "241": {
+      "length": 15,
+      "episodes": 3318645,
+      "invalid": 220279
+    },
+    "246": {
+      "length": 15,
+      "episodes": 3321761,
+      "invalid": 173555
+    },
+    "251": {
+      "length": 15,
+      "episodes": 3322583,
+      "invalid": 161212
+    },
+    "256": {
+      "length": 15,
+      "episodes": 3320978,
+      "invalid": 185293
+    },
+    "261": {
+      "length": 20,
+      "episodes": 2490064,
+      "invalid": 198678
+    },
+    "266": {
+      "length": 20,
+      "episodes": 2491465,
+      "invalid": 170664
+    },
+    "271": {
+      "length": 20,
+      "episodes": 2491337,
+      "invalid": 173214
+    },
+    "276": {
+      "length": 20,
+      "episodes": 2489858,
+      "invalid": 202791
+    },
+    "281": {
+      "length": 25,
+      "episodes": 1992480,
+      "invalid": 187947
+    },
+    "286": {
+      "length": 25,
+      "episodes": 1991016,
+      "invalid": 224505
+    },
+    "291": {
+      "length": 25,
+      "episodes": 1993233,
+      "invalid": 169141
+    },
+    "296": {
+      "length": 25,
+      "episodes": 1992663,
+      "invalid": 183357
+    },
+    "301": {
+      "length": 15,
+      "episodes": 3313793,
+      "invalid": 293069
+    },
+    "306": {
+      "length": 15,
+      "episodes": 3319291,
+      "invalid": 210582
+    },
+    "311": {
+      "length": 15,
+      "episodes": 3319265,
+      "invalid": 211014
+    },
+    "316": {
+      "length": 15,
+      "episodes": 3317817,
+      "invalid": 232704
+    },
+    "321": {
+      "length": 20,
+      "episodes": 2488977,
+      "invalid": 220407
+    },
+    "326": {
+      "length": 20,
+      "episodes": 2486322,
+      "invalid": 273521
+    },
+    "331": {
+      "length": 20,
+      "episodes": 2489917,
+      "invalid": 201618
+    },
+    "336": {
+      "length": 20,
+      "episodes": 2490060,
+      "invalid": 198738
+    },
+    "341": {
+      "length": 25,
+      "episodes": 1991148,
+      "invalid": 221222
+    },
+    "346": {
+      "length": 25,
+      "episodes": 1991219,
+      "invalid": 219484
+    },
+    "351": {
+      "length": 25,
+      "episodes": 1992845,
+      "invalid": 178773
+    },
+    "356": {
+      "length": 25,
+      "episodes": 1991290,
+      "invalid": 217714
+    },
+    "361": {
+      "length": 15,
+      "episodes": 3309878,
+      "invalid": 351790
+    },
+    "366": {
+      "length": 15,
+      "episodes": 3311697,
+      "invalid": 324501
+    },
+    "371": {
+      "length": 15,
+      "episodes": 3312837,
+      "invalid": 307400
+    },
+    "376": {
+      "length": 15,
+      "episodes": 3310483,
+      "invalid": 342720
+    },
+    "381": {
+      "length": 20,
+      "episodes": 2481402,
+      "invalid": 371889
+    },
+    "386": {
+      "length": 20,
+      "episodes": 2483124,
+      "invalid": 337477
+    },
+    "391": {
+      "length": 20,
+      "episodes": 2484138,
+      "invalid": 317208
+    },
+    "396": {
+      "length": 20,
+      "episodes": 2482192,
+      "invalid": 356119
+    },
+    "401": {
+      "length": 25,
+      "episodes": 1986912,
+      "invalid": 327142
+    },
+    "406": {
+      "length": 25,
+      "episodes": 1898053,
+      "invalid": 2548629
+    },
+    "411": {
+      "length": 25,
+      "episodes": 1983982,
+      "invalid": 400363
+    },
+    "416": {
+      "length": 25,
+      "episodes": 1984357,
+      "invalid": 390981
+    },
+    "421": {
+      "length": 15,
+      "episodes": 3306461,
+      "invalid": 403046
+    },
+    "426": {
+      "length": 15,
+      "episodes": 3308014,
+      "invalid": 379755
+    },
+    "431": {
+      "length": 15,
+      "episodes": 3311474,
+      "invalid": 327849
+    },
+    "436": {
+      "length": 15,
+      "episodes": 3307443,
+      "invalid": 388333
+    },
+    "441": {
+      "length": 20,
+      "episodes": 2475620,
+      "invalid": 487564
+    },
+    "446": {
+      "length": 20,
+      "episodes": 2481342,
+      "invalid": 373112
+    },
+    "451": {
+      "length": 20,
+      "episodes": 2483669,
+      "invalid": 326572
+    },
+    "456": {
+      "length": 20,
+      "episodes": 2479599,
+      "invalid": 407972
+    },
+    "461": {
+      "length": 25,
+      "episodes": 1979226,
+      "invalid": 519298
+    },
+    "466": {
+      "length": 25,
+      "episodes": 1983862,
+      "invalid": 403402
+    },
+    "471": {
+      "length": 25,
+      "episodes": 1374531,
+      "invalid": 15636607
+    },
+    "476": {
+      "length": 25,
+      "episodes": 1982658,
+      "invalid": 433511
+    },
+    "481": {
+      "length": 15,
+      "episodes": 3298905,
+      "invalid": 516396
+    },
+    "486": {
+      "length": 15,
+      "episodes": 3306443,
+      "invalid": 403330
+    },
+    "491": {
+      "length": 15,
+      "episodes": 3302405,
+      "invalid": 463898
+    },
+    "496": {
+      "length": 15,
+      "episodes": 3304464,
+      "invalid": 432998
+    },
+    "501": {
+      "length": 20,
+      "episodes": 2039954,
+      "invalid": 9200901
+    },
+    "506": {
+      "length": 20,
+      "episodes": 2477230,
+      "invalid": 455349
+    },
+    "511": {
+      "length": 20,
+      "episodes": 2478653,
+      "invalid": 426889
+    },
+    "516": {
+      "length": 20,
+      "episodes": 2473099,
+      "invalid": 537961
+    },
+    "521": {
+      "length": 25,
+      "episodes": 1977903,
+      "invalid": 552364
+    },
+    "526": {
+      "length": 25,
+      "episodes": 1983927,
+      "invalid": 401751
+    },
+    "531": {
+      "length": 25,
+      "episodes": 1979666,
+      "invalid": 508301
+    },
+    "536": {
+      "length": 25,
+      "episodes": 1981132,
+      "invalid": 471640
+    },
+    "541": {
+      "length": 100,
+      "episodes": 364750,
+      "invalid": 13524517
+    },
+    "546": {
+      "length": 100,
+      "episodes": 476903,
+      "invalid": 2309455
+    },
+    "551": {
+      "length": 100,
+      "episodes": 475492,
+      "invalid": 2450499
+    },
+    "556": {
+      "length": 100,
+      "episodes": 490190,
+      "invalid": 980748
+    },
+    "561": {
+      "length": 200,
+      "episodes": 229111,
+      "invalid": 4177239
+    },
+    "566": {
+      "length": 200,
+      "episodes": 245498,
+      "invalid": 899942
+    },
+    "571": {
+      "length": 200,
+      "episodes": 34199,
+      "invalid": 43159209
+    },
+    "576": {
+      "length": 200,
+      "episodes": 46045,
+      "invalid": 40790006
+    },
+    "581": {
+      "length": 300,
+      "episodes": 55739,
+      "invalid": 33276857
+    },
+    "586": {
+      "length": 300,
+      "episodes": 141835,
+      "invalid": 7449025
+    },
+    "591": {
+      "length": 300,
+      "episodes": 153404,
+      "invalid": 3977801
+    },
+    "596": {
+      "length": 300,
+      "episodes": 145397,
+      "invalid": 6379870
+    },
+    "601": {
+      "length": 100,
+      "episodes": 480632,
+      "invalid": 1936594
+    },
+    "606": {
+      "length": 100,
+      "episodes": 456802,
+      "invalid": 4319448
+    },
+    "611": {
+      "length": 100,
+      "episodes": 473010,
+      "invalid": 2698741
+    },
+    "616": {
+      "length": 100,
+      "episodes": 193062,
+      "invalid": 30693549
+    },
+    "621": {
+      "length": 200,
+      "episodes": 234478,
+      "invalid": 3103976
+    },
+    "626": {
+      "length": 200,
+      "episodes": 231024,
+      "invalid": 3794540
+    },
+    "631": {
+      "length": 200,
+      "episodes": 232154,
+      "invalid": 3568522
+    },
+    "636": {
+      "length": 200,
+      "episodes": 231003,
+      "invalid": 3799000
+    },
+    "641": {
+      "length": 300,
+      "episodes": 63877,
+      "invalid": 30835412
+    },
+    "646": {
+      "length": 300,
+      "episodes": 151021,
+      "invalid": 4692368
+    },
+    "651": {
+      "length": 300,
+      "episodes": 159368,
+      "invalid": 2188964
+    },
+    "656": {
+      "length": 300,
+      "episodes": 92243,
+      "invalid": 22325605
+    },
+    "661": {
+      "length": 100,
+      "episodes": 308263,
+      "invalid": 19173210
+    },
+    "666": {
+      "length": 100,
+      "episodes": 472249,
+      "invalid": 2774780
+    },
+    "671": {
+      "length": 100,
+      "episodes": 239369,
+      "invalid": 26062605
+    },
+    "676": {
+      "length": 100,
+      "episodes": 420296,
+      "invalid": 7970002
+    },
+    "681": {
+      "length": 200,
+      "episodes": 225152,
+      "invalid": 4969277
+    },
+    "686": {
+      "length": 200,
+      "episodes": 245255,
+      "invalid": 948827
+    },
+    "691": {
+      "length": 200,
+      "episodes": 238031,
+      "invalid": 2393027
+    },
+    "696": {
+      "length": 200,
+      "episodes": 78859,
+      "invalid": 34227311
+    },
+    "701": {
+      "length": 300,
+      "episodes": 153540,
+      "invalid": 3937406
+    },
+    "706": {
+      "length": 300,
+      "episodes": 162363,
+      "invalid": 1290294
+    },
+    "711": {
+      "length": 300,
+      "episodes": 48038,
+      "invalid": 35587105
+    },
+    "716": {
+      "length": 300,
+      "episodes": 156374,
+      "invalid": 3086940
+    },
+    "721": {
+      "length": 100,
+      "episodes": 468237,
+      "invalid": 3175949
+    },
+    "726": {
+      "length": 100,
+      "episodes": 472675,
+      "invalid": 2732261
+    },
+    "731": {
+      "length": 100,
+      "episodes": 480520,
+      "invalid": 1947730
+    },
+    "736": {
+      "length": 100,
+      "episodes": 470979,
+      "invalid": 2901782
+    },
+    "741": {
+      "length": 200,
+      "episodes": 128420,
+      "invalid": 24315022
+    },
+    "746": {
+      "length": 200,
+      "episodes": 195948,
+      "invalid": 10809476
+    },
+    "751": {
+      "length": 200,
+      "episodes": 128658,
+      "invalid": 24267428
+    },
+    "756": {
+      "length": 200,
+      "episodes": 228270,
+      "invalid": 4345294
+    },
+    "761": {
+      "length": 300,
+      "episodes": 149240,
+      "invalid": 5227094
+    },
+    "766": {
+      "length": 300,
+      "episodes": 156710,
+      "invalid": 2986537
+    },
+    "771": {
+      "length": 300,
+      "episodes": 76332,
+      "invalid": 27098907
+    },
+    "776": {
+      "length": 300,
+      "episodes": 147018,
+      "invalid": 5893853
+    },
+    "781": {
+      "length": 100,
+      "episodes": 456001,
+      "invalid": 4399548
+    },
+    "786": {
+      "length": 100,
+      "episodes": 486461,
+      "invalid": 1353594
+    },
+    "791": {
+      "length": 100,
+      "episodes": 471593,
+      "invalid": 2840417
+    },
+    "796": {
+      "length": 100,
+      "episodes": 466201,
+      "invalid": 3379714
+    },
+    "801": {
+      "length": 200,
+      "episodes": 217230,
+      "invalid": 6553005
+    },
+    "806": {
+      "length": 200,
+      "episodes": 82562,
+      "invalid": 33486605
+    },
+    "811": {
+      "length": 200,
+      "episodes": 235236,
+      "invalid": 2952557
+    },
+    "816": {
+      "length": 200,
+      "episodes": 217321,
+      "invalid": 6535358
+    },
+    "821": {
+      "length": 300,
+      "episodes": 63078,
+      "invalid": 31075142
+    },
+    "826": {
+      "length": 300,
+      "episodes": 67602,
+      "invalid": 29717914
+    },
+    "831": {
+      "length": 300,
+      "episodes": 58544,
+      "invalid": 32435306
+    },
+    "836": {
+      "length": 300,
+      "episodes": 54018,
+      "invalid": 33793112
+    },
+    "841": {
+      "length": 100,
+      "episodes": 453932,
+      "invalid": 4606549
+    },
+    "846": {
+      "length": 100,
+      "episodes": 311494,
+      "invalid": 18850116
+    },
+    "851": {
+      "length": 100,
+      "episodes": 430088,
+      "invalid": 6990705
+    },
+    "856": {
+      "length": 100,
+      "episodes": 475732,
+      "invalid": 2426516
+    },
+    "861": {
+      "length": 200,
+      "episodes": 151478,
+      "invalid": 19703409
+    },
+    "866": {
+      "length": 200,
+      "episodes": 193346,
+      "invalid": 11329805
+    },
+    "871": {
+      "length": 200,
+      "episodes": 110675,
+      "invalid": 27864005
+    },
+    "876": {
+      "length": 200,
+      "episodes": 228669,
+      "invalid": 4265541
+    },
+    "881": {
+      "length": 300,
+      "episodes": 158942,
+      "invalid": 2316959
+    },
+    "886": {
+      "length": 300,
+      "episodes": 160079,
+      "invalid": 1975769
+    },
+    "891": {
+      "length": 300,
+      "episodes": 24031,
+      "invalid": 42789210
+    },
+    "896": {
+      "length": 300,
+      "episodes": 147551,
+      "invalid": 5733770
+    },
+    "901": {
+      "length": 100,
+      "episodes": 421199,
+      "invalid": 7879606
+    },
+    "906": {
+      "length": 100,
+      "episodes": 241266,
+      "invalid": 25872907
+    },
+    "911": {
+      "length": 100,
+      "episodes": 146723,
+      "invalid": 35327213
+    },
+    "916": {
+      "length": 100,
+      "episodes": 360658,
+      "invalid": 13933706
+    },
+    "921": {
+      "length": 200,
+      "episodes": 120658,
+      "invalid": 25867406
+    },
+    "926": {
+      "length": 200,
+      "episodes": 239331,
+      "invalid": 2133476
+    },
+    "931": {
+      "length": 200,
+      "episodes": 95525,
+      "invalid": 30894008
+    },
+    "936": {
+      "length": 200,
+      "episodes": 51794,
+      "invalid": 39640212
+    },
+    "941": {
+      "length": 300,
+      "episodes": 75619,
+      "invalid": 27312824
+    },
+    "946": {
+      "length": 300,
+      "episodes": 109199,
+      "invalid": 17239467
+    },
+    "951": {
+      "length": 300,
+      "episodes": 52320,
+      "invalid": 34303230
+    },
+    "956": {
+      "length": 300,
+      "episodes": 118013,
+      "invalid": 14594607
+    },
+    "961": {
+      "length": 100,
+      "episodes": 439471,
+      "invalid": 6052728
+    },
+    "966": {
+      "length": 100,
+      "episodes": 472961,
+      "invalid": 2703642
+    },
+    "971": {
+      "length": 100,
+      "episodes": 467299,
+      "invalid": 3269909
+    },
+    "976": {
+      "length": 100,
+      "episodes": 397378,
+      "invalid": 10261728
+    },
+    "981": {
+      "length": 200,
+      "episodes": 35291,
+      "invalid": 42940838
+    },
+    "986": {
+      "length": 200,
+      "episodes": 238994,
+      "invalid": 2200671
+    },
+    "991": {
+      "length": 200,
+      "episodes": 86503,
+      "invalid": 32698467
+    },
+    "996": {
+      "length": 200,
+      "episodes": 213635,
+      "invalid": 7272426
+    },
+    "1001": {
+      "length": 300,
+      "episodes": 134731,
+      "invalid": 9579213
+    },
+    "1006": {
+      "length": 300,
+      "episodes": 159622,
+      "invalid": 2112630
+    },
+    "1011": {
+      "length": 300,
+      "episodes": 104390,
+      "invalid": 18681516
+    },
+    "1016": {
+      "length": 300,
+      "episodes": 147791,
+      "invalid": 5661214
+    },
+    "1021": {
+      "length": 100,
+      "episodes": 465790,
+      "invalid": 3420702
+    },
+    "1026": {
+      "length": 100,
+      "episodes": 351539,
+      "invalid": 14845667
+    },
+    "1031": {
+      "length": 100,
+      "episodes": 467715,
+      "invalid": 3228170
+    },
+    "1036": {
+      "length": 100,
+      "episodes": 250559,
+      "invalid": 24943626
+    },
+    "1041": {
+      "length": 200,
+      "episodes": 186430,
+      "invalid": 12713011
+    },
+    "1046": {
+      "length": 200,
+      "episodes": 237442,
+      "invalid": 2510930
+    },
+    "1051": {
+      "length": 200,
+      "episodes": 102298,
+      "invalid": 29539409
+    },
+    "1056": {
+      "length": 200,
+      "episodes": 225349,
+      "invalid": 4929600
+    },
+    "1061": {
+      "length": 300,
+      "episodes": 121522,
+      "invalid": 13542105
+    },
+    "1066": {
+      "length": 300,
+      "episodes": 43206,
+      "invalid": 37036706
+    },
+    "1071": {
+      "length": 300,
+      "episodes": 24263,
+      "invalid": 42719609
+    },
+    "1076": {
+      "length": 300,
+      "episodes": 135330,
+      "invalid": 9400365
+    }
+  }
+}

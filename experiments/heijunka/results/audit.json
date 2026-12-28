@@ -1,0 +1,110 @@
+{
+  "dataset": "https://codeload.github.com/InformationSystemsFreiburg/stochastic_mms_dataset/zip/3561435eb646b1eaab0f6a18ba6a7c726be0b2e0",
+  "repeated_case_keys": [
+    [
+      710,
+      718
+    ],
+    [
+      10,
+      17,
+      18
+    ]
+  ],
+  "test_deduplicated": {
+    "rule": "First input file per (layout, demand), once. Layouts disjoint between subsets.",
+    "cases": 717,
+    "tabu": 43.33673640167364,
+    "hybrid_long": 30.066722454672245
+  },
+  "planned_cars_per_line": {
+    "15": {
+      "n": 120,
+      "tabu": 2.7193333333333336,
+      "hybrid_long": 2.127083333333333
+    },
+    "20": {
+      "n": 120,
+      "tabu": 3.5747500000000003,
+      "hybrid_long": 2.597583333333333
+    },
+    "25": {
+      "n": 120,
+      "tabu": 4.937916666666667,
+      "hybrid_long": 3.8160000000000003
+    },
+    "100": {
+      "n": 120,
+      "tabu": 52.882,
+      "hybrid_long": 39.60391666666666
+    },
+    "200": {
+      "n": 120,
+      "tabu": 68.13275,
+      "hybrid_long": 44.87133333333333
+    },
+    "300": {
+      "n": 120,
+      "tabu": 126.7705,
+      "hybrid_long": 86.70816666666666
+    }
+  },
+  "test_layout_wins_vs_tabu": 72,
+  "sensitivity": {
+    "formula": "benchmark.simulate using the saved plans, sigma=10, clip=True, seed=20000000+40*case.key, 100 draws. Forced terminal additionally flags residual positive lag after the final unit, once per station.",
+    "methods": [
+      "SA",
+      "tabu",
+      "hybrid",
+      "hybrid_long"
+    ],
+    "rows": [
+      "clip",
+      "clip_and_forced_terminal"
+    ],
+    "whole": [
+      [
+        60.55548148148151,
+        59.07653240740737,
+        46.078791666666724,
+        44.336430555555566
+      ],
+      [
+        66.10013425925929,
+        64.9351712962963,
+        53.47137962962965,
+        51.902027777777846
+      ]
+    ],
+    "test": [
+      [
+        58.016958333333385,
+        56.72593055555559,
+        43.969069444444436,
+        42.267666666666656
+      ],
+      [
+        63.27612500000001,
+        62.34020833333331,
+        50.95738888888887,
+        49.40419444444442
+      ]
+    ]
+  },
+  "paper": {
+    "reference": "https://doi.org/10.1007/s00291-021-00652-x",
+    "section": "7.1 main analysis, all 2160, sigma=10, 100 draws; different sampler/seed and training not reproduced",
+    "SA": 62.44,
+    "RLsto": 57.84,
+    "rl_steps_per_layout": 50000000,
+    "layouts": 216,
+    "other_sources": [
+      "https://api.openalex.org/works?filter=cites:W3202599247",
+      "https://ideas.repec.org/a/spr/orspec/v44y2022i1d10.1007_s00291-021-00652-x.html#cites",
+      "https://doi.org/10.1016/j.ejor.2024.06.019",
+      "https://doi.org/10.1016/j.ejor.2025.12.017"
+    ],
+    "as_of": "2026-12-27",
+    "status": "Best comparable full-benchmark publication located, not a certified global optimum. The 2024 study concerns overload duration; the 2026 paper concerns color changes."
+  }
+}

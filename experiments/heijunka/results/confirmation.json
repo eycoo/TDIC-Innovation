@@ -1,0 +1,219 @@
+{
+  "source_sha256": "be312a868622f766ac0b5866bc6149183bd86ac0bcff271ec1dea75bea7477ec",
+  "evaluator_sha256": "e3b42f4521b8b723ab97dba905a947b6f8ba8151c0f44064b1ecf8fb79939362",
+  "saved_sequences_checked": 25920,
+  "test_plans": 720,
+  "test_layouts": 72,
+  "fresh_scenarios": 100,
+  "sigma": 10,
+  "distribution": "Inverse CDF of N(mean,10^2) conditioned on [0,station length]. New seed per case. No reselection.",
+  "excess": "Hypothesis only. One responder per contiguous group of up to 20 stations per line cycle. Excess calls are not downtime.",
+  "residual": "Alternative assistance rule. Sum of time beyond the station boundary; carry forward the capped position. Benchmark time units only.",
+  "columns": [
+    "tabu",
+    "SA_matched_proposals",
+    "tabu_matched_proposals",
+    "no_polish_matched_seed",
+    "hybrid_long"
+  ],
+  "proposal_multiplier": 6,
+  "p95_control_ms": [
+    4066.5306250004505,
+    3856.4775250029925
+  ],
+  "references": {
+    "metric_6_and_results_7_1": "https://doi.org/10.1007/s00291-021-00652-x",
+    "auxiliary_workers_historical": "https://doi.org/10.11221/jima.54.399",
+    "battery_loading_observation": "https://arxiv.org/html/2306.12618v1#S6.SS1",
+    "toyota_scheduling": "https://toyotatimes.jp/en/toyota_news/1041_1.html"
+  },
+  "overloads": {
+    "means": [
+      43.18859722222222,
+      41.432430555555555,
+      41.48002777777778,
+      31.49472222222221,
+      29.968513888888896
+    ],
+    "versus_selected": [
+      {
+        "saving": 13.22008333333333,
+        "relative_pct": 30.61012439304484,
+        "ci95_saving": [
+          9.73655034722222,
+          16.978955902777773
+        ],
+        "win_tie_loss": [
+          715,
+          0,
+          5
+        ]
+      },
+      {
+        "saving": 11.463916666666668,
+        "relative_pct": 27.668945589120177,
+        "ci95_saving": [
+          8.526730902777778,
+          14.543871180555552
+        ],
+        "win_tie_loss": [
+          713,
+          0,
+          7
+        ]
+      },
+      {
+        "saving": 11.511513888888887,
+        "relative_pct": 27.75194353909277,
+        "ci95_saving": [
+          8.592978819444445,
+          14.620690625
+        ],
+        "win_tie_loss": [
+          714,
+          0,
+          6
+        ]
+      },
+      {
+        "saving": 1.5262083333333332,
+        "relative_pct": 4.8459177463596195,
+        "ci95_saving": [
+          0.7260152777777776,
+          2.458102083333332
+        ],
+        "win_tie_loss": [
+          427,
+          243,
+          50
+        ]
+      }
+    ]
+  },
+  "excess_calls": {
+    "means": [
+      6.134819444444447,
+      5.282083333333328,
+      5.423833333333337,
+      3.306291666666669,
+      3.024041666666667
+    ],
+    "versus_selected": [
+      {
+        "saving": 3.1107777777777774,
+        "relative_pct": 50.706916575920225,
+        "ci95_saving": [
+          1.9875274305555555,
+          4.405311458333333
+        ],
+        "win_tie_loss": [
+          626,
+          53,
+          41
+        ]
+      },
+      {
+        "saving": 2.2580416666666663,
+        "relative_pct": 42.74907312455628,
+        "ci95_saving": [
+          1.5403586805555554,
+          3.0244586805555542
+        ],
+        "win_tie_loss": [
+          609,
+          57,
+          54
+        ]
+      },
+      {
+        "saving": 2.399791666666667,
+        "relative_pct": 44.24530621024492,
+        "ci95_saving": [
+          1.615595486111111,
+          3.2680666666666665
+        ],
+        "win_tie_loss": [
+          622,
+          53,
+          45
+        ]
+      },
+      {
+        "saving": 0.28225000000000006,
+        "relative_pct": 8.536754420234152,
+        "ci95_saving": [
+          0.12364583333333336,
+          0.4712927083333334
+        ],
+        "win_tie_loss": [
+          328,
+          278,
+          114
+        ]
+      }
+    ]
+  },
+  "residual_time": {
+    "means": [
+      682.8266657118565,
+      586.4648450611473,
+      599.6030665910241,
+      436.9622820313464,
+      386.2489287965546
+    ],
+    "versus_selected": [
+      {
+        "saving": 296.57773691530184,
+        "relative_pct": 43.43382468903954,
+        "ci95_saving": [
+          190.66637413374812,
+          423.3855659517985
+        ],
+        "win_tie_loss": [
+          689,
+          0,
+          31
+        ]
+      },
+      {
+        "saving": 200.21591626459247,
+        "relative_pct": 34.13945745438792,
+        "ci95_saving": [
+          137.5980853893828,
+          268.93457289786375
+        ],
+        "win_tie_loss": [
+          677,
+          0,
+          43
+        ]
+      },
+      {
+        "saving": 213.35413779446952,
+        "relative_pct": 35.58256281234024,
+        "ci95_saving": [
+          144.44809247310903,
+          291.1024018921921
+        ],
+        "win_tie_loss": [
+          679,
+          0,
+          41
+        ]
+      },
+      {
+        "saving": 50.713353234791484,
+        "relative_pct": 11.60588804119104,
+        "ci95_saving": [
+          24.21480840530728,
+          81.66148801796464
+        ],
+        "win_tie_loss": [
+          404,
+          236,
+          80
+        ]
+      }
+    ]
+  }
+}

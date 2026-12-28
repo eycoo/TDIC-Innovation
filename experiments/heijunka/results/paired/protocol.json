@@ -1,0 +1,416 @@
+{
+  "source": "7dfc850df1c01689a1018c63667b5c73711100abfc19a3f5f789ec8e3afe267f",
+  "files": {
+    "paired_eval.py": "7c30431fc38c08a1268f198c5a537547c464e3bdd5a0d82a840373d0929946e1",
+    "paired_search.py": "a5b5b17eeb30941d805e2688d832e326a0f788fb0a682f6a61093bb7812e24f3",
+    "paired_study.py": "0d2439b53d0b300925f7b4937f5874845de6d4e020290cfb884afbf8cbbdf539",
+    "benchmark.py": "a7cc9214474b2fcd4a524ac684f25e0bbc516a621817aa9e0d885b89c530b9c4",
+    "search.py": "aa98d80a3311c75e810a92e535aec96236f932111213ec57e9bf4892bc6df0b5",
+    "hybrid.py": "14bbd7ad49c5f15136b96f7dc5117ea404d97c3cbde5d68fdf0109c24bdb0313"
+  },
+  "draws": 100,
+  "sigma": 10,
+  "cutoff_s": 300,
+  "split": {
+    "fit": [
+      181,
+      131,
+      496,
+      126,
+      366,
+      186,
+      311,
+      251,
+      426,
+      361,
+      421,
+      66,
+      121,
+      316,
+      11,
+      371,
+      136,
+      436,
+      441,
+      446,
+      91,
+      201,
+      456,
+      331,
+      26,
+      506,
+      321,
+      516,
+      151,
+      216,
+      36,
+      381,
+      141,
+      86,
+      96,
+      266,
+      521,
+      476,
+      351,
+      406,
+      236,
+      176,
+      56,
+      471,
+      401,
+      101,
+      416,
+      281,
+      531,
+      341,
+      231,
+      296,
+      526,
+      291,
+      976,
+      916,
+      906,
+      846,
+      901,
+      1021,
+      616,
+      601,
+      911,
+      731,
+      666,
+      736,
+      791,
+      851,
+      856,
+      786,
+      541,
+      546,
+      566,
+      921,
+      861,
+      981,
+      691,
+      561,
+      1046,
+      626,
+      696,
+      806,
+      681,
+      1051,
+      876,
+      866,
+      871,
+      1056,
+      621,
+      986,
+      946,
+      1076,
+      656,
+      761,
+      881,
+      701,
+      1066,
+      826,
+      1016,
+      646,
+      641,
+      716,
+      766,
+      891,
+      941,
+      1001,
+      591,
+      1071
+    ],
+    "dev": [
+      246,
+      486,
+      481,
+      256,
+      491,
+      241,
+      31,
+      276,
+      21,
+      271,
+      451,
+      501,
+      166,
+      116,
+      171,
+      346,
+      466,
+      111,
+      961,
+      606,
+      1036,
+      556,
+      676,
+      726,
+      741,
+      751,
+      571,
+      576,
+      636,
+      936,
+      586,
+      951,
+      836,
+      651,
+      771,
+      821
+    ],
+    "test": [
+      306,
+      191,
+      16,
+      301,
+      76,
+      376,
+      196,
+      6,
+      71,
+      431,
+      61,
+      1,
+      206,
+      326,
+      396,
+      336,
+      386,
+      261,
+      156,
+      146,
+      211,
+      511,
+      81,
+      391,
+      46,
+      106,
+      461,
+      161,
+      51,
+      536,
+      221,
+      41,
+      411,
+      286,
+      356,
+      226,
+      611,
+      781,
+      1031,
+      966,
+      1026,
+      671,
+      971,
+      841,
+      721,
+      796,
+      551,
+      661,
+      746,
+      811,
+      991,
+      816,
+      756,
+      631,
+      801,
+      931,
+      996,
+      686,
+      1041,
+      926,
+      596,
+      1011,
+      776,
+      956,
+      831,
+      896,
+      581,
+      1061,
+      1006,
+      886,
+      711,
+      706
+    ]
+  },
+  "seeds": [
+    891712,
+    1370051,
+    2569713
+  ],
+  "scenarios": {
+    "dev": 3811418,
+    "public": 4128018,
+    "fresh": 7338055
+  },
+  "new_demand": 20261229,
+  "bins": 9,
+  "sweep": {
+    "0/0": {
+      "alpha": 0.0,
+      "beta": 0.0
+    },
+    "0/0.25": {
+      "alpha": 0.0,
+      "beta": 0.25
+    },
+    "0/0.5": {
+      "alpha": 0.0,
+      "beta": 0.5
+    },
+    "0/0.75": {
+      "alpha": 0.0,
+      "beta": 0.75
+    },
+    "0/1": {
+      "alpha": 0.0,
+      "beta": 1.0
+    },
+    "0.25/0": {
+      "alpha": 0.25,
+      "beta": 0.0
+    },
+    "0.25/0.25": {
+      "alpha": 0.25,
+      "beta": 0.25
+    },
+    "0.25/0.5": {
+      "alpha": 0.25,
+      "beta": 0.5
+    },
+    "0.25/0.75": {
+      "alpha": 0.25,
+      "beta": 0.75
+    },
+    "0.25/1": {
+      "alpha": 0.25,
+      "beta": 1.0
+    },
+    "0.5/0": {
+      "alpha": 0.5,
+      "beta": 0.0
+    },
+    "0.5/0.25": {
+      "alpha": 0.5,
+      "beta": 0.25
+    },
+    "0.5/0.5": {
+      "alpha": 0.5,
+      "beta": 0.5
+    },
+    "0.5/0.75": {
+      "alpha": 0.5,
+      "beta": 0.75
+    },
+    "0.5/1": {
+      "alpha": 0.5,
+      "beta": 1.0
+    },
+    "0.75/0": {
+      "alpha": 0.75,
+      "beta": 0.0
+    },
+    "0.75/0.25": {
+      "alpha": 0.75,
+      "beta": 0.25
+    },
+    "0.75/0.5": {
+      "alpha": 0.75,
+      "beta": 0.5
+    },
+    "0.75/0.75": {
+      "alpha": 0.75,
+      "beta": 0.75
+    },
+    "0.75/1": {
+      "alpha": 0.75,
+      "beta": 1.0
+    },
+    "1/0": {
+      "alpha": 1.0,
+      "beta": 0.0
+    },
+    "1/0.25": {
+      "alpha": 1.0,
+      "beta": 0.25
+    },
+    "1/0.5": {
+      "alpha": 1.0,
+      "beta": 0.5
+    },
+    "1/0.75": {
+      "alpha": 1.0,
+      "beta": 0.75
+    },
+    "1/1": {
+      "alpha": 1.0,
+      "beta": 1.0
+    }
+  },
+  "surgery": {
+    "---": {
+      "use_sa": false,
+      "polish": false,
+      "pareto": false
+    },
+    "--C": {
+      "use_sa": false,
+      "polish": false,
+      "pareto": true
+    },
+    "-B-": {
+      "use_sa": false,
+      "polish": true,
+      "pareto": false
+    },
+    "-BC": {
+      "use_sa": false,
+      "polish": true,
+      "pareto": true
+    },
+    "A--": {
+      "use_sa": true,
+      "polish": false,
+      "pareto": false
+    },
+    "A-C": {
+      "use_sa": true,
+      "polish": false,
+      "pareto": true
+    },
+    "AB-": {
+      "use_sa": true,
+      "polish": true,
+      "pareto": false
+    },
+    "ABC": {
+      "use_sa": true,
+      "polish": true,
+      "pareto": true
+    },
+    "short": {
+      "long": false,
+      "pareto": true
+    },
+    "restart": {
+      "runs": 3,
+      "pareto": true
+    },
+    "open": {
+      "closed": false
+    },
+    "stochastic": {
+      "alpha": 0.0,
+      "beta": 1.0,
+      "pareto": true
+    }
+  },
+  "primary": "Mean events with mathematical end constraint (8,13), clipping per Algorithm 2. Report open boundary in parallel.",
+  "gate": "Require mean nominal <= Greedy on dev at both boundaries. Minimize closed events, then nominal, then name. Apply to grid first, then component combinations. No reselection.",
+  "fresh": "10 new demand vectors per test layout excluding published vectors. Same physical layouts, not a blind factory or unseen policy test.",
+  "controls": "Archived wave one schedules rescored, Greedy and hybrid_long timed again. New PPO policies trained per layout, only orders excluded from tuning. All methods see common noise.",
+  "time": "CPU wall per case, including recomputed line setup for search; warm Numba, parallel single-thread jobs. Archive times only for archived controls. Training excluded.",
+  "statistics": "Whole-layout paired bootstrap stratified by T, 10000 draws. Sign flip p for primary on each layout mean. No seed selection."
+}

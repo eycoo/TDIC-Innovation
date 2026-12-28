@@ -1,0 +1,8 @@
+# CPython 3.10. Install the CUDA build in README.md only for policy training.
+numpy==1.26.4
+scipy==1.13.1
+numba==0.61.2
+llvmlite==0.44.0
+scikit-learn==1.7.1
+pytest==8.4.2
+matplotlib==3.10.6

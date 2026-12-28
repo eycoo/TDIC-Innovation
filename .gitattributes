@@ -1,5 +1,8 @@
 * text=auto eol=lf
 *.png binary
+*.npz binary
+# The frozen study hashes the original JSON bytes, including line endings.
+experiments/heijunka/results/**/*.json -text
 *.pdf binary
 *.xlsx binary
 *.pptx binary

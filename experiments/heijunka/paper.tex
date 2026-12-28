@@ -1,0 +1,496 @@
+\documentclass[10pt,letterpaper,twocolumn]{article}
+\usepackage[letterpaper,left=.875in,right=.875in,top=1in,bottom=.75in,headheight=14pt,headsep=15bp]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={HEIJUNKA+ for Stochastic Mixed-Model Sequencing},pdfsubject={A paired benchmark of fifteen scheduling methods on the Freiburg data}}
+\input{numbers}
+\newcommand{\val}[1]{\ifcsname result:#1\endcsname\csname result:#1\endcsname\else\errmessage{Unknown result #1}\fi}
+\newcommand{\method}{HEIJUNKA+}
+\newcommand{\dn}{\,$\downarrow$}
+\newcommand{\up}{\,$\uparrow$}
+\newcommand{\pos}[1]{[#1]_{+}}
+\newcommand{\brammer}{\hyperlink{ref-brammer}{Brammer et al.\ (2022)}}
+\newcommand{\paperhead}{HEIJUNKA+ for Stochastic Mixed-Model Sequencing}
+\newcommand{\titleblock}[1]{%
+  \hrule height4pt\vskip17.9pt
+  {\Large\bfseries\baselineskip=16pt\centering HEIJUNKA+ for Stochastic Mixed-Model Sequencing\\
+  A Paired Comparison of Fifteen Scheduling Methods#1\par}
+  \vskip15.5pt\hrule height1pt}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\source}[2]{\par\noindent\hypertarget{ref-#1}{}#2\par}
+\newcommand{\plot}[2]{\begingroup\pdfliteral direct {/Figure << /Alt (#2) >> BDC}%
+  \includegraphics[width=\linewidth]{#1.pdf}\pdfliteral direct {EMC}\endgroup}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}\noindent\textbf{#1}\par\nobreak}
+\setlength{\columnsep}{.25in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{16pt plus 3pt minus 3pt}
+\setlength{\dbltextfloatsep}{18pt plus 3pt minus 3pt}
+\setlength{\floatsep}{12pt plus 3pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\belowcaptionskip}{2pt}
+\setlength{\tabcolsep}{3.2pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\dbltopfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\clubpenalty=5000\widowpenalty=5000
+\makeatletter
+\def\ps@report{\def\@oddhead{\vbox{\hbox to \textwidth{\hfil\small\bfseries\paperhead\hfil}\vskip2.8pt\hrule height.5pt}}\let\@evenhead\@oddhead\def\@oddfoot{}\let\@evenfoot\@oddfoot}
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-12pt plus -3pt minus -2pt}{8pt plus 1pt minus 1pt}{\normalfont\large\bfseries\raggedright}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-9pt plus -2pt minus -2pt}{5pt plus 1pt minus 1pt}{\normalfont\normalsize\bfseries\raggedright}}
+\makeatother
+\pagestyle{report}
+\begin{document}
+\twocolumn[{\titleblock{}\vskip37.5pt
+  {\centering\textbf{Technical Report}\\
+   Vehicle sequencing on 216 Freiburg assembly line layouts\par}\vskip23.4pt}]
+\thispagestyle{empty}
+{\centering\large\bfseries Abstract\par}
+\vspace{13pt}
+\begingroup\leftskip=20pt\rightskip=20pt
+A vehicle sequence determines how often an assembly worker needs help when processing times vary. We compare fifteen schedulers on 2,160 public demand plans using the same simulated disturbances. \method{} estimates the distribution of worker positions, proposes changes using short job histories and checks their consequences through the last vehicle. When operators must return to the station entrance, it has the lowest mean handoff count, \val{closedPublic} per schedule versus \val{publicOld} for the closest local alternative. On 720 new plans for 72 of the same layouts, the reduction is \val{reduction}\%. Without the return requirement, the earlier hybrid performs better. We trace this reversal to jobs that fit inside the station but end too late for a reset. Our implementation of a published reinforcement learning policy does not recover its reported score, so the paired results do not establish a new state of the art.\par\endgroup
+
+\section{INTRODUCTION}
+Consider a station that admits 110 time units of work. Vehicles arrive every 90 units. An operator who starts at the entrance and spends 105 units on the last vehicle finishes within the station. At the next arrival the operator would still be 15 units from the entrance. Does this job require help?
+
+The answer depends on what follows the schedule. A break might allow the operator to walk back. An immediate restart might require the operator to be at the entrance. The same work then counts differently even if we know its duration exactly.
+
+One vehicle also changes the room available for the next. Toyota describes how planners at Motomachi level work across powertrains (\hyperlink{ref-toyota}{Toyota Times, 2023}). \hyperlink{ref-yilmazlar}{Yilmazlar et al.\ (2024)} study vehicle sequencing under production failures. We consider only variation in processing time. We also assume that planners can reorder vehicles while preserving model counts. A fixed customer sequence would limit that freedom.
+
+\hyperlink{ref-boysen}{Boysen et al.\ (2011)} count occasions when an auxiliary worker takes over a job. \brammer{} extend this problem to uncertain processing times. Their formulation constrains the final worker position. The simulation procedure leaves the treatment of that position inside the overload calculation implicit. We implement both interpretations.
+
+We first ask which scheduler needs the fewest handoffs on a common benchmark. We then change the last-cycle rule without changing the schedules. Finally, we vary the starting sequence and search operations to separate their contributions.
+
+\section{EXPERIMENTAL DESIGN}
+\subsection{Orders and line layouts}
+A layout specifies the station lengths, cycle time and processing time of each vehicle model at each station. A demand plan gives the required number $d_m$ of units of each model $m$. For $T=\sum_m d_m$, a feasible sequence $s$ satisfies
+\[
+  \sum_{t=1}^{T}\mathbf{1}\{s_t=m\}=d_m \quad\text{for every }m.
+\]
+We check this equality before scoring a sequence. Fulfilling a demand plan says nothing about delivery dates.
+
+\begin{figure*}[t]
+\centering
+\plot{pipeline}{Two schedules for the same order. The search uses worker position probabilities and nominal counts. Only the fixed sequences enter the common simulation.}
+\caption{From a demand plan to a paired comparison. The two grids show the Greedy and \method{} sequences for new plan 3060. Read model indices from left to right, one row at a time. The colors help locate repeated indices. Three searches start from the same Greedy sequence. Only the lowest scoring candidate enters C. Neither scheduler observes the evaluation draws.}
+\label{fig:pipe}
+\end{figure*}
+
+The Freiburg data contain ten plans for each of 216 layouts. There are 36 layouts at each length $T\in\{15,20,25,100,200,300\}$. Within each length, we assign 18 layouts to earlier model fitting, six to development and twelve to testing. Earlier experiments had already used the public test plans.
+
+We draw ten additional plans on each test layout. Each draw allocates $T$ vehicles among the models with equal probabilities. We reject a vector if it repeats a public plan or an earlier new vector on that layout. This gives 720 new plans. The public test panel also has 720 plans, but different demands. We use it for component experiments and timing. The full set of 2,160 public files includes the development data.
+
+\subsection{What counts as a handoff?}
+Station $k$ has length $L_k$ in benchmark time units (TU). The cycle time is $c=90$ TU. We write $w$ for the operator's position at the start of a job, in the same units. Each station starts at $w=0$. For model $m$ with nominal time $\mu_{mk}$, we draw
+\begin{equation}
+ p=\min\{L_k,\max(0,\mu_{mk}+\sigma Z)\},\quad Z\sim N(0,1).
+ \label{eq:time}
+\end{equation}
+We use $\sigma=10$ TU and clip the draw as in Algorithm~2 of \brammer{}. Drawing again until the value lies inside the interval would remove the probability at both endpoints. Our earlier evaluator did so. We rescore the saved sequences and exclude its original scores.
+
+Let $f=w+p$ be the finishing position. A station requests a handoff if $f$ exceeds the applicable limit $b$. The auxiliary worker takes over the entire job. Otherwise the operator can recover up to one cycle of lag. With $[x]_{+}=\max(0,x)$, the indicator $y$ and next position $w'$ are
+\begin{equation}
+ y=\mathbf{1}\{f>b\},\qquad w'=(1-y)\pos{f-c}.
+ \label{eq:state}
+\end{equation}
+Equality does not trigger a handoff. Normally $b=L_k$. At the last vehicle we apply two rules. Under \emph{return}, an unassisted job must satisfy $f\leq L_k$ and $w'=0$. Equation~\eqref{eq:state} then gives $b=\min(c,L_k)$, consistent with constraints 8 and 13 of \brammer{}. Under \emph{open}, we retain $b=L_k$ and clear any lag after the schedule. This second rule does not carry work into another shift.
+
+\subsection{Paired comparisons}
+Each method submits one sequence per plan before simulation. We use the same standard normal draw for a given plan, vehicle position, station and scenario across methods. This pairs the disturbances even when the sequences put different models at the same position. We average $\sum_{k,t} y_{kt}$ over 100 scenarios for each plan, then average over plans. Each plan has equal weight. A long plan offers more chances for a handoff. The score is a count per schedule, not a rate per vehicle.
+
+We report \method{} minus the comparator. Negative differences favor \method{}. To form a 95\% interval, we resample layouts with replacement within each length 10,000 times, keeping both methods and all ten plans together. We take the 2.5th and 97.5th percentiles. Resampling whole clusters preserves shared conditions within a layout (\hyperlink{ref-deen}{Deen and de Rooij, 2020}). The intervals condition on the fitted policies and on the orders and scenarios available for each layout.
+
+\section{HOW DO WE CHOOSE A SEQUENCE?}
+\subsection{Risk at one station}
+The remaining room for a job is $b-w$. If $F$ denotes the distribution function of $p$, the probability of a handoff at position $w$ is $R_b(w)=1-F(b-w)$. For the clipped draw in Equation~\eqref{eq:time},
+\begin{equation}
+ F(x)=\begin{cases}
+ 0 & x<0,\\
+ \Phi((x-\mu_{mk})/\sigma) & 0\leq x<L_k,\\
+ 1 & x\geq L_k,
+ \end{cases}
+ \label{eq:cdf}
+\end{equation}
+where $\Phi$ is the standard normal distribution function. At the entrance, even a job clipped to the station length fits exactly. Its ordinary handoff probability is zero. When $c<L_k$, the same job can require help under the return rule.
+
+Following \hyperlink{ref-zhao}{Zhao et al.\ (2007)}, we model the position as a Markov chain. Our discretization separates the endpoints zero and $[L_k-c]_{+}$ from seven equally spaced interior cell centers. For $L_k\leq c$, only zero is reachable. Otherwise, a worker at $w$ returns to zero either by finishing within one cycle or by handing off the job. The events are disjoint, so
+\[
+ P_{km}(w,0)=F(c-w)+1-F(L_k-w).
+\]
+For an interior cell $(a,b]$ strictly below $L_k-c$, subtract $F(c+a-w)$ from $F(c+b-w)$. At $w=0$, clipping puts probability $1-\Phi((L_k-\mu_{mk})/\sigma)$ exactly at the far endpoint. We assign it to that endpoint, not to the adjacent cell.
+
+For position distribution $v_{kt}$ before job $t$ and transition matrix $P_{km}$, we compute
+\begin{align}
+ v_{k,t+1}&=v_{kt}P_{k,s_t},\nonumber\\
+ \widehat S(s)&=\sum_{k,t}v_{kt}R_{k,s_t,b_{kt}}.\label{eq:score}
+\end{align}
+The initial distribution puts all mass at zero. Each product in the sum is the chance of one handoff. Summing these probabilities gives an expected count without assuming that successive jobs are independent. We use this approximation only for search. The evaluation keeps continuous positions.
+
+\subsection{From short histories to complete sequences}
+The earlier long hybrid approximates risk using two preceding vehicles. It models durations by conditioning the normal draw on falling inside the station and applies the ordinary boundary throughout. It then checks changes over the rest of the schedule. \method{} keeps this distinction between proposing and checking moves. It changes the duration model, prices the last job separately and also counts handoffs at nominal processing times.
+
+Let $D(s)$ be the count with $p=\mu_{mk}$. Both $D$ and $\widehat S$ count handoffs. We can therefore combine them without a time conversion,
+\begin{equation}
+ J_\alpha(s)=(1-\alpha)\widehat S(s)+\alpha D(s).
+ \label{eq:objective}
+\end{equation}
+This weighted sum makes the trade-off explicit (\hyperlink{ref-marler}{Marler and Arora, 2004}, Section 3.2). At $\alpha=0.25$, an increase of one nominal handoff must save more than $0.25/0.75=1/3$ of an expected handoff to reduce $J_\alpha$. The weight is not the chance of an undisturbed shift. For proposals, $J^{(r)}_\alpha$ uses at most $r$ preceding jobs, starting at zero before each short history. We use
+\[
+ C_{\alpha,\beta}=(1-\beta)J^{(1)}_\alpha+\beta J^{(2)}_\alpha.
+\]
+At $\beta=0$ only the last predecessor matters. At $\beta=1$ we use both when available. The full check always uses Equation~\eqref{eq:objective} with the complete history. Neither weight enters the evaluation simulator.
+
+\begin{table*}[t]
+\caption{Main benchmark. Each row gives a locally evaluated scheduler on the same 2,160 public plans, with 100 shared scenarios per plan. Small and Large give mean handoffs under return for 1,080 plans each ($T\leq25$ and $T\geq100$). Return and Open cover all plans. Nominal uses fixed times, Excess counts calls beyond one helper and Residual gives unfinished work in TU, all under return. Bold marks the column minimum, not a significance test.}
+\label{tab:all}
+\centering\small\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}\toprule
+Method & Distinguishing choice & Small\dn & Large\dn & Return\dn & Open\dn & Nominal\dn & Excess\dn & Residual\dn\\\midrule
+\val{allRows}
+\bottomrule\end{tabular*}
+\end{table*}
+
+\subsection{Three search operations}
+Greedy appends a vehicle that minimizes the next nominal count. It breaks ties by larger total processing time and then larger peak time. Figure~\ref{fig:pipe} shows how the three operations modify this initial order.
+
+\textbf{A. Annealing.} We swap two vehicles, reverse a segment or insert a vehicle earlier. A decrease in $C$ is accepted. For an increase $\delta>0$, the acceptance probability is $\exp(-\delta/\tau)$ at temperature $\tau$ (\hyperlink{ref-kirk}{Kirkpatrick et al., 1983}). This allows a sequence to pass through a more expensive intermediate order.
+
+\textbf{B. Refinement.} Forward position distributions and backward costs estimate how replacing a vehicle changes later work. We use these estimates to propose disjoint swaps. The swaps can interact, so we recompute $J_\alpha$ for the whole candidate. If it does not improve, we halve the batch until it improves or no swap remains.
+
+\textbf{C. Final swaps.} We keep a swap only when it reduces estimated risk without raising the nominal count. In the selected method, A and B run three times with different random seeds. C starts from the candidate with the smallest $J_\alpha$. The three runs share the Greedy order. They are not independent test samples.
+
+\subsection{Choosing the weights}
+We vary $\alpha$ and $\beta$ independently from 0 to 1 in steps of 0.25. The 25 pairs each use one run of AB on the same 360 development plans. We require mean nominal handoffs no greater than Greedy under either rule. Among eligible choices we minimize simulated handoffs under return, breaking ties by nominal count and then by name. We repeat the rule for search variants after fixing the weights.
+
+Of the 25 pairs, \val{gridWins} satisfy both constraints. We select $(0.25,0.75)$ and then three starts followed by C. Appendix~\ref{app:weights} shows the full grid. These are empirical choices, not theoretical optima. We keep the selected method fixed under both evaluation rules.
+
+\section{BENCHMARK RESULTS}\label{sec:benchmark}
+\subsection{Which scheduler needs the fewest handoffs?}
+Table~\ref{tab:all} compares all fifteen methods. With an immediate return, \method{} ranks first on both short and long schedules. The closest overall alternative is the long hybrid. The mean falls from \val{publicOld} to \val{closedPublic} handoffs, a reduction of \val{publicGain}\%. The paired difference is $\val{publicDiff}$ with a 95\% interval of $\val{publicCI}$. The same method also gives the lowest nominal count, excess calls and residual work.
+
+The long hybrid instead leads under the open rule, with \val{publicOldOpen} handoffs against \val{publicOpen} for \method{}. The comparison changes several design choices together. In particular, the long hybrid runs one long search, whereas \method{} runs three. Section~\ref{sec:ablation} separates extra search from the final swaps. The full benchmark includes development plans. We test the selected method on new demand below.
+
+\subsection{What is the public reference?}
+\brammer{} report the best mean in their comparison for RLsto, a policy trained by proximal policy optimization (PPO). At $\sigma=10$ TU they obtain \val{published} handoffs against 62.44 for simulated annealing (Section~7.1). At $\sigma=5$ TU their annealing method wins instead. These published means do not share our random draws and do not enter Table~\ref{tab:all}.
+
+RLsto learns which model to append from demand and three quantile flags per model. \method{} instead revises an entire feasible order. It tracks each worker's position distribution and checks the consequences of a swap through the last job. This avoids policy training but takes more planning time.
+
+The paired difference against local RLsto is $\val{rlDelta}$ handoffs (95\% interval $\val{rlCI}$). Our policy averages \val{rlPublic}, not the published \val{published}. The interval describes variation across layouts for our implementation. It does not measure a gain over the authors' policy. Section~\ref{sec:policy} examines the discrepancy.
+
+We found no later result that we could verify on the same Freiburg files, processing-time model and handoff count. Recent work addresses different decisions. \hyperlink{ref-zhang}{Zhang et al.\ (2024)} specify intervals for task times. \hyperlink{ref-yilmazlar}{Yilmazlar et al.\ (2024)} allow vehicles to fail before assembly. \hyperlink{ref-fani}{Fani et al.\ (2026)} study disruption recovery in a fashion production line. These studies do not supply matched scores for this comparison. We treat RLsto as a published reference, not a certified current record.
+\begin{table}[t]
+\caption{Means on 720 new plans for the long hybrid and \method{}. Return and Open count simulated handoffs. Nominal uses mean times. Excess counts simultaneous calls beyond one helper. Residual gives unfinished work in TU under partial assistance. The last three rows use return.}
+\label{tab:new}
+\centering\small\setlength{\tabcolsep}{2.1pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Measure\dn & Earlier & New & $\Delta$ & 95\% interval\\\midrule
+\val{freshRows}
+\bottomrule\end{tabular}
+\end{table}
+\subsection{Does the ranking persist on new orders?}
+On new plans, the mean falls from \val{oldclosed} to \val{closed} under return (Table~\ref{tab:new}). This saves \val{reduction}\% relative to the long hybrid. The paired difference is $\val{difference}$ handoffs per schedule. \method{} wins on \val{wins} plans and loses on \val{losses}. On its worst plan, number \val{worst}, it requires \val{loss} more handoffs on average.
+
+\begin{figure}[t]
+\centering
+\plot{boundary}{Seventy-two layout pairs. Return usually favors HEIJUNKA+ and open usually favors the earlier hybrid. The aggregate intervals lie on opposite sides of zero.}
+\caption{Each segment joins the return and open differences for one layout, averaged over its ten new plans. Within each length we order layouts by the return difference. Points left of zero favor \method{}. The bottom row gives the overall means and 95\% layout bootstrap intervals.}
+\label{fig:layout}
+\end{figure}
+
+Under the open rule, the sign changes. The new method now requires \val{openDiff} more handoffs per schedule. The layout means in Figure~\ref{fig:layout} show variation even among schedules of equal length. Counting the individual plans, \val{both} favor \method{} under both rules, \val{reverse} switch from a win to a loss, and \val{ties} switch from a win to a tie. All \val{losses} losses under return remain losses under open. This breakdown is descriptive.
+
+We can locate the difference without fitting another model. The two evaluations have identical worker histories up to the last job. For a fixed sequence and scenario, the additional count under return is exactly
+\begin{equation}
+ Q(s)=\sum_k\mathbf{1}\{c<w_{kT}+p_{kT}\leq L_k\}.
+ \label{eq:end}
+\end{equation}
+These are jobs that fit inside a station but leave the operator downstream. Several stations can meet this condition on the same last vehicle. The mean added count is \val{oldlast} for the earlier hybrid and \val{last} for \method{}. Subtracting before rounding gives $\Delta Q=\val{lastDiff}$. This reduction more than offsets the open deficit. The result does not imply that the new sequence improves the preceding cycles in isolation.
+
+\begin{table}[t]
+\caption{Changing the objective on 720 public test plans. Each row uses three runs of A and B without C. The columns score the resulting schedules under each rule. Nominal uses return.}
+\label{tab:cross}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Search rule & Return\dn & Open\dn & Nominal\dn\\\midrule
+\val{boundaryRows}
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Changing the search objective}
+The earlier hybrid differs in several ways from \method{}. Its comparison cannot tell us whether accounting for the last job during search matters on its own. We therefore rerun A and B twice, changing only the rule in the objective. We omit C because it explicitly requires return. We then evaluate both sets of sequences under both rules.
+
+Table~\ref{tab:cross} shows that each search performs better under its own rule. The open search reduces open handoffs even though it increases the nominal return count. This comparison isolates the search objective within A and B. It does not show which boundary a particular factory requires.
+
+\section{WHICH OPERATIONS HELP?}\label{sec:ablation}
+\subsection{Removing more than one operation}
+We run the full $2^3$ factorial design (\hyperlink{ref-nist}{NIST/SEMATECH}, Section 5.3.3.3.1). Each of the eight subsets of A, B and C starts once from Greedy on the 720 public test plans. We exclude the three-start result from the factorial effects. Otherwise additional search would change the estimated contribution of a component.
+
+\begin{table}[t]
+\caption{Single-start ablations on 720 public test plans. The last row adds two starts before C. All columns use return. Calls denotes excess requests. TU gives residual work under partial assistance.}
+\label{tab:abl}
+\centering\small\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Search & Events\dn & Nominal\dn & Calls\dn & TU\dn\\\midrule
+\val{ablationRows}
+\bottomrule\end{tabular}
+\end{table}
+
+C reduces the mean by \val{cAlone} handoffs when it starts from Greedy. After A and B it saves only \val{cAfter} (Table~\ref{tab:abl}). B also behaves differently after A. At that point its clearest contribution is a reduction of \val{bAfter} nominal handoffs. Inspecting only the last step would understate what either operation can do on a weaker initial sequence.
+
+We estimate each main effect by averaging the difference between including and omitting an operation across the four settings of its partners. The A by B interaction is positive at \val{intAB} handoffs. Part of the improvement available to A is already present after B. Appendix~\ref{app:weights} gives the contrasts and uncertainty for both outcomes.
+
+\subsection{Does the initial order still matter?}
+We also compare two ways to start the same search. We take a Greedy or local RLsto sequence and either keep it, refine it with B, or run ABC once. For a given plan, both ABC runs use the same proposal seed. Table~\ref{tab:starts} uses the same 720 plans throughout. These paired contrasts and the restart analysis below are exploratory analyses of saved runs. Neither was used to select the method.
+
+\begin{table}[t]
+\caption{Return handoffs per schedule by initial sequence and subsequent operation. Here $\Delta$ is local RLsto minus Greedy after the same operation. Intervals resample the 72 test layouts.}
+\label{tab:starts}
+\centering\small\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Step & Greedy\dn & RLsto\dn & $\Delta$ & 95\% interval\\\midrule
+\val{startRows}
+\bottomrule\end{tabular}
+\end{table}
+
+The policy supplies a better starting order for B alone on average. Once annealing and final swaps are also available, the estimated difference falls close to zero and its interval spans both signs. This does not establish equivalence. It does show why comparing the two initial orders alone gives little guidance about which to use before refinement.
+
+\subsection{Are extra starts doing the work of C?}
+We cross one versus three starts with C off versus on, keeping A and B active. We use the return objective and nine position states in all four cells. C runs once, after candidate selection. Table~\ref{tab:restart} compares each operation at both settings of the other.
+
+\begin{table}[t]
+\caption{Paired changes in return handoffs on the public test plans. Negative values favor the added operation. Interaction is the effect of C at three starts minus its effect at one. Intervals are exploratory and unadjusted.}
+\label{tab:restart}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}\toprule
+Change & $\Delta$ & 95\% interval\\\midrule
+\val{restartRows}
+\bottomrule\end{tabular}
+\end{table}
+
+Two extra starts reduce the count more than adding C at either start count. C still saves handoffs after three starts, but fewer than after one. The extra starts also triple the proposal allowance. The result cannot separate the value of restarting from the value of doing more work.
+
+\subsection{What does the extra search cost?}
+On one CPU thread the median planning times are \val{priorDuration} ms for the long hybrid and \val{duration} ms for \method{}. A trained local policy takes \val{rlDuration} ms. These times exclude training and simulation. Giving the policy more time to propose schedules does not close the difference in handoffs. Starting A, B and C from its output comes much closer (Appendix~\ref{app:time}). The timing comparison concerns fixed offline schedules, not responses to an interruption on a moving line.
+
+\section{WHY DOES LOCAL RLsto DIFFER?}\label{sec:policy}
+\subsection{Matching the training budget}
+Following \brammer{}, we train one policy per layout for 50 million actions. At evaluation we select the highest scoring available model and update worker positions with nominal times. A second variant uses one independent stochastic trajectory to build the sequence. Neither sees evaluation draws.
+
+Removing the final return requirement gives \val{rlOpen} handoffs for local RLsto. Changing this convention alone therefore does not recover the published score. We could access the data but not the authors' weights, training code or full supplementary settings. Matching the action budget does not make the implementations identical.
+
+\begin{figure}[t]
+\centering
+\plot{training}{Training actions selecting models with no remaining demand. The largest percentages occur on longer schedules. Diamonds mark means across 36 policies per length.}
+\caption{One dot per trained policy, ordered within length by its share of invalid training actions. Diamonds mark the mean of 36 policies. The dashed line marks 50\%. All 216 policies remain in the main comparison.}
+\label{fig:invalid}
+\end{figure}
+
+\subsection{What happened during training?}
+An exhausted model remains selectable in training. Choosing it incurs a penalty and leaves demand unchanged. Across 10.8 billion actions, \val{invalid}\% of choices are invalid. In \val{bad} policies they account for more than half of the training budget (Figure~\ref{fig:invalid}). At evaluation we prohibit these choices. Consequently, invalid training actions reduce the number of completed schedules seen during training without making the evaluated sequences infeasible.
+
+Restricting the comparison after the fact to the other \val{remain} layouts gives \val{remainRL} handoffs for RLsto and \val{remainH} for \method{}. Removing layouts also changes the mix of problem sizes. This check cannot identify the cause of the replication gap. We have one training seed and cannot estimate variation across independent training runs.
+
+\section{WHAT WOULD A PLANNER NEED TO KNOW?}
+A handoff need not interrupt the line. Two requests can compete for one person even if both jobs are short. \hyperlink{ref-kotani}{Kotani et al.\ (2004)} describe groups of about 20 workers sharing one helper. In our scenario, one helper covers up to 20 consecutive stations. We count calls beyond the first in each group in the same physical cycle. We omit travel and calls extending into later cycles.
+
+The reduction in simultaneous excess calls is smaller than the reduction in handoffs (Table~\ref{tab:new}). For a helper who finishes only the remaining work, the operator also follows a different path. We simulate that path separately in Appendix~\ref{app:time}. Neither quantity measures lost production time.
+
+A plant study would first establish which vehicles the planner may exchange and whether every station must reset at the same deadline. For a permitted sequence change, one would need the time of each call, the helper's arrival and release, and the corresponding line status. Without those records we cannot convert the simulated counts to downtime, staffing savings or a financial return at TMMIN.
+
+\section{CONCLUSION}
+Among fifteen locally evaluated schedulers, \method{} requires the fewest handoffs when operators must return immediately. The long hybrid requires fewer when they can return after production. One last vehicle can leave several operators downstream, so avoiding these terminal handoffs can reverse the ranking. Additional search contributes more than the final swap filter once annealing and refinement are active.
+
+The new orders test variation in demand on existing layouts. They do not test transfer to an unseen factory. The policy comparison remains conditional on an implementation that did not match the published result. The next empirical question is how often an actual change of shift imposes the return requirement that drives the difference here.
+
+\subhead{References}
+\begingroup\small\setlength{\parskip}{4pt plus 1pt}
+\source{boysen}{Boysen, N., Kiel, M., and Scholl, A. (2011). \doi{10.1080/00207543.2010.507607}{Sequencing mixed-model assembly lines to minimise the number of work overload situations.} International Journal of Production Research, 49, 4735--4760.}
+\source{brammer}{Brammer, J., Lutz, B., and Neumann, D. (2022). \doi{10.1007/s00291-021-00652-x}{Stochastic mixed model sequencing with multiple stations using reinforcement learning and probability quantiles.} OR Spectrum, 44, 29--56.}
+\source{deen}{Deen, M. and de Rooij, M. (2020). \doi{10.3758/s13428-019-01252-y}{ClusterBootstrap: An R package for the analysis of hierarchical data using generalized linear models with the cluster bootstrap.} Behavior Research Methods, 52, 572--590.}
+\source{fani}{Fani, V., Bucci, I., Rossi, M., and Bandinelli, R. (2026). \doi{10.1016/j.jii.2026.101122}{Building operational resilience: A digital twin approach in mixed-model assembly line.} Journal of Industrial Information Integration, 52, 101122.}
+\source{kassis}{Kassis, T., Agarwal, V., He, Y., Patel, D., and Brueckner, A. M. (2026). \doi{10.48550/arXiv.2609.00065}{Scientific Agent Skills: A library of procedural knowledge for research agents.} arXiv:2609.00065.}
+\source{kirk}{Kirkpatrick, S., Gelatt, C. D., and Vecchi, M. P. (1983). \doi{10.1126/science.220.4598.671}{Optimization by simulated annealing.} Science, 220, 671--680.}
+\source{kotani}{Kotani, S., Ito, T., and Ohno, K. (2004). \doi{10.11221/jima.54.399}{A sequencing problem of minimizing the total line stoppage time of a mixed-model assembly line with auxiliary workers.} Journal of Japan Industrial Management Association, 54, 399--409.}
+\source{marler}{Marler, R. T. and Arora, J. S. (2004). \doi{10.1007/s00158-003-0368-6}{Survey of multi-objective optimization methods for engineering.} Structural and Multidisciplinary Optimization, 26, 369--395.}
+\source{nist}{NIST/SEMATECH. \href{https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm}{Two-level full factorial designs.} e-Handbook of Statistical Methods, Section 5.3.3.3.1.}
+\source{phipson}{Phipson, B. and Smyth, G. K. (2010). \doi{10.2202/1544-6115.1585}{Permutation P-values should never be zero: Calculating exact P-values when permutations are randomly drawn.} Statistical Applications in Genetics and Molecular Biology, 9.}
+\source{ppo}{Schulman, J., Wolski, F., Dhariwal, P., Radford, A., and Klimov, O. (2017). \href{https://arxiv.org/abs/1707.06347}{Proximal policy optimization algorithms.} arXiv:1707.06347.}
+\source{toyota}{Toyota Times (2023). \href{https://toyotatimes.jp/en/toyota_news/1041_1.html\#index04}{Harnessing expertise and ingenuity in mixed model production lines.} Toyota Motor Corporation, October 2.}
+\source{yilmazlar}{Yilmazlar, I. O., Kurz, M. E., and Rahimian, H. (2024). \doi{10.1016/j.ejor.2024.06.019}{Mixed-model sequencing with stochastic failures: A case study for automobile industry.} European Journal of Operational Research, 319, 206--221.}
+\source{zhang}{Zhang, J., Liu, X., and Zhang, B. (2024). \doi{10.1007/s10845-023-02300-3}{Mathematical modelling and a discrete cuckoo search particle swarm optimization algorithm for mixed model sequencing problem with interval task times.} Journal of Intelligent Manufacturing, 35, 3837--3856.}
+\source{zhao}{Zhao, X., Liu, J., Ohno, K., and Kotani, S. (2007). \doi{10.1002/nav.20241}{Modeling and analysis of a mixed-model assembly line with stochastic operation times.} Naval Research Logistics, 54, 681--691.}
+\endgroup
+
+\subhead{Availability}
+The accompanying archive contains the evaluation code, fixed sequences, policy weights, per-scenario counts and figure sources. The original demand files come from the \href{https://github.com/InformationSystemsFreiburg/stochastic_mms_dataset/tree/3561435eb646b1eaab0f6a18ba6a7c726be0b2e0}{Freiburg data repository}. The first download checks the content digest. Rebuilding this report from the saved results requires neither a GPU nor a download of the original data.
+
+\subhead{Checklist}
+\begin{enumerate}\setlength{\itemsep}{2pt}\setlength{\parsep}{1pt}
+\item Can the scoring rules and schedule constraints be recovered? \textbf{Yes.} Section 2 defines both boundaries and the common draws.
+\item Is the public test panel unseen? \textbf{No.} Earlier work used these orders. New orders reuse the physical layouts.
+\item Are the search choices and negative results available? \textbf{Yes.} Appendix~\ref{app:weights} reports the selection and component experiments.
+\item Does the policy reproduce the published result? \textbf{No.} Section~\ref{sec:policy} reports the discrepancy. Appendix~\ref{app:ppo} describes training and inference.
+\item Were production records or human participants used? \textbf{No.} The observations are simulated.
+\end{enumerate}
+
+\onecolumn\appendix\thispagestyle{empty}
+\setlength{\intextsep}{8pt plus 1pt minus 1pt}
+\titleblock{\\Supplementary Materials}
+\vspace{12pt}
+\section{PARAMETER SOURCES AND COMPARABILITY}\label{app:public}
+The decision is the permutation $s$, subject to the demand constraints. We tune only two continuous weights on a discrete grid. We then select a search variant. Line data, evaluator settings and numerical controls play different roles. The development comparison does not estimate production parameters.
+
+\begin{table}[h!]
+\caption{What varies and why. TU denotes the benchmark time unit. A documented implementation choice is not a physical constant or a proven optimum.}
+\centering\small
+\begin{tabular}{@{}p{89pt}p{145pt}p{222pt}@{}}\toprule
+Role & Quantities & Basis and interpretation\\\midrule
+Problem inputs & $d_m,\mu_{mk},L_k,c=90$ TU & Freiburg files, revision \texttt{3561435}. No fitting.\\
+Public protocol & $\sigma=10$ TU, 100 draws, 300 s & \brammer{}, Section 5.2. The time limit is a ceiling, not a common runtime.\\
+Selection & $\alpha,\beta=0,0.25,0.5,0.75,1$ & Full grid, then search variants on 360 plans. Both nominal ceilings come from Greedy.\\
+Search resources & One or three starts, six passes of B, up to $4T$ trials of C & Empirical budget. Starts are compared in Table~\ref{tab:restart}. Pass and trial limits stay fixed.\\
+Numerical precision & 9 states for risk, 32 intervals for partial work & Separate discretizations. Appendix~\ref{app:repro} varies the former. The latter bounds partial work.\\
+Staffing scenario & One helper per 20 stations or fewer & Adaptation of the worker group in \hyperlink{ref-kotani}{Kotani et al.\ (2004)}, not a measured staffing ratio here.\\
+Inference & 10,000 layout resamples & Monte Carlo budget for estimating percentiles. The independent resampling unit is the layout.\\
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Public data and earlier methods}
+Table~\ref{tab:all} retains all ten files per layout. Counting each layout and demand pair once leaves \val{nunique} cases. The return means then become \val{uniqueH} for \method{} and \val{uniqueRL} for local RLsto.
+Block and random schedules do not represent observed arrivals. Local annealing, genetic and tabu searches use $\min(L_k,\mu_{mk}+0.25\sigma)$, adapting Equation~21 of \brammer{}. The increment is 2.5 TU at the main noise level. It is unrelated to the dimensionless weight $\alpha$.
+
+The linear PPO shares an eleven-feature policy across 108 fitting layouts and masks exhausted actions in training. The adaptive selector uses randomized trees to choose a solver. Short memory omits refinement. No annealing refines Greedy directly. The original and long hybrids use different proposal budgets and seeds. Neither enforces the nominal constraint used here.
+
+\subsection{Scope of comparison}
+We screened work citing \brammer{} in \href{https://openalex.org/W3202599247}{OpenAlex} and \href{https://www.semanticscholar.org/paper/04373aae9e57e2946d889a31727437be01b118e2}{Semantic Scholar} on 28 December 2026. We required fixed schedules, the Freiburg main files, stochastic durations and counts of full handoffs. Citation indexes can omit relevant work. This is a targeted comparison, not a systematic review.
+
+\doi{10.1093/bioinformatics/btaf187}{FlowDock (Morehead and Cheng, 2025)} predicts protein--ligand poses and binding affinity. \href{https://github.com/microsoft/bioemu2/blob/main/MODEL_CARD.md}{BioEmu-2 (Microsoft Research, 2026)} samples molecular structures. Neither produces a vehicle sequence or a comparable handoff count.
+
+\clearpage
+\section{SELECTION AND COMPONENT EFFECTS}\label{app:weights}
+The nominal ceilings are \val{threshold} under return and \val{openThreshold} under open. At $(0,0.75)$ the lowest simulated count, \val{bestRisk}, comes with \val{rejectNom} nominal handoffs. Moving to $(0.25,0.75)$ removes \val{nominalTrade} nominal handoffs and gives \val{gridRisk} simulated handoffs. At fixed $\alpha=0.25$, reducing $\beta$ by one step to 0.50 adds only \val{nextGrid} simulated handoffs. The selection ranks a finite grid, not all possible weights.
+
+\begin{figure}[h!]
+\plot{weights}{Two five by five grids on the development set. The lowest stochastic count fails the nominal gate. The outlined cell passes both nominal checks.}
+\caption{Mean handoffs under return on 360 development plans. Crosses mark violations of either nominal constraint. Outlines mark the selected pair. Darker cells indicate larger counts within each panel.}
+\label{fig:weights}
+\end{figure}
+\begin{table}[h!]
+\caption{Development results. Short ABC uses one sixth of the budget. Open AB changes the endpoint. Risk only uses $(0,1)$ with C. Three starts wins among eligible searches.}
+\label{tab:dev}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrc@{}}\toprule
+Variant & Return\dn & Nominal return\dn & Nominal open\dn & Eligible\\\midrule
+\val{selectionRows}
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Interaction contrasts}
+Code operation $i$ in run $r$ as $x_{ri}=+1$ when active and $-1$ otherwise. Given count $Y_r$, the contrast for subset $U$ is $\frac14\sum_{r=1}^{8}Y_r\prod_{i\in U}x_{ri}$. The product assigns four runs to each sign. An interaction describes the combination, not the benefit of an operation alone.
+
+\begin{figure}[h!]
+\plot{contrasts}{Circles show the three main effects, diamonds show interactions. The nominal interval for A includes zero. A and B have overlapping benefits on simulated handoffs.}
+\caption{Exploratory contrasts on 720 public test plans. Circles show main effects and diamonds show interactions. Bars give unadjusted 95\% layout bootstrap intervals. The horizontal scales differ.}
+\label{fig:contrasts}
+\end{figure}
+
+\clearpage
+\section{POLICY REPRODUCTION AND PAIRED INFERENCE}\label{app:ppo}
+\subsection{State, actions and updates}
+Each policy observes remaining demand and three flags per model. For $q\in\{0.25,0.50,0.75\}$ we substitute $\Phi^{-1}(q)$ for $Z$ in Equation~\eqref{eq:time}. A flag indicates whether any station would exceed its ordinary boundary. At $\sigma=10$, the outer two quantiles shift nominal time by approximately $\pm6.7449$ TU before clipping. A valid action yields minus the number of handoffs. Choosing an exhausted model yields $-10$ without advancing the job index. Training resets after the last job without an extra return penalty.
+
+For policy ratio $r_t=\pi_\theta(a_t\mid s_t)/\pi_{\rm old}(a_t\mid s_t)$ and advantage estimate $\widehat A_t$, the clipped objective follows \hyperlink{ref-ppo}{Schulman et al.\ (2017)}. Here $s_t$ denotes a policy state, not a model index. With value loss $L^V_t$ and policy entropy $H_t$, we maximize
+\[
+ \min\{r_t\widehat A_t,\ \operatorname{clip}(r_t,0.8,1.2)\widehat A_t\}-0.5L^V_t+0.01H_t.
+\]
+The minimum limits the benefit of a large favorable probability change. $L^V_t$ is half the larger of the squared value errors before and after clipping the value change to $[-0.2,0.2]$. Thus the coefficient on the larger squared error in our code is $0.5/2=0.25$. Entropy encourages exploration. The three quantiles, invalid penalty and training budget follow Section 4 of \brammer{}.
+ 
+Separate actor and critic networks use two 64-unit tanh layers each. We follow \href{https://github.com/hill-a/stable-baselines/blob/v2.7.0/stable_baselines/ppo2/ppo2.py}{Stable Baselines PPO2 2.7.0} for discount 0.99, advantage decay 0.95, Adam step size $2.5\times10^{-4}$, numerical constant $10^{-5}$, gradient norm limit 0.5, four epochs and four minibatches. Our local settings are recorded in \texttt{training.json}.
+
+Five environments supply 128 actions each per update. The 78,125 updates per layout yield 50 million actions, including invalid choices. Each episode samples a fresh multinomial demand. If $E$ episodes finish and environment $e$ has $d_e$ vehicles left, the invalid count is $50{,}000{,}000-ET-\sum_{e=1}^5(T-d_e)$. This identity counts unfinished episodes correctly. Inferring invalid actions from reward alone would confuse an invalid choice with ten simultaneous handoffs. The 216 policies completed \val{episodes} episodes in total.
+
+\begin{table}[h!]
+\caption{Training and return scores by length. Invalid is a percentage of training actions. The four scores are handoffs per public schedule across 36 layouts and 360 plans in each row. Length varies with other layout characteristics.}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+Vehicles & Invalid (\%)\dn & Greedy\dn & Local RLsto\dn & Long hybrid\dn & \method\dn\\\midrule
+\val{invalidRows}
+\bottomrule\end{tabular}
+\end{table}
+\begin{table}[h!]
+\caption{Paired return difference from local RLsto. Win, tie and loss refer to the new method. Test is a subset of Public. New uses different orders on the same 72 test layouts. No row compares against a published aggregate.}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Panel & $\Delta$ handoffs\dn & 95\% interval & Win\up & Tie & Loss\dn\\\midrule
+\val{rlRows}
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Repeated evaluation}
+For a two-sided sign check we randomly reverse each layout's mean difference 10,000 times under a sign-symmetry assumption. If $b$ draws are at least as extreme in absolute value as the observed mean, we report $(b+1)/10{,}001$ (\hyperlink{ref-phipson}{Phipson and Smyth, 2010}). Against local RLsto on the full, partly reused public set this gives $p\simeq0.0001$. Averaging five independent batches of 100 evaluation draws on the public test panel gives a difference of $\val{repDiff}$ handoffs with interval $\val{repCI}$. More evaluation draws do not account for training uncertainty.
+
+\clearpage
+\section{PLANNING TIME AND ALTERNATIVE OUTCOMES}\label{app:time}
+\subsection{Timed comparisons}
+We time one process with one BLAS thread after compilation. Where applicable, each method pays for constructing its own lookup tables. For the portfolio, we give RLsto the measured search time of \method{} on that plan. We rank the initial policy sequence and subsequent stochastic proposals by $J_\alpha$. The median number of additional proposals completed on time is \val{extra}. The timer includes the last attempt even when it finishes too late to enter the comparison.
+
+\begin{table}[h!]
+\caption{Serial CPU planning times in milliseconds on the 720 public test plans. The risk tie-break chooses by a two-predecessor table after minimizing immediate nominal overload. The two counts use return. Valid is the share of schedules that preserve every model count.}
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Method & Handoffs\dn & Nominal\dn & Median\dn & 95th percentile\dn & Maximum\dn & Valid\up\\\midrule
+\val{latencyRows}
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Simultaneous calls and partial assistance}
+Vehicle $t$ reaches station $k$ in relative cycle $t+k$. We sum $[n-1]_+$ over groups and cycles with $n$ requests for one helper. This is a count of excess calls, not a queueing simulation. For partial assistance the helper instead completes just the work that exceeds the boundary. With operator position $z$, residual work $u$ and next position $z'$ satisfy
+\[
+ u=\pos{z+p-b},\qquad z'=\pos{\min(z+p,L_k)-c}.
+\]
+For $a=b-z\in[0,L_k]$, $E[u\mid z]=\int_a^{L_k}\Pr(p>x)\,dx=G(a)-G(L_k)$, where $G(a)=\sigma\phi(q)+(\mu-a)[1-\Phi(q)]$, $q=(a-\mu)/\sigma$ and $\phi$ is the standard normal density. The transition is monotone in $z$. Rounding the position down or up on 32 intervals bounds the expectation for this partial-assistance model. The bounds are numerical, not statistical intervals. They do not establish that our discretization matches another implementation.
+
+\begin{table}[h!]
+\caption{Residual time in TU per schedule on all 2,160 public files. MC denotes the continuous Monte Carlo estimate. Lower and Upper bound the expectation for each rule. These are unscaled totals in benchmark units, not observed seconds.}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+&\multicolumn{3}{c}{Return}&\multicolumn{3}{c}{Open}\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & MC\dn & Lower & Upper & MC\dn & Lower & Upper\\\midrule
+\val{boundsRows}
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{How should the two outcomes be used?}
+A full handoff resets the operator immediately. Partial assistance can leave the operator near the station boundary, which changes later jobs as well as the current one. The estimated time in the second table therefore cannot be obtained by multiplying the first table's handoff count by an average service time. A pilot would need to identify which assistance policy actually applies before choosing either outcome.
+
+\clearpage
+\section{SENSITIVITY AND REPRODUCIBILITY}\label{app:repro}
+\subsection{Changing processing-time variation}
+We hold each public test sequence fixed and vary the standard deviation of the underlying normal draw. The same standard normals enter all five conditions in this check. Clipping means the standard deviation after clipping may be smaller than $\sigma$. The $\sigma=10$ row uses a different evaluation seed from the main results. The advantage over the long hybrid narrows at larger variation, but the sign of the mean return difference does not change over this range.
+
+\begin{table}[h!]
+\caption{Return handoffs per public test schedule. Each row uses 100 scenarios per plan without replanning or retraining. Sampled RLsto uses an independent draw for the policy's internal transitions, not the draws used to evaluate it.}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$\sigma$ (TU) & Greedy\dn & Long hybrid\dn & Local RLsto\dn & Sampled RLsto\dn & \method\dn\\\midrule
+\val{stressRows}
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Position resolution and search randomness}
+We repeat the complete search with 5, 9 and 17 representative positions. The resulting mean handoff counts on the public test plans are \val{gridSearch}, respectively. A separate check keeps the nine-position schedules fixed. At 5, 9, 17 and 33 positions the mean absolute differences between the approximate count and the 100-scenario estimate are \val{errors} handoffs. The latter comparison includes Monte Carlo error. Finer discretization need not improve a sequence by the same amount as it improves the estimate.
+
+The three search seed sets give mean counts of \val{searchMeans}. We report the first, as specified in the protocol. Each seed set already includes three runs of A and B per plan. This check changes the search randomness, whereas the five batches in Appendix~\ref{app:ppo} change evaluation randomness only.
+
+\subsection{Search limits and numerical choices}
+The short allowance is $N=\max(2000,40T)$ proposals. The long allowance is $6N$ per start. The initial temperature $\max(0.02,0.45C_0/T)$ scales with the starting cost per vehicle and has a positive floor. Each half cools geometrically to about 0.003 of its initial temperature. The midpoint restarts from the best sequence with multiplier 0.35. These schedule constants are heuristic. We did not tune them against the test results. Each planner has a 300 second ceiling per plan.
+
+\subsection{Computing environment and evidence}
+The policy run used PyTorch 2.13.0 with CUDA 12.6, TF32 and an NVIDIA GeForce RTX 4060 Laptop GPU. Our port differs from the published Python 3.6.8 and Stable Baselines implementation. Environment parallelism, initialization, action handling and inference transitions may affect the result. No evaluation here separates those effects.
+
+The archive records input hashes and seeds in \texttt{protocol.json}, the two selection decisions in \texttt{lock.json} and the paired estimates in \texttt{summary.json}. The report generator reads those results and checks the recorded hashes. The underlying audit covers \val{records} schedule records across experiments, including repeated controls. They are not independent orders. Plan IDs are local to a panel. Divide an ID by ten and take the integer part to recover the layout number.
+
+The scripts \texttt{paper.py} and \texttt{paper\_figures.py} build the tables and plots from the saved arrays. We used the writing and visualization procedures of \hyperlink{ref-kassis}{Kassis et al.\ (2026)} to revise the text and inspect the figures. The technical report describes a simulation study. Its results have not been validated on a production line.
+\end{document}
