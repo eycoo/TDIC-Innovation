@@ -1,0 +1,786 @@
+.brief {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(24rem, 1fr);
+  grid-template-areas:
+    "tools tools"
+    "schedule totals"
+    "schedule stations"
+    "schedule line";
+  grid-template-rows: auto auto minmax(18rem, 1fr) auto;
+  gap: 14px 20px;
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.brief > * {
+  min-width: 0;
+}
+.brief > .panel {
+  padding: 16px 18px;
+}
+.brief h1,
+.brief h2 {
+  margin: 0;
+  line-height: 1.25;
+}
+.brief h1 {
+  font-size: clamp(1rem, 1.28vw, 1.25rem);
+}
+.brief h2 {
+  font-size: 1rem;
+}
+.brief .brief-narrow,
+.brief .brief-paper {
+  display: none;
+}
+.brief :is(button, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+.brief :is(button, summary) {
+  cursor: pointer;
+}
+.brief button:disabled {
+  cursor: not-allowed;
+}
+.brief
+  :where(
+    .brief-disclose,
+    .brief-station-row,
+    .brief-nav button,
+    .brief-unit-grid button
+  ) {
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  border: none;
+  padding: 0;
+  border-radius: 8px;
+}
+.brief [data-level="Rendah"] {
+  --tone: var(--green);
+  --wash: #f0fdf4;
+}
+.brief [data-level="Ringan"] {
+  --tone: var(--blue);
+  --wash: #eff6ff;
+}
+.brief [data-level="Perhatian"] {
+  --tone: var(--amber);
+  --wash: #fffbeb;
+}
+.brief [data-level="Utama"] {
+  --tone: var(--red);
+  --wash: #fef2f2;
+}
+
+.brief-tools,
+.brief-actions,
+.brief-heading,
+.brief-decision,
+.brief-mobile-head,
+.brief-pages,
+.brief-unit-name {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.brief > .brief-tools {
+  grid-area: tools;
+  padding-block: 8px;
+  gap: 14px;
+}
+.brief-actions {
+  margin-left: auto;
+}
+.brief-tools .btn {
+  padding-inline: clamp(1rem, 2vw, 2rem);
+}
+.brief-note,
+.brief-level,
+.brief-frequency {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--tone);
+  background: var(--wash);
+  border: 1px solid currentColor;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  line-height: 1.15;
+}
+.brief-note {
+  color: var(--amber);
+  background: #fffbeb;
+}
+.brief-level {
+  min-width: 5rem;
+}
+.brief-heading {
+  margin-bottom: 8px;
+  justify-content: space-between;
+}
+.brief-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.brief-frequency {
+  border-radius: 6px;
+  padding-inline: 8px;
+  white-space: nowrap;
+}
+
+.brief-schedule {
+  grid-area: schedule;
+}
+.brief-table-wrap {
+  max-height: max(32rem, calc(100dvh - 258px));
+  overflow-y: auto;
+  scroll-padding-block: 42px 6px;
+}
+.brief-schedule table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 3px;
+  text-align: left;
+  font-size: 0.8125rem;
+}
+.brief-schedule thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--soft);
+  color: var(--muted);
+  padding: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.brief-schedule tr > :first-child {
+  border-radius: 8px 0 0 8px;
+}
+.brief-schedule tr > :nth-child(5) {
+  border-radius: 0 8px 8px 0;
+}
+.brief-schedule tbody tr {
+  --edge: var(--line);
+}
+.brief-schedule tbody tr[data-level="Utama"] {
+  --edge: var(--red);
+  background: var(--wash);
+}
+.brief-schedule tbody tr[data-level="Perhatian"] {
+  background: var(--wash);
+}
+.brief-schedule tbody :is(th, td) {
+  border-block: 1px solid var(--edge);
+  padding: 0 8px;
+  white-space: nowrap;
+}
+.brief-schedule tbody th {
+  border-left: 1px solid var(--edge);
+}
+.brief-schedule tbody td:nth-child(2) {
+  font-weight: 700;
+}
+.brief-schedule tbody td:nth-child(3) {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.brief-schedule tbody td:nth-child(4) {
+  width: 100%;
+  white-space: normal;
+}
+.brief-schedule tbody td:nth-child(5) {
+  border-right: 1px solid var(--edge);
+}
+.brief-schedule tbody .brief-changed :is(td:nth-child(2), td:nth-child(3)) {
+  color: var(--blue);
+}
+.brief .brief-disclose {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 33px;
+  padding: 3px;
+  text-align: left;
+}
+.brief-disclose::after,
+.brief-station-row strong::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 4px 3px 7px;
+  flex: none;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.brief-disclose[aria-expanded="true"]::after,
+.brief-station-row[aria-expanded="true"] strong::after {
+  transform: rotate(225deg);
+  margin-bottom: 0;
+}
+.brief-disclose .brief-frequency {
+  min-width: clamp(4.4rem, 5.6vw, 5.5rem);
+}
+.brief
+  :is(
+    .brief-disclose,
+    .brief-station-list button,
+    .brief-station-detail
+  ):focus-visible {
+  outline-offset: -3px;
+}
+
+.brief-totals {
+  grid-area: totals;
+}
+.brief-metrics {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr 1.2fr;
+}
+.brief-metrics > div {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.brief-metrics > div + div {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(8px, 1vw, 18px);
+}
+.brief-metrics strong {
+  font-size: clamp(1rem, 1.5vw, 1.375rem);
+  line-height: 1.15;
+}
+.brief-metrics strong:not(.blue, .green, .red) {
+  color: var(--ink);
+}
+.brief-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(2.8rem, 1fr));
+  gap: 6px;
+  margin-block: 14px 10px;
+}
+.brief-counts span {
+  padding: 6px 2px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--soft);
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+.brief-decision {
+  gap: 4px 12px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+.brief-decision strong {
+  color: var(--ink);
+}
+.brief-decision span:last-child {
+  margin-left: auto;
+}
+
+.brief-stations {
+  grid-area: stations;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.brief-station-list {
+  height: 0;
+  min-height: 100%;
+  overflow-y: auto;
+}
+.brief .brief-station-row {
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1.6fr) minmax(2rem, 1fr) 2rem;
+  grid-template-areas: "label chips track peak";
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+  padding: 5px;
+  font-size: 0.8125rem;
+}
+.brief-station-row strong {
+  grid-area: label;
+}
+.brief-station-row > b {
+  grid-area: peak;
+  text-align: right;
+  color: var(--tone);
+}
+.brief-station-row .brief-chips {
+  grid-area: chips;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.brief-station .brief-frequency {
+  padding: 4px 6px;
+}
+.brief-track {
+  grid-area: track;
+  height: 9px;
+  border-radius: 6px;
+  background: var(--soft);
+}
+.brief-track span {
+  display: block;
+  height: 100%;
+  background: var(--tone);
+  border-radius: inherit;
+}
+.brief-station-detail {
+  padding: 10px 6px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.brief-station-detail .brief-chips {
+  margin-top: 8px;
+}
+.brief > .brief-line {
+  grid-area: line;
+  padding: 12px 14px;
+}
+.brief-line-scene {
+  height: clamp(8rem, 16dvh, 11rem);
+}
+.brief-reminders {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.brief-reminders > span {
+  padding: 7px 3px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  border-radius: 8px;
+  white-space: normal;
+  font-size: 0.75rem;
+}
+
+@media screen and (min-width: 800px) and (max-width: 1110px) {
+  .brief {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "tools tools" "schedule schedule" "stations totals" "stations line";
+    grid-template-rows: auto auto auto auto;
+    gap: 12px;
+  }
+  .brief-tools .brief-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .brief-tools h1 {
+    margin-right: auto;
+  }
+  .brief-table-wrap {
+    max-height: 65dvh;
+  }
+  .brief .brief-station-row {
+    grid-template-columns: 6.1rem minmax(0, 1.7fr) minmax(2rem, 1fr) 2rem;
+  }
+}
+
+@media screen and (max-width: 799.98px) {
+  .brief {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100dvh - 28px);
+    gap: 12px;
+  }
+  .brief .brief-wide,
+  .brief-schedule,
+  .brief > .panel,
+  .brief[data-view]:not([data-view="order"]) .brief-order {
+    display: none;
+  }
+  .brief > .brief-mobile-head {
+    display: flex;
+  }
+  .brief-mobile-head h1 {
+    font-size: clamp(1rem, 4.5vw, 1.125rem);
+  }
+  .brief-mobile-head .btn {
+    margin-left: auto;
+    padding-inline: 16px;
+  }
+  .brief > .panel,
+  .brief-order > .panel {
+    padding: 14px;
+    border-radius: 16px;
+  }
+  .brief h2 {
+    font-size: 0.90625rem;
+  }
+  .brief .brief-order {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .brief-zone {
+    height: clamp(8rem, 32vw, 12rem);
+  }
+  .brief-picker .brief-heading {
+    margin-bottom: 12px;
+    gap: 5px;
+  }
+  .brief-picker .brief-heading span {
+    color: var(--muted);
+    font-size: 0.8125rem;
+  }
+  .brief-unit-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .brief .brief-unit-grid button {
+    display: grid;
+    align-content: center;
+    min-height: 44px;
+    color: var(--tone);
+    background: var(--wash);
+    border: 1px solid currentColor;
+    padding: 4px 5px;
+    text-align: left;
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+  .brief-unit-grid button[data-level="Rendah"] {
+    color: var(--muted);
+    background: var(--soft);
+    border-color: var(--muted);
+  }
+  .brief-unit-grid button[aria-pressed="true"] {
+    box-shadow: inset 0 0 0 2px currentColor;
+  }
+  .brief-unit-grid button strong {
+    color: var(--ink);
+  }
+  .brief-unit-grid
+    button:is([data-level="Utama"], [data-level="Perhatian"])
+    span::after {
+    content: " !";
+    font-weight: 800;
+  }
+  .brief-pages {
+    justify-content: space-between;
+    gap: 4px;
+    margin-top: 10px;
+    font-size: 0.8125rem;
+  }
+  .brief-pages .btn {
+    padding-inline: 10px;
+    font-size: 0.8125rem;
+  }
+  .brief-unit {
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--wash);
+    border: 1px solid var(--tone);
+    border-radius: 12px;
+    font-size: 0.8125rem;
+  }
+  .brief-unit-name {
+    gap: 5px;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+  .brief-unit-name strong {
+    color: var(--tone);
+  }
+  .brief-unit .brief-chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(5.25rem, 1fr));
+  }
+  .brief-unit .brief-frequency {
+    padding: 6px 3px;
+  }
+  .brief-unit summary {
+    min-height: 44px;
+    align-content: center;
+    color: var(--muted);
+    font-size: 0.8125rem;
+  }
+  .brief-unit details:not([open]) {
+    margin-bottom: -8px;
+  }
+
+  .brief[data-view="stations"] > .brief-stations {
+    display: block;
+    padding: 0;
+    background: transparent;
+    border: 0;
+  }
+  .brief-station-list {
+    height: auto;
+    overflow: visible;
+    display: grid;
+    gap: 10px;
+  }
+  .brief-station {
+    background: white;
+    border: 1px solid var(--tone);
+    border-radius: 14px;
+  }
+  .brief .brief-station-row {
+    grid-template-columns: auto auto 1fr;
+    grid-template-areas: "label level peak" "track track track" "chips chips chips";
+    padding: 10px;
+    gap: 9px 6px;
+    border-radius: inherit;
+    font-size: 0.875rem;
+  }
+  .brief-station-row .brief-level {
+    display: inline-flex;
+    grid-area: level;
+    min-width: auto;
+    padding: 3px 7px;
+  }
+  .brief-station-row b .brief-narrow {
+    display: inline;
+  }
+  .brief-station .brief-frequency {
+    padding: 4px 10px;
+  }
+  .brief-station-detail {
+    padding: 0 10px 12px;
+  }
+  .brief[data-view="summary"] > .brief-totals {
+    display: block;
+  }
+  .brief[data-view="summary"] .brief-export {
+    display: grid;
+    gap: 10px;
+    order: 3;
+  }
+  .brief[data-view="summary"] > .brief-line {
+    display: contents;
+  }
+  .brief-line-scene {
+    height: clamp(9rem, 41vw, 13rem);
+  }
+  .brief-totals {
+    order: 1;
+  }
+  .brief-counts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .brief-decision span:last-child {
+    width: 100%;
+  }
+  .brief-reminders {
+    order: 2;
+    margin: 0;
+    padding: 12px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: white;
+  }
+  .brief-export .btn {
+    width: 100%;
+  }
+  .brief-export h2 {
+    margin-bottom: 6px;
+  }
+  .brief .brief-nav {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    order: 4;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin: auto -14px -14px;
+    padding: 9px 14px max(10px, env(safe-area-inset-bottom));
+    background: white;
+    border-top: 1px solid var(--line);
+  }
+  .brief .brief-nav button {
+    display: grid;
+    min-height: 54px;
+    place-items: center;
+    align-content: center;
+    gap: 2px;
+    border-radius: 14px;
+    color: var(--muted);
+    font-size: 0.75rem;
+  }
+  .brief-nav button[aria-pressed="true"] {
+    background: var(--ink);
+    color: white;
+    font-weight: 650;
+  }
+  .brief :is(button, summary) {
+    scroll-margin-bottom: calc(82px + env(safe-area-inset-bottom));
+  }
+}
+
+@media screen and (max-width: 359px) {
+  .brief .brief-unit-grid {
+    gap: 4px;
+  }
+  .brief .brief-unit-grid button {
+    padding: 3px;
+  }
+  .brief .brief-station-row {
+    font-size: 0.8125rem;
+  }
+  .brief .brief-metrics {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .brief-metrics > div:last-child {
+    display: flex;
+    align-items: baseline;
+    grid-column: 1 / -1;
+    padding: 0;
+    border: none;
+  }
+}
+
+@media (pointer: coarse) {
+  .brief .brief-disclose {
+    min-height: 44px;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .brief
+    :is(
+      .brief-disclose,
+      .brief-station-row,
+      .brief-nav button:not([aria-pressed="true"])
+    ):hover {
+    background: var(--soft);
+  }
+  .brief-unit-grid button:hover {
+    outline: 1px solid currentColor;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .brief
+    :is(
+      .brief-disclose,
+      .brief-station-row,
+      .brief-unit-grid button,
+      .brief-nav button
+    ) {
+    transition:
+      transform 120ms cubic-bezier(0.23, 1, 0.32, 1),
+      background-color 140ms ease;
+  }
+  .brief
+    :is(
+      .brief-disclose,
+      .brief-station-row,
+      .brief-unit-grid button,
+      .brief-nav button
+    ):active {
+    transform: scale(0.98);
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 10mm;
+  }
+  body:has(.brief) > :not(.brief):not(:has(.brief)),
+  body :has(.brief) > :not(.brief):not(:has(.brief)),
+  .brief > :not(.brief-cover, .brief-schedule),
+  .brief .brief-screen {
+    display: none !important;
+  }
+  body:has(.brief),
+  body :has(.brief),
+  .brief,
+  .brief > .brief-schedule,
+  .brief-table-wrap {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    background: white;
+    border: none;
+    box-shadow: none;
+    color: black;
+  }
+  .brief .brief-cover {
+    display: block;
+    break-inside: avoid;
+    break-after: avoid;
+    margin-bottom: 4mm;
+    overflow-wrap: anywhere;
+  }
+  .brief-cover h1 {
+    font-size: 15pt;
+  }
+  .brief-cover h2 {
+    margin-block: 2mm;
+    font-size: 12pt;
+  }
+  .brief-cover p {
+    margin: 1mm 0;
+    font-size: 9pt;
+  }
+  .brief-print-counts span {
+    margin-left: 3mm;
+    white-space: nowrap;
+  }
+  .brief-schedule table {
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 8pt;
+  }
+  .brief-schedule thead {
+    display: table-header-group;
+  }
+  .brief-schedule tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    background: white !important;
+  }
+  .brief-schedule tr > :is(th, td) {
+    position: static;
+    padding: 1.2mm 0;
+    color: black !important;
+    font-size: 8pt;
+    text-align: center;
+    background: white;
+    border: 0.5pt solid #777 !important;
+    border-radius: 0 !important;
+    line-height: 1.2;
+  }
+  .brief-schedule thead tr > :nth-child(-n + 3) {
+    width: 7%;
+  }
+  .brief-schedule :is(td, th).brief-paper {
+    display: table-cell;
+  }
+  .brief-schedule span.brief-paper {
+    display: inline;
+  }
+  .brief-schedule tr.brief-changed td:nth-child(2) {
+    text-decoration: underline;
+  }
+}

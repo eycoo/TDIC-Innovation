@@ -1,0 +1,28 @@
+{
+  "source": "experiments/heijunka/results/paired/summary.json",
+  "case_set": "fresh",
+  "schedules": 720,
+  "layouts": 72,
+  "scenarios": 100,
+  "metric": "Mean full handoffs per sequence. Both terminal rules score the same stored sequences.",
+  "mean": {
+    "HEIJUNKA+": {
+      "events": 45.6442638888889,
+      "open_events": 43.131722222222216
+    },
+    "hybrid_long": {
+      "events": 49.35105555555557,
+      "open_events": 42.24797222222222
+    }
+  },
+  "ci95_delta": {
+    "events": [
+      -4.117988194444445,
+      -3.2942548611111113
+    ],
+    "open_events": [
+      0.5078795138888891,
+      1.261296874999999
+    ]
+  }
+}
