@@ -105,20 +105,24 @@ These four cells illustrate a shift in workload. The headline mean uses **all 22
 
 ## 3. Search and evaluation
 
-**Generating a candidate.** The [Rust search](web/heijunka/engine/src/search.rs) builds a feasible order greedily, then runs three simulated-annealing searches. A lookup table prices short subsequences. The [whole-line refinement](web/heijunka/engine/src/search/line.rs) tracks a distribution of carried work at each station. Its score weights expected handoffs by 0.75 and handoffs at nominal processing times by 0.25. The engine checks the proposed model counts against the input before returning a result. The search is a heuristic and does not guarantee an optimum.
+[![HEIJUNKA+ pipeline. Three searches start from the same greedy order. The best candidate undergoes final swaps before both fixed schedules face 100 shared scenarios under each end rule.](experiments/heijunka/figures/pipeline.png)](https://raw.githubusercontent.com/eycoo/TDIC-Innovation/main/experiments/heijunka/figures/pipeline.png)
 
-**Scoring the two orders.** The [evaluator](web/heijunka/engine/src/lib.rs) starts each station with zero carried work. For model $m$ and station $s$, the public profile supplies the nominal time $\mu_{m,s}$. The [scenario generator](web/heijunka/engine/src/scenarios.rs) supplies a standard normal draw $Z$ for each position, station and scenario. It reuses the same draws for both sequences.
+*Figure 1 from the HEIJUNKA+ paper. Read each grid from left to right, one row at a time. The numbers 0 to 9 correspond to models A to J. The left grid shows the search's starting order, not the original CSV. The right grid shows the proposal.* [Open the full-size diagram](https://raw.githubusercontent.com/eycoo/TDIC-Innovation/main/experiments/heijunka/figures/pipeline.png)
 
-$$
-F = d + \operatorname{clip}(\mu_{m,s} + 10Z, 0, 150)
-$$
+**Generating a candidate.** The [Rust search](web/heijunka/engine/src/search.rs) builds a greedy order that preserves model counts. Three runs start from that order. Each run uses simulated annealing to swap, reverse or insert vehicles (A), then checks how each change affects later vehicles (B). The [whole-line refinement](web/heijunka/engine/src/search/line.rs) weights expected handoffs by 0.75 and handoffs at nominal processing times by 0.25. Only the lowest-scoring candidate enters the final swap stage (C). The search does not guarantee an optimum.
 
-Here $d$ is work carried forward at this station. If $F$ exceeds the applicable limit, a helper takes over the whole task. The evaluator counts one handoff and resets that station's carry to zero. Otherwise the next vehicle inherits $\max(0,F-90)$. The limit is 150, except on the last vehicle under the return rule, where it is 90.
-
-For a sequence of $n$ vehicles, let $C_{s,i}$ be the displayed count at station $s$ and position $i$. The average number of handoffs per complete sequence is
+**Scoring the two orders.** The [evaluator](web/heijunka/engine/src/lib.rs) scores both sequences after the search ends. For model $m$ at station $k$, the public profile gives the nominal processing time $\mu_{mk}$. Both sequences use the same [standard normal draw](web/heijunka/engine/src/scenarios.rs) $Z$ at each position, station and scenario. The evaluator bounds the sampled processing time $p$ between 0 and 150 before adding any work carried over from the previous vehicle.
 
 $$
-\bar H = \frac{1}{100}\sum_{s=1}^{15}\sum_{i=1}^{n} C_{s,i}.
+p = \min(150, \max(0, \mu_{mk} + 10Z))
+$$
+
+Each station starts with zero carried work ($w=0$). If $w+p$ exceeds the station limit, a helper takes over the whole task. The evaluator counts one handoff and resets that station's carry to zero. Otherwise the next vehicle inherits $\max(0,w+p-90)$. The limit is 150, except on the last vehicle under the return rule, where it is 90.
+
+For a sequence of $n$ vehicles, let $C_{k,i}$ be the displayed count at station $k$ and position $i$. The average number of handoffs per complete sequence is
+
+$$
+\bar H = \frac{1}{100}\sum_{k=1}^{15}\sum_{i=1}^{n} C_{k,i}.
 $$
 
 Dividing by 100 averages over scenarios, not vehicles. One vehicle can need help at several stations. A handoff is **not** a line stop, a staffing level or a duration.
